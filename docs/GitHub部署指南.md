@@ -10,9 +10,9 @@
 |---|---|
 | 仓库 | https://github.com/zgwd666/starfind （公开，main 分支） |
 | GitHub Pages | https://zgwd666.github.io/starfind/ （已开启，Source: main/docs） |
-| 云端数据地址 | https://zgwd666.github.io/starfind/apps.json （已验证可访问） |
-| 备用 raw 地址 | https://raw.githubusercontent.com/zgwd666/starfind/main/docs/apps.json |
-| APP 内置数据源 | 已写入默认地址，安装即用，无需手动配置 |
+| 云端数据地址 | https://raw.githubusercontent.com/zgwd666/starfind/main/docs/apps.json （APP 默认，推送即生效） |
+| 备用 Pages 地址 | https://zgwd666.github.io/starfind/apps.json （有 CDN 缓存，延迟数分钟） |
+| APP 内置数据源 | 已写入默认 raw 地址，安装即用，无需手动配置 |
 | GitHub Actions | `.github/workflows/daily-update.yml`，每天 UTC 0:00/10:00（北京时间 8:00/18:00）自动抓取+提交 |
 
 **验证结果**：raw 与 Pages 均返回 HTTP 200，数据版本 0.5 / 216 款应用。
