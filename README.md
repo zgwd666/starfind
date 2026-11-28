@@ -1,6 +1,13 @@
-# 星探 StarFind v0.4
+# 星探 StarFind v0.5
 
 > 国内外热门应用分类榜单 APP，Kotlin + Jetpack Compose 开发，支持云端自动更新。
+
+## 🌐 云端部署（已完成）
+
+- **仓库**：https://github.com/zgwd666/starfind
+- **云端数据**：https://zgwd666.github.io/starfind/apps.json（APP 已内置，安装即用）
+- **自动更新**：GitHub Actions 每天北京时间 8:00 / 18:00 自动抓取并提交
+- APP 顶部 ☁️ 按钮可手动修改数据源地址
 
 ## 功能特性
 
@@ -52,14 +59,9 @@ python3 scraper/enrich.py --report-only             # 仅重新生成报告（�
 # 重新编译 APK 使内置数据生效
 ```
 
-### 云端自动更新（需先部署）
+### 云端自动更新（已部署）
 
-拿到 GitHub Token 后按 [docs/GitHub部署指南.md](docs/GitHub部署指南.md) 操作：
-1. 提供 GitHub Token + 用户名
-2. 自动创建仓库、推送源码、开启 Pages
-3. APP 内点 ☁️ 填入数据源地址，即可自动更新
-
-GitHub Actions 每天北京时间 8:00 / 18:00 自动抓取并提交数据。
+部署详情见 [docs/GitHub部署指南.md](docs/GitHub部署指南.md)。APP 已内置云端地址，安装后自动拉取最新数据；无网络时降级到本地缓存/内置数据。
 
 ## 编译
 

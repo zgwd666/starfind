@@ -109,7 +109,7 @@ data class Reports(
     val summary: ReportSummary = ReportSummary(),
     val dataSources: List<DataSource> = emptyList(),
     val globalInsights: List<String> = emptyList(),
-    val keywords: List<String> = emptyList(),
+    val keywords: List<String> = emptyList(), // 全局高频关键词，报告页展示
     val daily: ReportSection = ReportSection(""),
     val weekly: ReportSection = ReportSection(""),
     val monthly: ReportSection = ReportSection(""),
