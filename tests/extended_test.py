@@ -19,7 +19,7 @@ from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "app", "src", "main", "assets", "apps.json")
-APK = os.path.join(ROOT, "星探-v0.8.apk")
+APK = os.path.join(ROOT, "星探-v1.0.apk")
 if not os.path.exists(APK):
     apks = [os.path.join(ROOT, f) for f in os.listdir(ROOT)
             if f.startswith("星探-") and f.endswith(".apk")]
@@ -233,7 +233,7 @@ FALLBACKS = [
 
 def fetch_one(url, timeout=25):
     req = urllib.request.Request(url, headers={
-        "User-Agent": "StarFind/0.8", "Accept": "application/json", "Accept-Encoding": "gzip"})
+        "User-Agent": "StarFind/1.0", "Accept": "application/json", "Accept-Encoding": "gzip"})
     resp = urllib.request.urlopen(req, timeout=timeout)
     raw = resp.read()
     enc = resp.headers.get("Content-Encoding", "")
@@ -259,7 +259,7 @@ for src in [PRIMARY] + FALLBACKS:
 check(remote is not None, "多源回退+重试拿到远端数据",
       f"源={used_src or '全部失败'} 尝试{attempts}次 {comp_info}" if remote else f"全部失败: {last}")
 if remote:
-    check(remote.get("version") == "0.8", "首选源返回 v0.8", f"version={remote.get('version')}")
+    check(remote.get("version") == "1.0", "首选源返回 v1.0", f"version={remote.get('version')}")
     check(len(remote.get("apps", [])) == len(apps) == 216, "云端应用数完整",
           f"云端{len(remote.get('apps', []))} 本地{len(apps)}")
     check(used_src == PRIMARY, "首选源为 GitHub Pages", used_src)
@@ -276,7 +276,7 @@ if APK and os.path.exists(APK):
     bd = subprocess.run([f"{BT}/aapt", "dump", "badging", APK],
                         capture_output=True, text=True).stdout
     pkg = re.search(r"versionCode='(\d+)' versionName='([^']+)'", bd)
-    check(bool(pkg) and pkg.group(2) == "0.8" and pkg.group(1) == "6", "APK 版本信息",
+    check(bool(pkg) and pkg.group(2) == "1.0" and pkg.group(1) == "7", "APK 版本信息",
           f"code={pkg.group(1)} name={pkg.group(2)}" if pkg else "未解析")
     check("android.permission.INTERNET" in bd, "INTERNET 权限声明")
     with zipfile.ZipFile(APK) as z:

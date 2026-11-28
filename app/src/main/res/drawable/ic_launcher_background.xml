@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive 背景：135°（左上→右下）线性渐变，与 PNG 背景层同色系 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:type="linear"
+        android:angle="315"
+        android:startColor="#FF8B5CF6"
+        android:centerColor="#FF6366F1"
+        android:endColor="#FF4F46E5" />
+</shape>

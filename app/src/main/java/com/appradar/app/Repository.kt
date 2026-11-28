@@ -22,6 +22,7 @@ object Repository {
     private const val PREFS = "starfind_update"
     private const val KEY_REMOTE_URL = "remote_url"
     private const val KEY_UPDATED_AT = "remote_updated_at"
+    private const val KEY_LOCAL_VERSION = "local_version"
 
     /** 内置镜像源，按「数据新鲜度 + 国内可达性」排序；逐个尝试，成功即止。
      *  GitHub Pages 为首选：推送后官方 CDN 自动更新，缓存可靠（jsdelivr 的分支/无分支路径
@@ -65,11 +66,17 @@ object Repository {
         val cacheFile = File(context.cacheDir, CACHE_FILE)
         if (cacheFile.exists()) {
             try {
-                return json.decodeFromString<AppData>(cacheFile.readText()) to true
-            } catch (e: Exception) { /* 缓存损坏，降级 assets */ }
+                val data = json.decodeFromString<AppData>(cacheFile.readText())
+                prefs(context).edit().putString(KEY_LOCAL_VERSION, data.version).apply()
+                return data to true
+            } catch (e: Exception) {
+                cacheFile.delete() // 坏缓存立即清除，避免每次启动重复解码失败
+            }
         }
         val raw = context.assets.open("apps.json").bufferedReader().use { it.readText() }
-        return json.decodeFromString<AppData>(raw) to false
+        val data = json.decodeFromString<AppData>(raw)
+        prefs(context).edit().putString(KEY_LOCAL_VERSION, data.version).apply()
+        return data to false
     }
 
     /**
@@ -81,7 +88,12 @@ object Repository {
             try {
                 val raw = fetch(url)
                 val data = json.decodeFromString<AppData>(raw)
-                cache(context, raw)
+                val sameVer = prefs(context).getString(KEY_LOCAL_VERSION, "") == data.version
+                // 版本相同且缓存仍在：跳过 320KB 重复写盘，仅刷新检查时间
+                if (!sameVer || !File(context.cacheDir, CACHE_FILE).exists()) {
+                    cache(context, raw)
+                    prefs(context).edit().putString(KEY_LOCAL_VERSION, data.version).apply()
+                }
                 prefs(context).edit().putLong(KEY_UPDATED_AT, System.currentTimeMillis()).apply()
                 val host = try { URL(url).host } catch (e: Exception) { "云端" }
                 return RemoteResult(data, host, raw)
@@ -106,8 +118,9 @@ object Repository {
         return null
     }
 
-    /** 把 checkRemote 已下载的原始数据落盘，不重复请求网络 */
+    /** 把 checkRemote 已下载的原始数据落盘，不重复请求网络；版本相同不写盘 */
     fun applyRemote(context: Context, result: RemoteResult) {
+        if (prefs(context).getString(KEY_LOCAL_VERSION, "") == result.data.version) return
         cache(context, result.raw)
         prefs(context).edit().putLong(KEY_UPDATED_AT, System.currentTimeMillis()).apply()
     }
@@ -119,7 +132,7 @@ object Repository {
             requestMethod = "GET"
             connectTimeout = 10000
             readTimeout = 20000
-            setRequestProperty("User-Agent", "StarFind/0.8")
+            setRequestProperty("User-Agent", "StarFind/1.0")
             setRequestProperty("Accept", "application/json")
             setRequestProperty("Accept-Encoding", "gzip")  // 关键：启用 gzip，体积降到 1/5
         }

@@ -14,8 +14,10 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Refresh
@@ -47,6 +49,10 @@ private val TextMain = Color(0xFF1E293B)
 private val TextSub = Color(0xFF64748B)
 private val TextFaint = Color(0xFF94A3B8)
 
+/** 海外应用优先展示英文原名，其余情况展示中文名 */
+fun AppItem.displayTitle(): String =
+    if (region == "overseas" && originalName.isNotBlank()) originalName else name
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -65,6 +71,9 @@ class MainActivity : ComponentActivity() {
 fun StarFindApp() {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    val listState = rememberLazyListState() // 提升列表状态：从详情返回时保留滚动位置
+    // 记录上次筛选组合：离树返回时 filterKey 不变，不再重置滚动位置
+    var lastFilterKey by remember { mutableStateOf("") }
     // 数据状态：用 mutableState 持有，刷新时重新加载
     var data by remember { mutableStateOf<AppData?>(null) }
     var isRefreshing by remember { mutableStateOf(false) }
@@ -215,6 +224,9 @@ fun StarFindApp() {
         } else {
             LeaderboardContent(
                 modifier = Modifier.padding(padding),
+                listState = listState,
+                lastFilterKey = lastFilterKey,
+                onFilterKeyChange = { lastFilterKey = it },
                 data = appData, region = region, period = period,
                 selectedCategory = selectedCategory, selectedSubcat = selectedSubcat,
                 query = query,
@@ -273,11 +285,37 @@ fun SourceDialog(currentUrl: String, onDismiss: () -> Unit, onSave: (String) -> 
 @Composable
 fun LeaderboardContent(
     modifier: Modifier = Modifier,
+    listState: LazyListState,
+    lastFilterKey: String, onFilterKeyChange: (String) -> Unit,
     data: AppData, region: String, period: String, selectedCategory: String, selectedSubcat: String, query: String,
     onRegionChange: (String) -> Unit, onPeriodChange: (String) -> Unit, onCategoryChange: (String) -> Unit,
     onSubcatChange: (String) -> Unit, onQueryChange: (String) -> Unit, onAppClick: (AppItem) -> Unit,
 ) {
+    // 只保留有数据的筛选维度，避免点到空白分类/周期
+    val availablePeriods = data.apps.filter {
+        it.region == region && (region == "overseas" || it.categoryId == selectedCategory)
+    }.map { it.period }.toSet()
+    val showPeriodSelector = region == "overseas" || availablePeriods.size > 1
+    val effectivePeriod = if (!showPeriodSelector && availablePeriods.size == 1)
+        availablePeriods.first() else period
+    val visibleCategories = data.categories.filter { cat ->
+        cat.id != "overseas" && data.apps.any { it.region == "domestic" && it.categoryId == cat.id }
+    }
+    val visibleSubcats = data.subcategories.filter { sub ->
+        data.apps.any { it.region == "overseas" && it.subCategory == sub }
+    }
+
+    // 仅当筛选条件真正变化时回到顶部；首次组合/详情返回不滚动
+    val filterKey = "$region|$period|$selectedCategory|$selectedSubcat|$query"
+    LaunchedEffect(filterKey) {
+        if (lastFilterKey.isNotEmpty() && filterKey != lastFilterKey) {
+            listState.animateScrollToItem(0)
+        }
+        onFilterKeyChange(filterKey)
+    }
+
     LazyColumn(
+        state = listState,
         modifier = modifier.fillMaxSize(),
         contentPadding = PaddingValues(bottom = 24.dp),
     ) {
@@ -302,7 +340,11 @@ fun LeaderboardContent(
                 it.description.contains(query, true) || it.highlights.any { h -> h.contains(query, true) }
             }
             item { ResultHeader("搜索结果 · ${results.size} 个应用") }
-            items(results) { app -> AppCard(app) { onAppClick(app) } }
+            if (results.isEmpty()) {
+                item { EmptyState("没有找到相关应用", "试试更短的关键词，或切换榜单分类") }
+            } else {
+                items(results, key = { "${it.id}_${it.period}" }) { app -> AppCard(app) { onAppClick(app) } }
+            }
         } else {
             item {
                 SegmentedControl(
@@ -310,21 +352,23 @@ fun LeaderboardContent(
                     selected = region, onSelect = onRegionChange,
                 )
             }
-            item {
-                SectionLabel("榜单周期", modifier = Modifier.padding(start = 18.dp, top = 10.dp))
-                LazyRow(
-                    modifier = Modifier.padding(vertical = 6.dp),
-                    contentPadding = PaddingValues(horizontal = 16.dp),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    items(data.periods) { p ->
-                        FilterChip(
-                            selected = p.id == period, onClick = { onPeriodChange(p.id) },
-                            label = { Text(p.name, fontSize = 12.sp) },
-                            colors = FilterChipDefaults.filterChipColors(
-                                selectedContainerColor = Brand, selectedLabelColor = Color.White,
-                                containerColor = Color.White, labelColor = TextSub),
-                        )
+            if (showPeriodSelector) {
+                item {
+                    SectionLabel("榜单周期", modifier = Modifier.padding(start = 18.dp, top = 10.dp))
+                    LazyRow(
+                        modifier = Modifier.padding(vertical = 6.dp),
+                        contentPadding = PaddingValues(horizontal = 16.dp),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    ) {
+                        items(data.periods) { p ->
+                            FilterChip(
+                                selected = p.id == effectivePeriod, onClick = { onPeriodChange(p.id) },
+                                label = { Text(p.name, fontSize = 12.sp) },
+                                colors = FilterChipDefaults.filterChipColors(
+                                    selectedContainerColor = Brand, selectedLabelColor = Color.White,
+                                    containerColor = Color.White, labelColor = TextSub),
+                            )
+                        }
                     }
                 }
             }
@@ -335,7 +379,7 @@ fun LeaderboardContent(
                         contentPadding = PaddingValues(horizontal = 16.dp),
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
                     ) {
-                        items(data.categories.filter { it.id != "overseas" }) { cat ->
+                        items(visibleCategories) { cat ->
                             FilterChip(
                                 selected = cat.id == selectedCategory, onClick = { onCategoryChange(cat.id) },
                                 label = { Text("${cat.emoji} ${cat.name}", fontSize = 12.sp) },
@@ -363,7 +407,7 @@ fun LeaderboardContent(
                                     containerColor = Color.White, labelColor = TextSub),
                             )
                         }
-                        items(data.subcategories) { sub ->
+                        items(visibleSubcats) { sub ->
                             FilterChip(
                                 selected = sub == selectedSubcat, onClick = { onSubcatChange(sub) },
                                 label = { Text(sub, fontSize = 12.sp) },
@@ -375,19 +419,21 @@ fun LeaderboardContent(
                     }
                 }
             }
+            // 地域 / 周期 / 分类 / 子分类统一过滤，国内旧逻辑不再旁路
             val apps = data.apps.filter { app ->
-                when {
-                    region == "overseas" -> app.region == "overseas" && app.period == period &&
-                        (selectedSubcat.isEmpty() || app.subCategory == selectedSubcat)
-                    period == "yearly" -> app.region == "domestic" && app.period == "daily"
-                    else -> app.region == "domestic" && app.categoryId == selectedCategory
-                }
+                app.region == region && app.period == effectivePeriod &&
+                    app.categoryId == selectedCategory &&
+                    (region != "overseas" || selectedSubcat.isEmpty() || app.subCategory == selectedSubcat)
             }.sortedBy { it.rank }
-            val periodObj = data.periods.find { it.id == period }
+            val periodObj = data.periods.find { it.id == effectivePeriod }
             val title = if (region == "overseas") "🌍 海外 · ${periodObj?.name ?: ""}" else
                 "${data.categories.find { it.id == selectedCategory }?.emoji ?: ""} ${data.categories.find { it.id == selectedCategory }?.name ?: ""} · 热门榜"
-            item { ResultHeader("$title · ${apps.size} 款", periodObj?.desc) }
-            items(apps) { app -> AppCard(app) { onAppClick(app) } }
+            item { ResultHeader("$title · ${apps.size} 款", if (showPeriodSelector) periodObj?.desc else null) }
+            if (apps.isEmpty()) {
+                item { EmptyState("当前筛选暂无应用", "试试切换分类${if (showPeriodSelector) "或周期" else ""}") }
+            } else {
+                items(apps, key = { "${it.id}_${it.period}" }) { app -> AppCard(app) { onAppClick(app) } }
+            }
         }
     }
 }
@@ -448,26 +494,43 @@ fun ResultHeader(title: String, subtitle: String? = null) {
 }
 
 @Composable
+fun EmptyState(title: String, hint: String) {
+    Column(
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 40.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Text("🔎", fontSize = 30.sp)
+        Spacer(Modifier.height(10.dp))
+        Text(title, fontSize = 14.sp, fontWeight = FontWeight.Bold, color = TextMain)
+        Spacer(Modifier.height(6.dp))
+        Text(hint, fontSize = 12.sp, color = TextSub)
+    }
+}
+
+@Composable
 fun AppIcon(app: AppItem, size: Int = 48) {
     val context = LocalContext.current
-    // 用应用名 hash 生成稳定的渐变色，让每个应用有辨识度
-    val hash = app.name.fold(0) { acc, c -> acc * 31 + c.code }
-    val hue = (hash and 0x7FFFFFFF) % 360
-    val colorA = Color.hsv(hue.toFloat(), 0.62f, 0.85f)
-    val colorB = Color.hsv(((hue + 40) % 360).toFloat(), 0.68f, 0.62f)
+    // 渐变色与请求对象均缓存，避免重组/滚动时逐帧重算
+    val (colorA, colorB) = remember(app.name) {
+        val hash = app.name.fold(0) { acc, c -> acc * 31 + c.code }
+        val hue = (hash and 0x7FFFFFFF) % 360
+        Color.hsv(hue.toFloat(), 0.62f, 0.85f) to Color.hsv(((hue + 40) % 360).toFloat(), 0.68f, 0.62f)
+    }
+    val request = remember(app.icon, app.id, size, context) {
+        ImageRequest.Builder(context).apply {
+            data(app.icon)
+            crossfade(false)
+            memoryCacheKey("icon_${app.id}_$size")
+            size(size, size)
+        }.build()
+    }
 
     if (app.icon.isNotBlank()) {
         var failed by remember(app.icon) { mutableStateOf(false) }
         if (!failed) {
-            // 固定尺寸 + 内存缓存，避免列表滚动时重复请求拖慢界面；
-            // 慢速/失败图标快速降级为字母兜底，不阻塞列表
+            // 固定尺寸 + 内存缓存，慢速/失败图标快速降级为字母兜底
             AsyncImage(
-                model = coil.request.ImageRequest.Builder(context).apply {
-                    data(app.icon)
-                    crossfade(false)
-                    memoryCacheKey("icon_${app.id}_$size")
-                    size(size, size)
-                }.build(),
+                model = request,
                 contentDescription = app.name,
                 modifier = Modifier.size(size.dp).clip(RoundedCornerShape(12.dp)),
                 contentScale = ContentScale.Crop,
@@ -522,8 +585,7 @@ fun AppCard(app: AppItem, onClick: () -> Unit) {
             Column(modifier = Modifier.weight(1f)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     // 海外应用：英文原名为主，中文译名次之；国内应用：中文名
-                    val title = if (app.region == "overseas" && app.originalName.isNotBlank()) app.originalName else app.name
-                    Text(title, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = TextMain,
+                    Text(app.displayTitle(), fontWeight = FontWeight.Bold, fontSize = 14.sp, color = TextMain,
                         modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
                     if (app.region == "overseas") Text("🌍", fontSize = 11.sp)
                 }
@@ -574,8 +636,7 @@ fun DetailScreen(app: AppItem, onBack: () -> Unit) {
                     AppIcon(app, 72)
                     Spacer(Modifier.width(14.dp))
                     Column(modifier = Modifier.weight(1f)) {
-                        val detailTitle = if (app.region == "overseas" && app.originalName.isNotBlank()) app.originalName else app.name
-                        Text(detailTitle, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = TextMain)
+                        Text(app.displayTitle(), fontSize = 19.sp, fontWeight = FontWeight.Bold, color = TextMain)
                         if (app.region == "overseas" && app.originalName.isNotBlank() && app.originalName != app.name) {
                             Text("中文：${app.name}", fontSize = 12.sp, color = BrandDeep)
                         }

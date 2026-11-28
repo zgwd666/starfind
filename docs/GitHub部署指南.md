@@ -15,7 +15,7 @@
 | APP 内置数据源 | 已写入 GitHub Pages 地址，安装即用，无需手动配置 |
 | GitHub Actions | `.github/workflows/daily-update.yml`，每天 UTC 0:00/10:00（北京时间 8:00/18:00）自动抓取+提交 |
 
-**验证结果**：raw 与 Pages 均返回 HTTP 200，数据版本 0.8 / 216 款应用。
+**验证结果**：raw 与 Pages 均返回 HTTP 200，数据版本 1.0 / 216 款应用。
 
 ---
 

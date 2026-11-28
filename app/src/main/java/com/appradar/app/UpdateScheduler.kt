@@ -21,14 +21,11 @@ object UpdateScheduler {
     private fun prefs(context: Context) =
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 
-    fun schedule(context: Context) {
-        val appContext = context.applicationContext // 持有应用上下文，不泄漏 Activity
-        if (!prefs(appContext).getBoolean(KEY_AUTO_UPDATE, true)) return
-        if (!scheduled.compareAndSet(false, true)) return // 已调度则不重复注册
-
-        val now = Calendar.getInstance()
-        val hour = now.get(Calendar.HOUR_OF_DAY)
+    /** 距离下一个 8:00 或 18:00 的毫秒数（首检与递归共用，避免漂移） */
+    private fun delayToNextSlot(now: Calendar): Long {
         val next = Calendar.getInstance().apply {
+            timeInMillis = now.timeInMillis
+            val hour = now.get(Calendar.HOUR_OF_DAY)
             when {
                 hour < 8 -> set(Calendar.HOUR_OF_DAY, 8)
                 hour < 18 -> set(Calendar.HOUR_OF_DAY, 18)
@@ -38,8 +35,15 @@ object UpdateScheduler {
             set(Calendar.SECOND, 0)
             set(Calendar.MILLISECOND, 0)
         }
-        // 直接等到下一个 8:00 / 18:00；不截断为 12h，否则 18 点后会漂移到 8/20 点
-        val delay = next.timeInMillis - now.timeInMillis
+        return next.timeInMillis - now.timeInMillis
+    }
+
+    fun schedule(context: Context) {
+        val appContext = context.applicationContext // 持有应用上下文，不泄漏 Activity
+        if (!prefs(appContext).getBoolean(KEY_AUTO_UPDATE, true)) return
+        if (!scheduled.compareAndSet(false, true)) return // 已调度则不重复注册
+
+        val delay = delayToNextSlot(Calendar.getInstance())
         android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({
             checkInBackground(appContext)
         }, delay)
@@ -48,9 +52,10 @@ object UpdateScheduler {
     private fun checkInBackground(context: Context) {
         Thread {
             checkForUpdate(context)
+            val delay = delayToNextSlot(Calendar.getInstance())
             android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({
                 checkInBackground(context)
-            }, 12 * 60 * 60 * 1000L)
+            }, delay)
         }.start()
     }
 
