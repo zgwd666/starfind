@@ -3275,8 +3275,8 @@
         "🔥最爆"
       ],
       "originalName": "Minimind",
-      "originalDescription": "| Model Name | params | len vocab | max pos | rope theta | n layers | d model | kv heads | q heads | note |",
-      "originalCore": "| Model Name | params | len vocab | max pos | rope theta | n layers | d model | kv heads | q heads | note |"
+      "originalDescription": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }",
+      "originalCore": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }"
     },
     {
       "id": "gh:/github/spec-kit",
@@ -3340,8 +3340,8 @@
         "🚀最潜"
       ],
       "originalName": "AFFiNE",
-      "originalDescription": "- We love the idea of local-first -- you always own your data on your disk, independent of the cloud. Furthermore, AFFiNE supports real-time sync and collaborations on web and cross-platform clients.",
-      "originalCore": "- We love the idea of local-first -- you always own your data on your disk, independent of the cloud. Furthermore, AFFiN"
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/Tracer-Cloud/opensre",
@@ -3826,8 +3826,8 @@
         "🔥最爆"
       ],
       "originalName": "Minimind",
-      "originalDescription": "| Model Name | params | len vocab | max pos | rope theta | n layers | d model | kv heads | q heads | note |",
-      "originalCore": "| Model Name | params | len vocab | max pos | rope theta | n layers | d model | kv heads | q heads | note |"
+      "originalDescription": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }",
+      "originalCore": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }"
     },
     {
       "id": "gh:/anthropics/skills",
@@ -4066,7 +4066,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "LLM",
+      "core": "LLM驱动的多市场股票智能分析系统，集成多源行情、实时新闻、决策看板与自动推送",
       "description": "LLM驱动的多市场股票智能分析系统:多源行情,实时新闻,决策看板与自动推送,支持零成本定时运行。llm驱动的多市场股票分析系统，具有多源市场数据，实时新闻，决策仪表板，自动通知和免费计划运行。",
       "highlights": [
         "🤖 AI 智能 · LLM驱动的多市场股票智能分析系统:多源行情",
@@ -4296,7 +4296,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "云（云）",
+      "core": "Yunx 桌面环境，轻量简洁的桌面美化工具",
       "description": "云（云）",
       "highlights": [
         "🔧 技术栈 · 基于 Kotlin 构建，源码开放可查阅",
@@ -4317,8 +4317,8 @@
         "🔥最爆"
       ],
       "originalName": "YunX-Desktop",
-      "originalDescription": "| UI | Compose Multiplatform（Desktop）+ Material 3 |",
-      "originalCore": "| UI | Compose Multiplatform（Desktop）+ Material 3 |"
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/CYQawa/YunX",
@@ -4778,8 +4778,8 @@
         "🔥最爆"
       ],
       "originalName": "Moneyprinterturbo",
-      "originalDescription": "| macOS | ~/Library/Application Support/MoneyPrinterTurbo |",
-      "originalCore": "| macOS | ~/Library/Application Support/MoneyPrinterTurbo |"
+      "originalDescription": "LocalEntryNotFoundError: Cannot find an appropriate cached snapshot folder for the specified revision on the local disk and",
+      "originalCore": "LocalEntryNotFoundError: Cannot find an appropriate cached snapshot folder for the specified revision on the local disk "
     },
     {
       "id": "gh:/AgriciDaniel/claude-seo",
@@ -4909,8 +4909,8 @@
         "🔥最爆"
       ],
       "originalName": "Tradingagents",
-      "originalDescription": "Type a question and press Enter. Every figure in the answer is marked with its source, and a numbered list of",
-      "originalCore": "Type a question and press Enter. Every figure in the answer is marked with its source, and a numbered list of"
+      "originalDescription": "title={TradingAgents: Multi-agents LLM financial trading framework},",
+      "originalCore": "title={TradingAgents: Multi-agents LLM financial trading framework},"
     },
     {
       "id": "gh:/NationalSecurityAgency/ghidra",
@@ -5635,7 +5635,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "深寻脊甲",
+      "core": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑",
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "highlights": [
         "🤖 AI 智能 · dsh-go — DeepSeek Harness 装进口袋：手机本机运行",
@@ -5730,7 +5730,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "漫画应用",
+      "core": "Venera 漫画阅读器，轻量流畅的漫画浏览应用",
       "description": "漫画应用",
       "highlights": [
         "🏆 社区认可 · 累计 11,524 stars，经开发者长期检验",
@@ -6411,7 +6411,7 @@
     }
   ],
   "reports": {
-    "generatedAt": "2026-11-28 19:31",
+    "generatedAt": "2026-11-28 20:01",
     "summary": {
       "total": 216,
       "domestic": 111,
@@ -6533,7 +6533,7 @@
         },
         {
           "name": "Dsh Go",
-          "core": "深寻脊甲",
+          "core": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑",
           "badges": [
             "🔥最爆"
           ],

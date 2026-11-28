@@ -5,6 +5,7 @@ import kotlinx.serialization.json.Json
 import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
+import java.util.zip.GZIPInputStream
 
 /**
  * 数据仓库：本地秒开 + 后台云端更新
@@ -47,10 +48,12 @@ object Repository {
     fun getRemoteUpdatedAt(context: Context): Long =
         prefs(context).getLong(KEY_UPDATED_AT, 0L)
 
-    /** 候选地址：用户自定义优先，否则内置镜像列表 */
+    /** 候选地址：用户自定义优先，但内置镜像始终作为兜底（避免自定义源失效就全盘失败） */
     private fun candidateUrls(context: Context): List<String> {
         val custom = getRemoteUrl(context)
-        return if (custom.isNotBlank()) listOf(custom) else DEFAULT_SOURCES
+        return if (custom.isNotBlank()) {
+            (listOf(custom) + DEFAULT_SOURCES).distinct()
+        } else DEFAULT_SOURCES
     }
 
     /**
@@ -70,12 +73,12 @@ object Repository {
 
     /**
      * 后台拉取云端：逐个尝试镜像源，全部失败返回 null。
-     * 超时收紧到 6s/8s，避免单个不可达源长时间阻塞。
+     * gzip 压缩后数据 278KB→53KB，超时可放宽到 10s/20s 保证读完。
      */
     fun fetchRemote(context: Context): RemoteResult? {
         for (url in candidateUrls(context)) {
             try {
-                val raw = fetch(url, 6000, 8000)
+                val raw = fetch(url)
                 val data = json.decodeFromString<AppData>(raw)
                 cache(context, raw)
                 prefs(context).edit().putLong(KEY_UPDATED_AT, System.currentTimeMillis()).apply()
@@ -92,26 +95,33 @@ object Repository {
     fun checkRemote(context: Context): AppData? {
         for (url in candidateUrls(context)) {
             try {
-                return json.decodeFromString(fetch(url, 6000, 8000))
+                return json.decodeFromString(fetch(url))
             } catch (e: Exception) { /* 换下一个源 */ }
         }
         return null
     }
 
-    private fun fetch(urlStr: String, connectTimeout: Int, readTimeout: Int): String {
+    /** 拉取单个地址：gzip 压缩传输（体积 278KB→53KB），解压后返回 JSON 文本 */
+    private fun fetch(urlStr: String): String {
         val conn = URL(urlStr).openConnection() as HttpURLConnection
         conn.apply {
             requestMethod = "GET"
-            this.connectTimeout = connectTimeout
-            this.readTimeout = readTimeout
+            connectTimeout = 10000
+            readTimeout = 20000
             setRequestProperty("User-Agent", "StarFind/0.7")
             setRequestProperty("Accept", "application/json")
+            setRequestProperty("Accept-Encoding", "gzip")  // 关键：启用 gzip，体积降到 1/5
         }
         try {
             if (conn.responseCode != HttpURLConnection.HTTP_OK) {
                 throw RuntimeException("HTTP ${conn.responseCode}")
             }
-            return conn.inputStream.bufferedReader().use { it.readText() }
+            val encoding = conn.getHeaderField("Content-Encoding")
+            val stream = if ("gzip".equals(encoding, ignoreCase = true))
+                GZIPInputStream(conn.inputStream)
+            else
+                conn.inputStream
+            return stream.bufferedReader().use { it.readText() }
         } finally {
             conn.disconnect()
         }

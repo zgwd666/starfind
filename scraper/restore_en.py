@@ -60,6 +60,9 @@ def extract_en_desc(readme, app_name_cn):
         # 跳过 HTML 标签占主导的行（<td、src=、align=、<img 残骸等）
         if re.search(r"<[a-z]+|\bsrc\s*=|\balign\s*=|\bwidth\s*=|\bvalign\s*=|\bhref\s*=", line, re.I):
             continue
+        # 跳过 markdown 表格行/分隔行（| xxx | 或 ---|---）
+        if line.startswith("|") or re.match(r"^\|?\s*:?-{3,}", line):
+            continue
         if NOISE_PREFIX.match(line):
             continue
         # 去掉 markdown 标记
