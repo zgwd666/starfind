@@ -102,7 +102,7 @@ object Repository {
             requestMethod = "GET"
             this.connectTimeout = connectTimeout
             this.readTimeout = readTimeout
-            setRequestProperty("User-Agent", "StarFind/0.6")
+            setRequestProperty("User-Agent", "StarFind/0.7")
             setRequestProperty("Accept", "application/json")
         }
         try {

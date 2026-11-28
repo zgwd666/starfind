@@ -1,6 +1,12 @@
-# 星探 StarFind v0.6
+# 星探 StarFind v0.7
 
 > 国内外热门应用分类榜单 APP，Kotlin + Jetpack Compose 开发，支持云端自动更新。
+
+## ⚡ v0.7 改动（海外应用英文原文 / 中文翻译分行展示）
+
+- **英文原文保留**：海外应用新增 `originalName`/`originalCore`/`originalDescription` 字段，通过 jsdelivr 抓取 GitHub README 恢复英文原名与简介（96/105 覆盖）
+- **双语展示**：列表与详情页标题以英文原名为准、中文译名次之；核心功能/详细介绍区「英文原文在前，中文翻译另起一行」
+- **云端数据同步**：修复 v0.6 未推送导致云端仍显示 v0.5 的问题（需推送后生效）
 
 ## ⚡ v0.6 改动（启动秒开 / 多源容灾 / 深度亮点）
 
@@ -30,7 +36,7 @@
 ## 安装
 
 ```bash
-adb install -r 星探-v0.6.apk
+adb install -r 星探-v0.7.apk
 ```
 
 ## 项目结构
@@ -52,7 +58,7 @@ AppRadar/
 ├── docs/
 │   ├── 技术方案.md
 │   └── GitHub部署指南.md          # ← 云端部署所需材料
-└── 星探-v0.6.apk
+└── 星探-v0.7.apk
 ```
 
 ## 数据更新

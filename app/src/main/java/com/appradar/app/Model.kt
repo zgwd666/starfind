@@ -20,6 +20,10 @@ data class AppItem(
     val subCategory: String = "",
     val core: String,
     val description: String = "",
+    // 海外应用英文原文（v0.7 新增）：原名/英文简介/英文描述，中文为翻译
+    val originalName: String = "",
+    val originalCore: String = "",
+    val originalDescription: String = "",
     val highlights: List<String> = emptyList(),
     val downloadUrl: String,
     val source: Source,

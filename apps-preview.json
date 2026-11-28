@@ -1,5 +1,5 @@
 {
-  "version": "0.6",
+  "version": "0.7",
   "updatedAt": "2026-11-28 17:57",
   "appName": "星探 StarFind",
   "categories": [
@@ -3076,7 +3076,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Claude-BugHunter",
+      "originalDescription": "- Think — bb-methodology + redteam-mindset : the 5-phase non-linear workflow, critical-thinking framework, and red-team operator discipline.",
+      "originalCore": "- Think — bb-methodology + redteam-mindset : the 5-phase non-linear workflow, critical-thinking framework, and red-team "
     },
     {
       "id": "gh:/XiaoYouChR/Ghost-Downloader-3",
@@ -3106,7 +3109,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Ghost-Downloader-3",
+      "originalDescription": "Fast where it matters. Every downloader is fast on a good connection. The real test is a bad one. Smart chunking without file merging. Auto-detects bandwidth. Real-browser TLS fingerprints, invisible to anti-bot checks.",
+      "originalCore": "Fast where it matters. Every downloader is fast on a good connection. The real test is a bad one. Smart chunking without"
     },
     {
       "id": "gh:/firecrawl/firecrawl",
@@ -3136,7 +3142,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Firecrawl",
+      "originalDescription": "Knowledge infrastructure to make your agents smarter. 🔥 You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.",
+      "originalCore": "Knowledge infrastructure to make your agents smarter. 🔥 You can use Firecrawl three ways. This repo holds the code for F"
     },
     {
       "id": "gh:/zhouxiaoka/autoclip",
@@ -3166,7 +3175,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Autoclip",
+      "originalDescription": "The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents . Zero subscriptions, no paywall.",
+      "originalCore": "The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart r"
     },
     {
       "id": "gh:/mvanhorn/last30days-skill",
@@ -3196,7 +3208,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "last30days-skill",
+      "originalDescription": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds.",
+      "originalCore": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your t"
     },
     {
       "id": "gh:/HKUDS/CLI-Anything",
@@ -3225,7 +3240,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "CLI-Anything",
+      "originalDescription": "- 2026-05-20 🎛️ Rekordbox CLI merged 252 with guarded SQLCipher write paths, backup-required forced writes, smoke coverage, and root skill sync. 📚 Calibre CLI merged 223 with library/search/metadata/conversion/export workflows, 41 unit tests, real-Calibre E2E evidence, and root skill validation. 🧊…",
+      "originalCore": "- 2026-05-20 🎛️ Rekordbox CLI merged 252 with guarded SQLCipher write paths, backup-required forced writes, smoke covera"
     },
     {
       "id": "gh:/jingyaogong/minimind",
@@ -3255,7 +3273,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Minimind",
+      "originalDescription": "| Model Name | params | len vocab | max pos | rope theta | n layers | d model | kv heads | q heads | note |",
+      "originalCore": "| Model Name | params | len vocab | max pos | rope theta | n layers | d model | kv heads | q heads | note |"
     },
     {
       "id": "gh:/github/spec-kit",
@@ -3284,7 +3305,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Spec Kit",
+      "originalDescription": "Spec Kit is an open source toolkit that gives AI coding agents structured",
+      "originalCore": "Spec Kit is an open source toolkit that gives AI coding agents structured"
     },
     {
       "id": "gh:/toeverything/AFFiNE",
@@ -3314,7 +3338,10 @@
       "translated": true,
       "badges": [
         "🚀最潜"
-      ]
+      ],
+      "originalName": "AFFiNE",
+      "originalDescription": "- We love the idea of local-first -- you always own your data on your disk, independent of the cloud. Furthermore, AFFiNE supports real-time sync and collaborations on web and cross-platform clients.",
+      "originalCore": "- We love the idea of local-first -- you always own your data on your disk, independent of the cloud. Furthermore, AFFiN"
     },
     {
       "id": "gh:/Tracer-Cloud/opensre",
@@ -3344,7 +3371,10 @@
       "translated": true,
       "badges": [
         "🚀最潜"
-      ]
+      ],
+      "originalName": "Opensre",
+      "originalDescription": "When CI goes red, it tells you that something failed, not why or how to fix it. Under deadline pressure, teams hit re-run and move on, flaky checks pile up, main stays red, and the real investigation waits for whichever senior engineer has time. OpenSRE is an open-source CI/CD reliability agent…",
+      "originalCore": "When CI goes red, it tells you that something failed, not why or how to fix it. Under deadline pressure, teams hit re-ru"
     },
     {
       "id": "gh:/google-labs-code/stitch-skills",
@@ -3374,7 +3404,10 @@
       "translated": true,
       "badges": [
         "🚀最潜"
-      ]
+      ],
+      "originalName": "stitch-skills",
+      "originalDescription": "A collection of agent skills and plugins for Google Stitch , following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode manual install .",
+      "originalCore": "A collection of agent skills and plugins for Google Stitch , following the Agent Skills open standard. Compatible with c"
     },
     {
       "id": "gh:/superdesigndev/treg",
@@ -3404,7 +3437,10 @@
       "translated": true,
       "badges": [
         "🚀最潜"
-      ]
+      ],
+      "originalName": "Treg",
+      "originalDescription": "Built for the Superdesign team, live at treg.to — anyone can self-host.",
+      "originalCore": "Built for the Superdesign team, live at treg.to — anyone can self-host."
     },
     {
       "id": "gh:/anomalyco/opencode",
@@ -3434,7 +3470,10 @@
       "translated": true,
       "badges": [
         "🚀最潜"
-      ]
+      ],
+      "originalName": "Opencode",
+      "originalDescription": "OpenCode is also available as a desktop application. Download it from opencode.ai/download .",
+      "originalCore": "OpenCode is also available as a desktop application. Download it from opencode.ai/download ."
     },
     {
       "id": "gh:/cursor/plugins",
@@ -3464,7 +3503,10 @@
       "translated": true,
       "badges": [
         "🚀最潜"
-      ]
+      ],
+      "originalName": "plugins",
+      "originalDescription": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.",
+      "originalCore": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone director"
     },
     {
       "id": "gh:/earendil-works/pi",
@@ -3494,7 +3536,10 @@
       "translated": true,
       "badges": [
         "🚀最潜"
-      ]
+      ],
+      "originalName": "Pi",
+      "originalDescription": "Supports ARM64 and x86-64 on Linux and macOS. Use nix build . or nix run . to build or run your checkout.",
+      "originalCore": "Supports ARM64 and x86-64 on Linux and macOS. Use nix build . or nix run . to build or run your checkout."
     },
     {
       "id": "gh:/NYLLON-SOFTWARE/SignuDoc",
@@ -3522,7 +3567,10 @@
       "rank": 16,
       "metric": "197 stars today",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Signudoc",
+      "originalDescription": "No seats to pay for. SignuDoc is open source, and the Deploy button sets it up on free plans from Vercel, Neon and Resend, which carry about 250 documents a month for $0. A 15-person team pays DocuSign $8,100 a year for Business Pro seats, or $5,400 for Standard. SignuDoc costs the same whether one…",
+      "originalCore": "No seats to pay for. SignuDoc is open source, and the Deploy button sets it up on free plans from Vercel, Neon and Resen"
     },
     {
       "id": "gh:/phone-harness/phone-harness",
@@ -3549,7 +3597,10 @@
       "rank": 17,
       "metric": "187 stars today",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Phone Harness",
+      "originalDescription": "Install or upgrade phone-harness to the latest stable version with uv using Python 3.12, register the skill from phone-harness skill , then read and walk me through it. Follow if setup or connection fails.",
+      "originalCore": "Install or upgrade phone-harness to the latest stable version with uv using Python 3.12, register the skill from phone-h"
     },
     {
       "id": "gh:/microsoft/markitdown",
@@ -3577,7 +3628,10 @@
       "rank": 18,
       "metric": "167 stars today",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Markitdown",
+      "originalDescription": "provides a way to represent important document structure. Mainstream LLMs, such as",
+      "originalCore": "provides a way to represent important document structure. Mainstream LLMs, such as"
     },
     {
       "id": "gh:/Imbad0202/academic-research-skills",
@@ -3605,7 +3659,10 @@
       "rank": 19,
       "metric": "162 stars today",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "academic-research-skills",
+      "originalDescription": "👉 docs/ARCHITECTURE.md docs/ARCHITECTURE.md — the full pipeline view: flow diagram, stage-by-stage matrix, data-access flow, skill dependency graph, quality gates, and mode list.",
+      "originalCore": "👉 docs/ARCHITECTURE.md docs/ARCHITECTURE.md — the full pipeline view: flow diagram, stage-by-stage matrix, data-access f"
     },
     {
       "id": "gh:/p-e-w/heretic",
@@ -3632,7 +3689,10 @@
       "rank": 20,
       "metric": "150 stars today",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "heretic",
+      "originalDescription": "Heretic is a unique tool that lets you do what only corporations with access",
+      "originalCore": "Heretic is a unique tool that lets you do what only corporations with access"
     },
     {
       "id": "gh:/elementalsouls/Claude-BugHunter",
@@ -3663,7 +3723,10 @@
       "badges": [
         "🔥最爆",
         "📈最热"
-      ]
+      ],
+      "originalName": "Claude-BugHunter",
+      "originalDescription": "- Think — bb-methodology + redteam-mindset : the 5-phase non-linear workflow, critical-thinking framework, and red-team operator discipline.",
+      "originalCore": "- Think — bb-methodology + redteam-mindset : the 5-phase non-linear workflow, critical-thinking framework, and red-team "
     },
     {
       "id": "gh:/zhouxiaoka/autoclip",
@@ -3694,7 +3757,10 @@
       "badges": [
         "🔥最爆",
         "📈最热"
-      ]
+      ],
+      "originalName": "Autoclip",
+      "originalDescription": "The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents . Zero subscriptions, no paywall.",
+      "originalCore": "The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart r"
     },
     {
       "id": "gh:/mvanhorn/last30days-skill",
@@ -3725,7 +3791,10 @@
       "badges": [
         "🔥最爆",
         "📈最热"
-      ]
+      ],
+      "originalName": "last30days-skill",
+      "originalDescription": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds.",
+      "originalCore": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your t"
     },
     {
       "id": "gh:/jingyaogong/minimind",
@@ -3755,7 +3824,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Minimind",
+      "originalDescription": "| Model Name | params | len vocab | max pos | rope theta | n layers | d model | kv heads | q heads | note |",
+      "originalCore": "| Model Name | params | len vocab | max pos | rope theta | n layers | d model | kv heads | q heads | note |"
     },
     {
       "id": "gh:/anthropics/skills",
@@ -3784,7 +3856,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "skills",
+      "originalDescription": "Many skills in this repo are open source Apache 2.0 . We've also included the document creation & editing skills that power Claude's document capabilities under the hood in the skills/docx ./skills/docx , skills/pdf ./skills/pdf , skills/pptx ./skills/pptx , and skills/xlsx ./skills/xlsx…",
+      "originalCore": "Many skills in this repo are open source Apache 2.0 . We've also included the document creation & editing skills that po"
     },
     {
       "id": "gh:/kajisho5/ffmpeg-skill",
@@ -3814,7 +3889,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "ffmpeg-skill",
+      "originalDescription": "ffmpeg-skill is an Agent Skill for Claude Code, Cursor, Codex and any agent that reads SKILL.md . It teaches the agent a fixed workflow probe → edit losslessly where possible → check → verify and ships 41 tools that do the actual work with ffmpeg / ffprobe : cut, join, silence removal, fit to…",
+      "originalCore": "ffmpeg-skill is an Agent Skill for Claude Code, Cursor, Codex and any agent that reads SKILL.md . It teaches the agent a"
     },
     {
       "id": "gh:/google-labs-code/stitch-skills",
@@ -3844,7 +3922,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "stitch-skills",
+      "originalDescription": "A collection of agent skills and plugins for Google Stitch , following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode manual install .",
+      "originalCore": "A collection of agent skills and plugins for Google Stitch , following the Agent Skills open standard. Compatible with c"
     },
     {
       "id": "gh:/milind-soni/OpenMausBot",
@@ -3874,7 +3955,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Openmausbot",
+      "originalDescription": "One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by Grok Bot —",
+      "originalCore": "One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by G"
     },
     {
       "id": "gh:/meta/astryx",
@@ -3904,7 +3988,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Astryx",
+      "originalDescription": "Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day.",
+      "originalCore": "Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used an"
     },
     {
       "id": "gh:/GoogleChrome/modern-web-guidance-src",
@@ -3933,7 +4020,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "modern-web-guidance-src",
+      "originalDescription": "This command runs an interactive wizard to install Modern Web Guidance. See Alternative Installation Methods -alternative-installation-methods below. Requires Node.js 22 or later.",
+      "originalCore": "This command runs an interactive wizard to install Modern Web Guidance. See Alternative Installation Methods -alternativ"
     },
     {
       "id": "gh:/backnotprop/plannotator",
@@ -3963,7 +4053,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Plannotator",
+      "originalDescription": "Plannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro, Droid, Amp, DeepSeek Harness, and Pi. Plannotator Inbox also works with personal assistants Grok Bot, Muse, Hermes, OpenClaw .",
+      "originalCore": "Plannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, "
     },
     {
       "id": "gh:/ZhuLinsen/daily_stock_analysis",
@@ -3993,7 +4086,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "daily_stock_analysis",
+      "originalDescription": "Settings → Secrets and variables → Actions → New repository secret",
+      "originalCore": "Settings → Secrets and variables → Actions → New repository secret"
     },
     {
       "id": "gh:/n8n-io/nod",
@@ -4023,7 +4119,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "nod",
+      "originalDescription": "- Follows your rules. The server checks each app action, and each website step that can change something, against your request and rules. Anything they don't cover waits for your yes.",
+      "originalCore": "- Follows your rules. The server checks each app action, and each website step that can change something, against your r"
     },
     {
       "id": "gh:/tradermonty/claude-trading-skills",
@@ -4053,7 +4152,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "claude-trading-skills",
+      "originalDescription": "This is not a signal service or a promise of profitability. It is a toolkit for traders who want to build a better decision process.",
+      "originalCore": "This is not a signal service or a promise of profitability. It is a toolkit for traders who want to build a better decis"
     },
     {
       "id": "gh:/dream-num/univer",
@@ -4083,7 +4185,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "univer",
+      "originalDescription": "- Univer Workspace: an Office SDK reference application univer-workspace-an-office-sdk-reference-application",
+      "originalCore": "- Univer Workspace: an Office SDK reference application univer-workspace-an-office-sdk-reference-application"
     },
     {
       "id": "gh:/a2ui-project/a2ui",
@@ -4113,7 +4218,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "A2Ui",
+      "originalDescription": "A2UI Agent-to-User Interface is an open-source generative UI framework,",
+      "originalCore": "A2UI Agent-to-User Interface is an open-source generative UI framework,"
     },
     {
       "id": "gh:/ag-ui-protocol/ag-ui",
@@ -4143,7 +4251,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Ag Ui",
+      "originalDescription": "Agents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for a human, and spawn subagents, and every framework does it differently. AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and…",
+      "originalCore": "Agents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for"
     },
     {
       "id": "gh:/ChromeDevTools/chrome-devtools-mcp",
@@ -4172,7 +4283,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Chrome Devtools Mcp",
+      "originalDescription": "Chrome and automatically wait for action results.",
+      "originalCore": "Chrome and automatically wait for action results."
     },
     {
       "id": "gh:/tidain/YunX-Desktop",
@@ -4201,7 +4315,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "YunX-Desktop",
+      "originalDescription": "| UI | Compose Multiplatform（Desktop）+ Material 3 |",
+      "originalCore": "| UI | Compose Multiplatform（Desktop）+ Material 3 |"
     },
     {
       "id": "gh:/CYQawa/YunX",
@@ -4230,7 +4347,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Yunx",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/pingdotgg/t3code",
@@ -4261,7 +4381,10 @@
       "badges": [
         "🔥最爆",
         "📈最热"
-      ]
+      ],
+      "originalName": "T3Code",
+      "originalDescription": "- Fast. Performance is a feature here. We measure it, and we treat a dropped frame as a bug.",
+      "originalCore": "- Fast. Performance is a feature here. We measure it, and we treat a dropped frame as a bug."
     },
     {
       "id": "gh:/sherlock-project/sherlock",
@@ -4291,7 +4414,10 @@
       "badges": [
         "🔥最爆",
         "📈最热"
-      ]
+      ],
+      "originalName": "sherlock",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/milind-soni/OpenMausBot",
@@ -4322,7 +4448,10 @@
       "badges": [
         "🔥最爆",
         "📈最热"
-      ]
+      ],
+      "originalName": "Openmausbot",
+      "originalDescription": "One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by Grok Bot —",
+      "originalCore": "One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by G"
     },
     {
       "id": "gh:/elementalsouls/Claude-BugHunter",
@@ -4352,7 +4481,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Claude-BugHunter",
+      "originalDescription": "- Think — bb-methodology + redteam-mindset : the 5-phase non-linear workflow, critical-thinking framework, and red-team operator discipline.",
+      "originalCore": "- Think — bb-methodology + redteam-mindset : the 5-phase non-linear workflow, critical-thinking framework, and red-team "
     },
     {
       "id": "gh:/HKUDS/DeepTutor",
@@ -4381,7 +4513,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Deeptutor",
+      "originalDescription": "DeepTutor is an agent-native learning workspace that connects tutoring, research, creation, and practice in one extensible system.",
+      "originalCore": "DeepTutor is an agent-native learning workspace that connects tutoring, research, creation, and practice in one extensib"
     },
     {
       "id": "gh:/heygen-com/hyperframes",
@@ -4411,7 +4546,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Hyperframes",
+      "originalDescription": "Underneath, HyperFrames is a free, open-source framework Apache 2.0 for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind…",
+      "originalCore": "Underneath, HyperFrames is a free, open-source framework Apache 2.0 for turning HTML, CSS, JavaScript, media and seekabl"
     },
     {
       "id": "gh:/anthropics/skills",
@@ -4440,7 +4578,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "skills",
+      "originalDescription": "Many skills in this repo are open source Apache 2.0 . We've also included the document creation & editing skills that power Claude's document capabilities under the hood in the skills/docx ./skills/docx , skills/pdf ./skills/pdf , skills/pptx ./skills/pptx , and skills/xlsx ./skills/xlsx…",
+      "originalCore": "Many skills in this repo are open source Apache 2.0 . We've also included the document creation & editing skills that po"
     },
     {
       "id": "gh:/thedotmack/claude-mem",
@@ -4470,7 +4611,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "claude-mem",
+      "originalDescription": "Restart Claude Code. Context from previous sessions will automatically appear in new sessions.",
+      "originalCore": "Restart Claude Code. Context from previous sessions will automatically appear in new sessions."
     },
     {
       "id": "gh:/tashfeenahmed/freellmapi",
@@ -4500,7 +4644,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Freellmapi",
+      "originalDescription": "Every serious AI lab now offers a free tier, a few million tokens a month, a few thousand requests a day. On its own each tier is a toy. Stacked together, they add up to roughly 10.1 billion tokens per month of working inference capacity, across 736 model families / 1,313 provider endpoints from…",
+      "originalCore": "Every serious AI lab now offers a free tier, a few million tokens a month, a few thousand requests a day. On its own eac"
     },
     {
       "id": "gh:/D4Vinci/Scrapling",
@@ -4530,7 +4677,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Scrapling",
+      "originalDescription": "Scrapling is a Python Web Scraping framework that brings fast HTTP requests, stealth browsers, powerful parsing, and concurrent crawling into one library.",
+      "originalCore": "Scrapling is a Python Web Scraping framework that brings fast HTTP requests, stealth browsers, powerful parsing, and con"
     },
     {
       "id": "gh:/blader/humanizer",
@@ -4560,7 +4710,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "humanizer",
+      "originalDescription": "Humanizer makes AI-written text sound like a person wrote it, without changing what it says. It is built on Wikipedia's Signs of AI writing of AI writing , the guide Wikipedia editors use to catch AI-generated text, and it works in Claude Code, Codex, and any other agent that supports skills.",
+      "originalCore": "Humanizer makes AI-written text sound like a person wrote it, without changing what it says. It is built on Wikipedia's "
     },
     {
       "id": "gh:/mvanhorn/last30days-skill",
@@ -4590,7 +4743,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "last30days-skill",
+      "originalDescription": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds.",
+      "originalCore": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your t"
     },
     {
       "id": "gh:/harry0703/MoneyPrinterTurbo",
@@ -4620,7 +4776,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Moneyprinterturbo",
+      "originalDescription": "| macOS | ~/Library/Application Support/MoneyPrinterTurbo |",
+      "originalCore": "| macOS | ~/Library/Application Support/MoneyPrinterTurbo |"
     },
     {
       "id": "gh:/AgriciDaniel/claude-seo",
@@ -4650,7 +4809,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "claude-seo",
+      "originalDescription": "Claude SEO is a free SEO plugin for Claude Code. Give it any website and it runs a full SEO audit in 10 to 15 minutes, then hands you a clear action plan, sorted by what matters most.",
+      "originalCore": "Claude SEO is a free SEO plugin for Claude Code. Give it any website and it runs a full SEO audit in 10 to 15 minutes, t"
     },
     {
       "id": "gh:/kajisho5/ffmpeg-skill",
@@ -4680,7 +4842,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "ffmpeg-skill",
+      "originalDescription": "ffmpeg-skill is an Agent Skill for Claude Code, Cursor, Codex and any agent that reads SKILL.md . It teaches the agent a fixed workflow probe → edit losslessly where possible → check → verify and ships 41 tools that do the actual work with ffmpeg / ffprobe : cut, join, silence removal, fit to…",
+      "originalCore": "ffmpeg-skill is an Agent Skill for Claude Code, Cursor, Codex and any agent that reads SKILL.md . It teaches the agent a"
     },
     {
       "id": "gh:/remotion-dev/remotion",
@@ -4710,7 +4875,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "remotion",
+      "originalDescription": "- Design systems : Create a library of animated assets for your organization.",
+      "originalCore": "- Design systems : Create a library of animated assets for your organization."
     },
     {
       "id": "gh:/TauricResearch/TradingAgents",
@@ -4739,7 +4907,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Tradingagents",
+      "originalDescription": "Type a question and press Enter. Every figure in the answer is marked with its source, and a numbered list of",
+      "originalCore": "Type a question and press Enter. Every figure in the answer is marked with its source, and a numbered list of"
     },
     {
       "id": "gh:/NationalSecurityAgency/ghidra",
@@ -4768,7 +4939,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Ghidra",
+      "originalDescription": "Ghidra is a software reverse engineering SRE framework created and maintained by the",
+      "originalCore": "Ghidra is a software reverse engineering SRE framework created and maintained by the"
     },
     {
       "id": "gh:/Jakeschincariol/instagram-agent-skill",
@@ -4798,7 +4972,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "instagram-agent-skill",
+      "originalDescription": "One scores your profile out of 100 and rewrites what lost points. One plans the",
+      "originalCore": "One scores your profile out of 100 and rewrites what lost points. One plans the"
     },
     {
       "id": "gh:/CopilotKit/OpenBot",
@@ -4828,7 +5005,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Openbot",
+      "originalDescription": "Your agent stack. AG-UI supported-integrations has first-class integrations across the major agent frameworks and harnesses, including Anthropic's Claude Agent SDK, Microsoft Agent Framework and Agent Harness, Google ADK, AWS Strands, Oracle Agent Spec, LangChain, Mastra, Pydantic AI, Agno, and…",
+      "originalCore": "Your agent stack. AG-UI supported-integrations has first-class integrations across the major agent frameworks and harnes"
     },
     {
       "id": "gh:Blankj/AndroidUtilCode",
@@ -4858,7 +5038,10 @@
       "badges": [
         "🔥最爆",
         "🏆经典"
-      ]
+      ],
+      "originalName": "Androidutilcode",
+      "originalDescription": "AndroidUtilCode readme :fire: is a powerful & easy to use library for Android. This library encapsulates the functions that commonly used in Android development which have complete demo and unit test. By using it's encapsulated APIs, you can greatly improve the development efficiency. The program…",
+      "originalCore": "AndroidUtilCode readme :fire: is a powerful & easy to use library for Android. This library encapsulates the functions t"
     },
     {
       "id": "gh:youhunwl/TVAPP",
@@ -4889,7 +5072,10 @@
       "badges": [
         "🔥最爆",
         "🏆经典"
-      ]
+      ],
+      "originalName": "Tvapp",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:pppscn/SmsForwarder",
@@ -4920,7 +5106,10 @@
       "badges": [
         "🔥最爆",
         "🏆经典"
-      ]
+      ],
+      "originalName": "Smsforwarder",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:kivy/kivy",
@@ -4950,7 +5139,10 @@
       "translated": true,
       "badges": [
         "🏆经典"
-      ]
+      ],
+      "originalName": "Kivy",
+      "originalDescription": "Are you having trouble using the Kivy framework, or any of its related projects?",
+      "originalCore": "Are you having trouble using the Kivy framework, or any of its related projects?"
     },
     {
       "id": "gh:organicmaps/organicmaps",
@@ -4980,7 +5172,10 @@
       "translated": true,
       "badges": [
         "🏆经典"
-      ]
+      ],
+      "originalName": "Organicmaps",
+      "originalDescription": "Organic Maps is a privacy-first offline maps & GPS app for hiking, cycling, biking, and driving. Absolutely free. No ads. No tracking. Created and maintained by MapsWithMe MAPS.ME founders, developed with love by the open-source community. Powered by OpenStreetMap data. Installed by over 6 million…",
+      "originalCore": "Organic Maps is a privacy-first offline maps & GPS app for hiking, cycling, biking, and driving. Absolutely free. No ads"
     },
     {
       "id": "gh:LawnchairLauncher/lawnchair",
@@ -5007,7 +5202,10 @@
       "rank": 6,
       "metric": "⭐ 14,037",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Lawnchair",
+      "originalDescription": "Lawnchair is a free, open-source home app for Android. Taking Launcher3—Android’s default home app—as a starting point, it ports Pixel Launcher features and introduces rich customization options.",
+      "originalCore": "Lawnchair is a free, open-source home app for Android. Taking Launcher3—Android’s default home app—as a starting point, "
     },
     {
       "id": "gh:Shabinder/SpotiFlyer",
@@ -5034,7 +5232,10 @@
       "rank": 7,
       "metric": "⭐ 11,338",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Spotiflyer",
+      "originalDescription": "Supports- Playlist, Albums, Tracks. If You know Any Source for Episodes/Podcasts create an Issue sharing It.",
+      "originalCore": "Supports- Playlist, Albums, Tracks. If You know Any Source for Episodes/Podcasts create an Issue sharing It."
     },
     {
       "id": "gh:MorpheApp/morphe-manager",
@@ -5061,7 +5262,10 @@
       "rank": 8,
       "metric": "⭐ 10,946",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "morphe-manager",
+      "originalDescription": "Modern apps are full of ads and dark patterns designed to grab your attention. Morphe patches them at the bytecode level - modifying the app directly on your device, without any of your data leaving it. The result is a cleaner version of the app you already know, exactly the way you want it.",
+      "originalCore": "Modern apps are full of ads and dark patterns designed to grab your attention. Morphe patches them at the bytecode level"
     },
     {
       "id": "gh:H-M-H/Weylus",
@@ -5088,7 +5292,10 @@
       "rank": 9,
       "metric": "⭐ 9,817",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Weylus",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:X-PLUG/MobileAgent",
@@ -5115,7 +5322,10 @@
       "rank": 10,
       "metric": "⭐ 9,413",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Mobileagent",
+      "originalDescription": "- Mobile-Agent-v3 is a cross-platform multi-agent framework based on GUI-Owl. It provides capabilities such as planning, progress management, reflection, and memory.",
+      "originalCore": "- Mobile-Agent-v3 is a cross-platform multi-agent framework based on GUI-Owl. It provides capabilities such as planning,"
     },
     {
       "id": "gh:rikkahub/rikkahub",
@@ -5142,7 +5352,10 @@
       "rank": 11,
       "metric": "⭐ 9,264",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Rikkahub",
+      "originalDescription": "A native Android LLM chat client that supports switching between different providers for",
+      "originalCore": "A native Android LLM chat client that supports switching between different providers for"
     },
     {
       "id": "gh:ColorfulCat/AndroidLibs",
@@ -5169,7 +5382,10 @@
       "rank": 12,
       "metric": "⭐ 7,993",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Androidlibs",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:shiaho777/web-to-app",
@@ -5196,7 +5412,10 @@
       "rank": 13,
       "metric": "⭐ 7,372",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Web To App",
+      "originalDescription": "- It runs real server runtimes on-device. Node.js, PHP, Python, Go, and WordPress are fork+exec'd as native binaries straight from app storage — like Termux, packaged into an installable APK. URL-wrapper tools cannot do this at all.",
+      "originalCore": "- It runs real server runtimes on-device. Node.js, PHP, Python, Go, and WordPress are fork+exec'd as native binaries str"
     },
     {
       "id": "gh:Tapadoo/Alerter",
@@ -5223,7 +5442,10 @@
       "rank": 14,
       "metric": "⭐ 5,502",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Alerter",
+      "originalDescription": "This library aims to overcome the limitations of Toasts and Snackbars, while reducing the",
+      "originalCore": "This library aims to overcome the limitations of Toasts and Snackbars, while reducing the"
     },
     {
       "id": "gh:youlookwhat/CloudReader",
@@ -5250,7 +5472,10 @@
       "rank": 15,
       "metric": "⭐ 5,014",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Cloudreader",
+      "originalDescription": "A netease cloud music based UI, using wanandroid Api development accord with Google Material Desgin reading class open source projects.",
+      "originalCore": "A netease cloud music based UI, using wanandroid Api development accord with Google Material Desgin reading class open s"
     },
     {
       "id": "gh:nisrulz/app-privacy-policy-generator",
@@ -5277,7 +5502,10 @@
       "rank": 16,
       "metric": "⭐ 5,005",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "App Privacy Policy Generator",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:M66B/FairEmail",
@@ -5304,7 +5532,10 @@
       "rank": 17,
       "metric": "⭐ 4,832",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Fairemail",
+      "originalDescription": "Fully featured, open source, privacy oriented email app for Android",
+      "originalCore": "Fully featured, open source, privacy oriented email app for Android"
     },
     {
       "id": "gh:EhViewer-NekoInverter/EhViewer",
@@ -5331,7 +5562,10 @@
       "rank": 18,
       "metric": "⭐ 3,841",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Ehviewer",
+      "originalDescription": "you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation,",
+      "originalCore": "you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Soft"
     },
     {
       "id": "gh:artsy/eigen",
@@ -5358,7 +5592,10 @@
       "rank": 19,
       "metric": "⭐ 3,793",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Eigen",
+      "originalDescription": "- Point People point people : Brian Beckerle brian github profile , Mounir Dhahri mounir github profile , George Kartalis george github profile",
+      "originalCore": "- Point People point people : Brian Beckerle brian github profile , Mounir Dhahri mounir github profile , George Kartali"
     },
     {
       "id": "gh:UnevenSoftware/LeafPic",
@@ -5385,7 +5622,10 @@
       "rank": 20,
       "metric": "⭐ 3,260",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Leafpic",
+      "originalDescription": "LeafPic is a fluid, material-designed alternative gallery, it also is ad-free and open source under GPLv3 license. It doesn't miss any of the main features of a stock gallery, we also have in plan to add some useful feature.</br",
+      "originalCore": "LeafPic is a fluid, material-designed alternative gallery, it also is ad-free and open source under GPLv3 license. It do"
     },
     {
       "id": "gh:ccch1mneyyy/dsh-Go",
@@ -5415,7 +5655,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Dsh Go",
+      "originalDescription": "DSH BETA TOKEN FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon",
+      "originalCore": "DSH BETA TOKEN FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon"
     },
     {
       "id": "gh:BeyondDimension/SteamTools",
@@ -5444,7 +5687,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Steamtools",
+      "originalDescription": "Open Source Components for Xamarin",
+      "originalCore": "Open Source Components for Xamarin"
     },
     {
       "id": "gh:maxrave-dev/SimpMusic",
@@ -5471,7 +5717,10 @@
       "rank": 3,
       "metric": "⭐ 14,005",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Simpmusic",
+      "originalDescription": "- Library sync between your phone and your computer: likes, followed artists, saved albums and podcasts, playlists and listening history NEW",
+      "originalCore": "- Library sync between your phone and your computer: likes, followed artists, saved albums and podcasts, playlists and l"
     },
     {
       "id": "gh:venera-app/venera",
@@ -5498,7 +5747,10 @@
       "rank": 4,
       "metric": "⭐ 11,524",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Venera",
+      "originalDescription": "- View comments, tags, and other information of comics if the source supports",
+      "originalCore": "- View comments, tags, and other information of comics if the source supports"
     },
     {
       "id": "gh:niedev/RTranslator",
@@ -5526,7 +5778,10 @@
       "rank": 5,
       "metric": "⭐ 10,730",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Rtranslator",
+      "originalDescription": "RTranslator is the world's first open source real-time translation app.",
+      "originalCore": "RTranslator is the world's first open source real-time translation app."
     },
     {
       "id": "gh:CeuiLiSA/Pixiv-Shaft",
@@ -5553,7 +5808,10 @@
       "rank": 6,
       "metric": "⭐ 8,450",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Pixiv-Shaft",
+      "originalDescription": "This project is under the MIT License. See the LICENSE LICENSE file for the full license text.",
+      "originalCore": "This project is under the MIT License. See the LICENSE LICENSE file for the full license text."
     },
     {
       "id": "gh:moonlight-stream/moonlight-android",
@@ -5580,7 +5838,10 @@
       "rank": 7,
       "metric": "⭐ 7,635",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "moonlight-android",
+      "originalDescription": "In moonlight-android/, create a file called ‘local.properties’. Add an ‘ndk.dir=’ property to the local.properties file and set it equal to your NDK directory.",
+      "originalCore": "In moonlight-android/, create a file called ‘local.properties’. Add an ‘ndk.dir=’ property to the local.properties file "
     },
     {
       "id": "gh:plainhub/plain-app",
@@ -5607,7 +5868,10 @@
       "rank": 8,
       "metric": "⭐ 7,293",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "plain-app",
+      "originalDescription": "PlainApp is a free, open-source Android app that turns your phone into a self-hosted management hub you can access from any web browser on the same network — no accounts, no cloud, no subscriptions. Whether you need to transfer files, read SMS, browse photos, or mirror your screen, PlainApp puts…",
+      "originalCore": "PlainApp is a free, open-source Android app that turns your phone into a self-hosted management hub you can access from "
     },
     {
       "id": "gh:reqable/reqable-app",
@@ -5634,7 +5898,10 @@
       "rank": 9,
       "metric": "⭐ 6,997",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "reqable-app",
+      "originalDescription": "⚠️ Note: Reqable is not an open-source project. This repository is used solely for issue tracking, feature requests, and user feedback.",
+      "originalCore": "⚠️ Note: Reqable is not an open-source project. This repository is used solely for issue tracking, feature requests, and"
     },
     {
       "id": "gh:gsantner/markor",
@@ -5661,7 +5928,10 @@
       "rank": 10,
       "metric": "⭐ 6,490",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Markor",
+      "originalDescription": "The Mermaid diagram library was updated from 11.6.0 to 11.17.2, bringing improved rendering and new diagram types.",
+      "originalCore": "The Mermaid diagram library was updated from 11.6.0 to 11.17.2, bringing improved rendering and new diagram types."
     },
     {
       "id": "gh:awesome-android-root/awesome-android-root",
@@ -5688,7 +5958,10 @@
       "rank": 11,
       "metric": "⭐ 6,356",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "awesome-android-root",
+      "originalDescription": "Every entry links to its primary source GitHub, F-Droid, or the project site and carries license and framework badges, so you can check a tool before you install it.",
+      "originalCore": "Every entry links to its primary source GitHub, F-Droid, or the project site and carries license and framework badges, s"
     },
     {
       "id": "gh:czy0729/Bangumi",
@@ -5716,7 +5989,10 @@
       "rank": 12,
       "metric": "⭐ 6,288",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Bangumi",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:celzero/rethink-app",
@@ -5743,7 +6019,10 @@
       "rank": 13,
       "metric": "⭐ 5,998",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Rethink App",
+      "originalDescription": "Rethink supports forwarding TCP & UDP over SOCKS5, HTTP CONNECT, and WireGuard tunnels. Split-tunneling further helps run multiple such tunnels at the same time and lets users route different apps over different tunnels. For example, one could route Firefox over SOCKS5 connecting to Tor, Netflix…",
+      "originalCore": "Rethink supports forwarding TCP & UDP over SOCKS5, HTTP CONNECT, and WireGuard tunnels. Split-tunneling further helps ru"
     },
     {
       "id": "gh:k0shk0sh/FastHub",
@@ -5770,7 +6049,10 @@
       "rank": 14,
       "metric": "⭐ 5,745",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Fasthub",
+      "originalDescription": "Yet another open-source GitHub client app but unlike any other app, FastHub was built from scratch.",
+      "originalCore": "Yet another open-source GitHub client app but unlike any other app, FastHub was built from scratch."
     },
     {
       "id": "gh:Tapadoo/Alerter",
@@ -5797,7 +6079,10 @@
       "rank": 15,
       "metric": "⭐ 5,502",
       "translated": true,
-      "badges": []
+      "badges": [],
+      "originalName": "Alerter",
+      "originalDescription": "This library aims to overcome the limitations of Toasts and Snackbars, while reducing the",
+      "originalCore": "This library aims to overcome the limitations of Toasts and Snackbars, while reducing the"
     },
     {
       "id": "gh:affaan-m/ECC",
@@ -5827,7 +6112,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Ecc",
+      "originalDescription": "ECC is MIT-licensed open source. It works best with Claude Code today, has native Codex and Qoder plugin paths, and provides capability-limited adapters for Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen, and other harnesses. See the support status matrix platform-support before…",
+      "originalCore": "ECC is MIT-licensed open source. It works best with Claude Code today, has native Codex and Qoder plugin paths, and prov"
     },
     {
       "id": "gh:ohmyzsh/ohmyzsh",
@@ -5857,7 +6145,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Ohmyzsh",
+      "originalDescription": "Oh My Zsh is an open source, community-driven framework for managing your zsh",
+      "originalCore": "Oh My Zsh is an open source, community-driven framework for managing your zsh"
     },
     {
       "id": "gh:excalidraw/excalidraw",
@@ -5886,7 +6177,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Excalidraw",
+      "originalDescription": "The Excalidraw editor npm package supports:",
+      "originalCore": "The Excalidraw editor npm package supports:"
     },
     {
       "id": "gh:rtk-ai/rtk",
@@ -5916,7 +6210,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Rtk",
+      "originalDescription": "Hand heavy reads to a cheaper model, compress more than bash, clean the API traffic without breaking the prompt cache. One agent-agnostic file: start from a built-in, install one someone shared, or write and share your own.",
+      "originalCore": "Hand heavy reads to a cheaper model, compress more than bash, clean the API traffic without breaking the prompt cache. O"
     },
     {
       "id": "gh:ayghri/i-have-adhd",
@@ -5945,7 +6242,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "i-have-adhd",
+      "originalDescription": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this helps!\"",
+      "originalCore": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this hel"
     },
     {
       "id": "gh:files-community/Files",
@@ -5974,7 +6274,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Files",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:sxyazi/yazi",
@@ -6003,7 +6306,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "yazi",
+      "originalDescription": "Yazi means \"duck\" is a terminal file manager written in Rust, based on non-blocking async I/O. It aims to provide an efficient, user-friendly, and customizable file management experience.",
+      "originalCore": "Yazi means \"duck\" is a terminal file manager written in Rust, based on non-blocking async I/O. It aims to provide an eff"
     },
     {
       "id": "gh:ShareX/ShareX",
@@ -6033,7 +6339,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Sharex",
+      "originalDescription": "ShareX is a free and open source screenshot tool, screen recorder, file sharing tool and productivity application for Windows. It is designed for users who need fast screen capture, powerful screenshot editing, automated sharing, custom upload destinations and practical utilities in one lightweight…",
+      "originalCore": "ShareX is a free and open source screenshot tool, screen recorder, file sharing tool and productivity application for Wi"
     },
     {
       "id": "gh:CorentinTh/it-tools",
@@ -6062,7 +6371,10 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "It Tools",
+      "originalDescription": "To create a new tool, there is a script that generate the boilerplate of the new tool, simply run:",
+      "originalCore": "To create a new tool, there is a script that generate the boilerplate of the new tool, simply run:"
     },
     {
       "id": "gh:khoj-ai/khoj",
@@ -6092,11 +6404,14 @@
       "translated": true,
       "badges": [
         "🔥最爆"
-      ]
+      ],
+      "originalName": "Khoj",
+      "originalDescription": "Meet 🌶️ Pipali - our open-source AI coworker that runs on your computer.",
+      "originalCore": "Meet 🌶️ Pipali - our open-source AI coworker that runs on your computer."
     }
   ],
   "reports": {
-    "generatedAt": "2026-11-28 19:09",
+    "generatedAt": "2026-11-28 19:31",
     "summary": {
       "total": 216,
       "domestic": 111,

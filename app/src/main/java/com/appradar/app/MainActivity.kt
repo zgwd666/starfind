@@ -517,11 +517,14 @@ fun AppCard(app: AppItem, onClick: () -> Unit) {
             Spacer(Modifier.width(11.dp))
             Column(modifier = Modifier.weight(1f)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(app.name, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = TextMain,
+                    // 海外应用：英文原名为主，中文译名次之；国内应用：中文名
+                    val title = if (app.region == "overseas" && app.originalName.isNotBlank()) app.originalName else app.name
+                    Text(title, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = TextMain,
                         modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    if (app.translated) Text("中", fontSize = 9.sp, color = BrandDeep,
-                        modifier = Modifier.clip(RoundedCornerShape(4.dp)).background(BrandDeep.copy(0.1f)).padding(horizontal = 4.dp))
                     if (app.region == "overseas") Text("🌍", fontSize = 11.sp)
+                }
+                if (app.region == "overseas" && app.originalName.isNotBlank() && app.originalName != app.name) {
+                    Text(app.name, fontSize = 11.sp, color = BrandDeep, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 Spacer(Modifier.height(3.dp))
                 Text(app.core, fontSize = 12.sp, color = TextSub, maxLines = 2,
@@ -567,11 +570,15 @@ fun DetailScreen(app: AppItem, onBack: () -> Unit) {
                     AppIcon(app, 72)
                     Spacer(Modifier.width(14.dp))
                     Column(modifier = Modifier.weight(1f)) {
-                        Text(app.name, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = TextMain)
+                        val detailTitle = if (app.region == "overseas" && app.originalName.isNotBlank()) app.originalName else app.name
+                        Text(detailTitle, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = TextMain)
+                        if (app.region == "overseas" && app.originalName.isNotBlank() && app.originalName != app.name) {
+                            Text("中文：${app.name}", fontSize = 12.sp, color = BrandDeep)
+                        }
                         Spacer(Modifier.height(5.dp))
                         Text("分类：${app.category}${if (app.subCategory.isNotBlank()) " · ${app.subCategory}" else ""}", fontSize = 12.sp, color = Brand)
                         Text("榜单排名：#${app.rank}${if (app.metric.isNotBlank()) " · ${app.metric}" else ""}", fontSize = 11.sp, color = TextFaint)
-                        if (app.translated) Text("内容已翻译成中文", fontSize = 10.sp, color = BrandDeep)
+                        if (app.translated) Text("中文为翻译，英文为原文", fontSize = 10.sp, color = BrandDeep)
                     }
                 }
                 Spacer(Modifier.height(12.dp))
@@ -592,7 +599,16 @@ fun DetailScreen(app: AppItem, onBack: () -> Unit) {
             item { SectionTitle("🎯 核心功能") }
             item {
                 Card(modifier = Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {
-                    Text(app.core, modifier = Modifier.padding(15.dp), fontSize = 14.sp, lineHeight = 22.sp, color = Color(0xFF334155))
+                    Column(modifier = Modifier.padding(15.dp)) {
+                        // 海外应用：英文原文在前，中文翻译另起一行
+                        if (app.region == "overseas" && app.originalCore.isNotBlank()) {
+                            Text(app.originalCore, fontSize = 13.sp, lineHeight = 20.sp, color = Color(0xFF64748B))
+                            Spacer(Modifier.height(8.dp))
+                            Text("中文翻译：${app.core}", fontSize = 14.sp, lineHeight = 22.sp, color = Color(0xFF334155))
+                        } else {
+                            Text(app.core, fontSize = 14.sp, lineHeight = 22.sp, color = Color(0xFF334155))
+                        }
+                    }
                 }
                 Spacer(Modifier.height(14.dp))
             }
@@ -600,7 +616,15 @@ fun DetailScreen(app: AppItem, onBack: () -> Unit) {
                 item { SectionTitle("📖 详细介绍") }
                 item {
                     Card(modifier = Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {
-                        Text(app.description, modifier = Modifier.padding(15.dp), fontSize = 13.sp, lineHeight = 21.sp, color = Color(0xFF475569))
+                        Column(modifier = Modifier.padding(15.dp)) {
+                            if (app.region == "overseas" && app.originalDescription.isNotBlank()) {
+                                Text(app.originalDescription, fontSize = 12.sp, lineHeight = 19.sp, color = Color(0xFF94A3B8))
+                                Spacer(Modifier.height(8.dp))
+                                Text("中文翻译：${app.description}", fontSize = 13.sp, lineHeight = 21.sp, color = Color(0xFF475569))
+                            } else {
+                                Text(app.description, fontSize = 13.sp, lineHeight = 21.sp, color = Color(0xFF475569))
+                            }
+                        }
                     }
                     Spacer(Modifier.height(14.dp))
                 }
