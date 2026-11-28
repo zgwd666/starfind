@@ -15,8 +15,8 @@ import java.net.URL
 object Repository {
     private val json = Json { ignoreUnknownKeys = true; isLenient = true }
     private const val CACHE_FILE = "apps_cache.json"
-    // 内置默认云端地址（GitHub Pages），用户可在 ☁️ 设置中覆盖
-    private const val DEFAULT_REMOTE_URL = "https://zgwd666.github.io/starfind/apps.json"
+    // 内置默认云端地址（raw 直链，推送即生效无 CDN 缓存），用户可在 ☁️ 设置中覆盖
+    private const val DEFAULT_REMOTE_URL = "https://raw.githubusercontent.com/zgwd666/starfind/main/docs/apps.json"
 
     /** 从 SharedPreferences 读取用户配置的数据源 URL，未配置则用内置默认地址 */
     fun getRemoteUrl(context: Context): String =
