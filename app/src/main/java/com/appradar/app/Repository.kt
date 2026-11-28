@@ -23,10 +23,11 @@ object Repository {
     private const val KEY_REMOTE_URL = "remote_url"
     private const val KEY_UPDATED_AT = "remote_updated_at"
 
-    /** 内置镜像源，按国内可达性排序；逐个尝试，成功即止。
-     *  注意：不用 @main 分支标签——jsdelivr 对 @main 缓存顽固，推送后长期返回旧数据。
-     *  无分支路径走默认分支，缓存随推送正常刷新。 */
+    /** 内置镜像源，按「数据新鲜度 + 国内可达性」排序；逐个尝试，成功即止。
+     *  GitHub Pages 为首选：推送后官方 CDN 自动更新，缓存可靠（jsdelivr 的分支/无分支路径
+     *  均存在推送后长期返回旧数据的问题，@commit-hash 才强一致但 APP 无法动态感知）。 */
     private val DEFAULT_SOURCES = listOf(
+        "https://zgwd666.github.io/starfind/apps.json",
         "https://cdn.jsdelivr.net/gh/zgwd666/starfind/docs/apps.json",
         "https://cdn.jsdelivr.net/gh/zgwd666/starfind@main/docs/apps.json",
         "https://raw.githubusercontent.com/zgwd666/starfind/main/docs/apps.json",

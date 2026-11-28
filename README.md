@@ -19,7 +19,8 @@
 ## 🌐 云端部署（已完成）
 
 - **仓库**：https://github.com/zgwd666/starfind
-- **云端数据**：https://cdn.jsdelivr.net/gh/zgwd666/starfind/docs/apps.json（jsdelivr 镜像，国内可达；不用 @main 标签避免缓存死锁）
+- **云端数据**：https://zgwd666.github.io/starfind/apps.json（GitHub Pages 官方 CDN，推送后自动更新、缓存可靠）
+- **备用镜像**：jsdelivr（无分支 / @main）→ raw，APP 自动轮询容灾
 - **自动更新**：GitHub Actions 每天北京时间 8:00 / 18:00 自动抓取并提交
 - APP 顶部 ☁️ 按钮可手动修改数据源地址（留空则自动轮询内置镜像）
 

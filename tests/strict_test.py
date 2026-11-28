@@ -164,10 +164,10 @@ for p in ["docs/apps.json", "apps-preview.json"]:
 wf = open(os.path.join(ROOT, ".github", "workflows", "daily-update.yml")).read()
 check("restore_en.py" in wf, "workflow 含英文恢复步骤")
 check("apps-preview.json" in wf, "workflow 同步 preview 数据")
-# Repository 无 @main 作为首选
+# Repository 首选 GitHub Pages（数据新鲜度最好），且避开 @main 作为首选
 repo = open(os.path.join(ROOT, "app", "src", "main", "java", "com", "appradar", "app", "Repository.kt")).read()
 first_url = re.search(r"DEFAULT_SOURCES = listOf\(\s*\"([^\"]+)\"", repo)
-check(first_url and "@main" not in first_url.group(1), "默认数据源避开 @main 缓存", first_url.group(1) if first_url else "未找到")
+check(first_url and "github.io" in first_url.group(1), "默认源为 GitHub Pages", first_url.group(1) if first_url else "未找到")
 check("Accept-Encoding" in repo and "gzip" in repo, "启用 gzip 压缩传输")
 check("GZIPInputStream" in repo, "gzip 解压处理")
 
