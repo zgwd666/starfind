@@ -421,15 +421,29 @@ fun ResultHeader(title: String, subtitle: String? = null) {
 
 @Composable
 fun AppIcon(app: AppItem, size: Int = 48) {
+    // 用应用名 hash 生成稳定的渐变色，让每个应用有辨识度
+    val hash = app.name.fold(0) { acc, c -> acc * 31 + c.code }
+    val hue = (hash and 0x7FFFFFFF) % 360
+    val colorA = Color.hsv(hue.toFloat(), 0.62f, 0.85f)
+    val colorB = Color.hsv(((hue + 40) % 360).toFloat(), 0.68f, 0.62f)
+
     if (app.icon.isNotBlank()) {
-        AsyncImage(model = app.icon, contentDescription = app.name,
-            modifier = Modifier.size(size.dp).clip(RoundedCornerShape(12.dp)), contentScale = ContentScale.Crop)
-    } else {
-        Box(modifier = Modifier.size(size.dp).clip(RoundedCornerShape(12.dp))
-            .background(Brush.linearGradient(listOf(Brand, BrandDeep))), contentAlignment = Alignment.Center) {
-            Text(app.iconLetter.ifBlank { app.name.take(1) }, color = Color.White,
-                fontSize = (size / 2).sp, fontWeight = FontWeight.Bold)
+        var failed by remember(app.icon) { mutableStateOf(false) }
+        if (!failed) {
+            AsyncImage(
+                model = app.icon, contentDescription = app.name,
+                modifier = Modifier.size(size.dp).clip(RoundedCornerShape(12.dp)),
+                contentScale = ContentScale.Crop,
+                onError = { failed = true },  // 网络图标加载失败自动降级
+            )
+            return
         }
+    }
+    // 字母兜底 + 个性化渐变
+    Box(modifier = Modifier.size(size.dp).clip(RoundedCornerShape(12.dp))
+        .background(Brush.linearGradient(listOf(colorA, colorB))), contentAlignment = Alignment.Center) {
+        Text(app.iconLetter.ifBlank { app.name.take(1) }, color = Color.White,
+            fontSize = (size / 2.2f).sp, fontWeight = FontWeight.Bold)
     }
 }
 

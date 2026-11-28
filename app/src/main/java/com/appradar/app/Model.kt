@@ -36,7 +36,6 @@ data class Category(
     val id: String,
     val name: String,
     val emoji: String,
-    val color: String,
 )
 
 @Serializable
@@ -87,7 +86,6 @@ data class ReportSection(
     val takeaways: List<Takeaway> = emptyList(),
     val categoryTrend: List<CategoryTrend> = emptyList(),
     val rising: List<ReportPick> = emptyList(),
-    val keywords: List<String> = emptyList(),
 )
 
 @Serializable
@@ -95,15 +93,8 @@ data class ReportSummary(
     val total: Int = 0,
     val domestic: Int = 0,
     val overseas: Int = 0,
-    val translated: Int = 0,
     val sources: Int = 0,
     val categories: Int = 0,
-)
-
-@Serializable
-data class CategoryCount(
-    val name: String,
-    val count: Int,
 )
 
 @Serializable
@@ -116,7 +107,6 @@ data class DataSource(
 data class Reports(
     val generatedAt: String = "",
     val summary: ReportSummary = ReportSummary(),
-    val topCategories: List<CategoryCount> = emptyList(),
     val dataSources: List<DataSource> = emptyList(),
     val globalInsights: List<String> = emptyList(),
     val keywords: List<String> = emptyList(),

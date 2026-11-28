@@ -22,15 +22,6 @@ from datetime import datetime, timezone, timedelta
 
 TRANS = "https://aidemo.youdao.com/trans"
 
-VALUE_PATTERNS = [
-    (r"(免费|无广告|开源|离线)", "💰", 1.5),
-    (r"(一键|自动|智能|AI)", "⚡", 1.3),
-    (r"(支持[^，。;；]{2,20}|兼容[^，。;；]{2,20})", "🔌", 1.2),
-    (r"(快速|极速|轻量|高效|省电)", "🚀", 1.2),
-    (r"(安全|隐私|加密|本地)", "🔒", 1.2),
-    (r"(多平台|跨平台|同步)", "🌐", 1.1),
-]
-
 # 中文停用词（用于关键词提取）
 STOPWORDS = set("""
 一个 一种 一款 这个 那个 可以 支持 使用 应用 功能 提供 用户 通过 以及 并且 但是
@@ -58,36 +49,107 @@ def translate(text):
         return text
 
 
-def value_highlights(desc, name, region, old_highlights):
-    """价值主张式亮点：短、准、一眼看到竞争力"""
-    text = desc or ""
-    if not text:
-        return ["轻量化设计，专注核心体验", f"{name} — 值得尝试"]
+# 卖点维度标签：匹配到关键词就打上对应标签，让亮点结构化
+SELLING_POINTS = [
+    (r"免费|无广告|不收费", "💰 免费无广告"),
+    (r"开源|open.?source|github", "🔓 开源透明"),
+    (r"离线|offline|无需联网|本地运行", "📴 离线可用"),
+    (r"AI|智能|人工智能|大模型|agent", "🤖 AI 智能"),
+    (r"一键|自动|批量|快捷", "⚡ 一键自动化"),
+    (r"支持[\d百千万]+|上百|近百|数百|多种|多个", "🎯 丰富资源"),
+    (r"隐私|加密|安全|不收集", "🔒 隐私安全"),
+    (r"跨平台|多平台|同步|Windows|Mac|iOS|Android", "🌐 多端同步"),
+    (r"极速|快速|轻量|高效|小巧|省电", "🚀 轻快高效"),
+    (r"专业|强大|领先|顶尖|领先", "💪 专业级"),
+]
 
-    sentences = [s.strip() for s in re.split(r"[。；;！!\n]", text) if len(s.strip()) >= 6]
+# 亮点压缩时反复去掉的冗余开头（循环剥离直到干净）
+REDUNDANT_PATTERNS = [
+    r"^(这款软件|这款应用|这款|本软件|本应用|该产品|该应用|该软件)",
+    r"^(它|此软件|此应用)",
+    r"^(是|为)(一款|一个|一款|一套|一款)",
+    r"^(专注于|致力于|提供了|提供|拥有|具有|采用|集)",
+    r"^(一款|一个|一套|的)",
+]
+
+
+def compress_point(sentence, name):
+    """把一句描述压缩成卖点短句：循环去主语/应用名/冗余开头"""
+    s = sentence.strip()
+    # 去掉应用名（中英文）
+    if name:
+        s = s.replace(name, "")
+    # 循环剥离冗余开头（最多 4 轮）
+    for _ in range(4):
+        changed = False
+        for pat in REDUNDANT_PATTERNS:
+            new = re.sub(pat, "", s).strip("，, 、：: ")
+            if new != s:
+                s = new
+                changed = True
+        if not changed:
+            break
+    return " ".join(s.split())
+
+
+def value_highlights(desc, name, core=""):
+    """深度价值亮点：卖点标签 + 具体卖点，避免与 core 重复"""
+    text = desc or core or ""
+    if not text:
+        return ["💡 专注核心体验，上手即用", "🎯 解决明确痛点"]
+
+    # 按句切分（含冒号后的产品特点列表）
+    sentences = [s.strip() for s in re.split(r"[。；;！!\n]", text) if len(s.strip()) >= 5]
+    # 用 core 作为去重基准（core 单独展示，亮点要提供增量信息）
+    core_norm = re.sub(r"\s", "", core)
+    core_chars = set(core_norm)
+
+    def dup_ratio(s):
+        """句子与 core 的字符重合率"""
+        sc = set(re.sub(r"\s", "", s))
+        return len(sc & core_chars) / max(len(sc), 1)
+
+    # 每句打分：卖点维度 + 数字 + 特异性
     scored = []
     for s in sentences:
+        # 过滤噪声句（版本号、栏目名、纯标点）
+        if re.match(r"^\d+[、.．]", s) or re.search(r"应用描述|产品特点|功能介绍|基本信|版本更新", s):
+            continue
         score = 0
-        for pattern, emoji, weight in VALUE_PATTERNS:
+        labels = []
+        for pattern, label in SELLING_POINTS:
             if re.search(pattern, s, re.I):
-                score += weight
+                score += 1.5
+                if label not in labels:
+                    labels.append(label)
         if re.search(r"\d", s):
-            score += 0.3
-        scored.append((score, s))
+            score += 0.8  # 具体数字是强卖点
+        if not labels:
+            score += 0.2  # 未命中卖点标签，基础分
+        # 与 core 重复的句子降权（但不淘汰，保证至少能产出亮点）
+        if dup_ratio(s) > 0.7:
+            score -= 1.0
+        scored.append((score, s, labels))
 
     scored.sort(key=lambda x: -x[0])
-    out = []
-    for score, s in scored[:3]:
-        clean = " ".join(s.split())
-        if len(clean) > 24:
-            cut = clean[:24]
-            pos = cut.rfind("，")
-            clean = (cut[:pos] if pos > 10 else cut) + "…"
-        out.append(clean)
 
-    if len(out) < 2:
-        out.append("专注核心功能，体验流畅")
-    return out[:3]
+    out = []
+    seen = set()
+    for score, s, labels in scored:
+        point = compress_point(s, name)
+        if len(point) < 6 or point in seen:
+            continue
+        seen.add(point)
+        if len(point) > 26:
+            cut = point[:26]
+            pos = cut.rfind("，")
+            point = (cut[:pos] if pos > 10 else cut) + "…"
+        label = labels[0] if labels else "✨ 核心亮点"
+        out.append(f"{label} · {point}")
+        if len(out) >= 3:
+            break
+
+    return out[:3] if out else ["💡 专注核心体验", "🎯 解决明确痛点"]
 
 
 def parse_metric(metric):
@@ -160,7 +222,6 @@ def generate_reports(apps):
 
     # 子分类分布（海外）
     sub_count = Counter(a.get("subCategory", "") for a in overseas if a.get("subCategory"))
-    top_subs = sub_count.most_common(5)
 
     # 标签分布
     badge_count = Counter(b for a in apps for b in a.get("badges", []))
@@ -170,7 +231,7 @@ def generate_reports(apps):
     keywords = [w for w, _ in keyword_freq(all_text, 12)]
 
     # ---- 各周期深度分析 ----
-    def build_section(period, title, subtitle, focus):
+    def build_section(period, title, subtitle):
         pool = [a for a in apps if a.get("period") == period]
         if not pool:
             return {"title": title, "subtitle": subtitle, "insight": "本期暂无数据", "picks": [],
@@ -299,10 +360,10 @@ def generate_reports(apps):
         "dataSources": data_sources,
         "globalInsights": global_insights,
         "keywords": keywords,
-        "daily": build_section("daily", f"{now.strftime('%m月%d日')} 应用日报", "24 小时热度速览", "daily"),
-        "weekly": build_section("weekly", f"{now.strftime('%Y年')}第{now.isocalendar()[1]}周 应用周报", "一周持续热门", "weekly"),
-        "monthly": build_section("monthly", f"{now.strftime('%Y年%m月')} 应用月报", "月度长青精选", "monthly"),
-        "yearly": build_section("yearly", f"{now.year} 年度应用报告", "年度经典总榜", "yearly"),
+        "daily": build_section("daily", f"{now.strftime('%m月%d日')} 应用日报", "24 小时热度速览"),
+        "weekly": build_section("weekly", f"{now.strftime('%Y年')}第{now.isocalendar()[1]}周 应用周报", "一周持续热门"),
+        "monthly": build_section("monthly", f"{now.strftime('%Y年%m月')} 应用月报", "月度长青精选"),
+        "yearly": build_section("yearly", f"{now.year} 年度应用报告", "年度经典总榜"),
     }
 
 
@@ -322,12 +383,12 @@ def main():
                     a["core"] = translate(a["core"])
                 a["highlights"] = [translate(h) for h in a.get("highlights", [])]
             a["highlights"] = value_highlights(
-                a.get("description", ""), a["name"], a["region"], a["highlights"]
+                a.get("description", ""), a["name"], core=a.get("core", "")
             )
 
     print("生成深度报告...")
     d["reports"] = generate_reports(d["apps"])
-    d["version"] = "0.4"
+    d["version"] = "0.5"
 
     json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"✅ 完成: {len(d['apps'])} 应用, 4 份深度报告, {len(d['reports']['globalInsights'])} 条全局洞察")
