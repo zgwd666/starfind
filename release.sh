@@ -53,11 +53,16 @@ if [ "$push_ok" -eq 0 ]; then
   exit 1
 fi
 
-# 5. 刷新 jsdelivr 缓存并验证云端
-echo "==> 刷新 CDN 缓存..."
-curl -s -m 20 "https://purge.jsdelivr.net/gh/zgwd666/starfind/docs/apps.json" >/dev/null || true
-CLOUD_VER=$(curl -s -m 20 "https://cdn.jsdelivr.net/gh/zgwd666/starfind/docs/apps.json" | python3 -c "import json,sys; print(json.load(sys.stdin)['version'])")
-echo "==> 云端版本: $CLOUD_VER"
+# 5. 验证云端（首选 GitHub Pages，带重试应对网络波动）
+echo "==> 验证云端数据..."
+CLOUD_VER=""
+for attempt in 1 2 3; do
+  CLOUD_VER=$(curl -s --compressed -m 15 "https://zgwd666.github.io/starfind/apps.json" | python3 -c "import json,sys; print(json.load(sys.stdin)['version'])" 2>/dev/null || true)
+  [ -n "$CLOUD_VER" ] && break
+  echo "    云端验证第 ${attempt} 次失败，重试..."
+  sleep 2
+done
+echo "==> 云端版本: ${CLOUD_VER:-获取失败}"
 if [ "$CLOUD_VER" != "$VERSION" ]; then
   echo "!! 警告: 云端版本 $CLOUD_VER 未同步到 $VERSION，请检查推送或稍后重试"
 else
