@@ -39,7 +39,19 @@ else
   git commit -m "$MSG"
 fi
 echo "==> 推送到 GitHub..."
-git push origin main
+push_ok=0
+for attempt in 1 2 3; do
+  if timeout 45 git push origin main; then
+    push_ok=1
+    break
+  fi
+  echo "    推送第 ${attempt} 次失败，重试..."
+  sleep 3
+done
+if [ "$push_ok" -eq 0 ]; then
+  echo "!! 推送 3 次均失败（网络波动），代码已 commit 到本地，稍后手动 git push origin main"
+  exit 1
+fi
 
 # 5. 刷新 jsdelivr 缓存并验证云端
 echo "==> 刷新 CDN 缓存..."
