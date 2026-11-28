@@ -10,3 +10,6 @@ local.properties
 __pycache__/
 *.pyc
 *.apk
+
+# 构建临时文件
+.kotlin/
