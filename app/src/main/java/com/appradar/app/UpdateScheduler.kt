@@ -56,7 +56,7 @@ object UpdateScheduler {
             val latest = Repository.checkRemote(context) ?: return false
             val localVersion = p.getString(KEY_LOCAL_VERSION, "") ?: ""
             if (latest.version != localVersion) {
-                Repository.load(context) // 拉取并写入缓存
+                Repository.fetchRemote(context) // 拉取并写入缓存（多源容灾）
                 p.edit().putString(KEY_LOCAL_VERSION, latest.version).apply()
                 true
             } else false

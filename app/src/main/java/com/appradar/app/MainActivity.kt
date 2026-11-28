@@ -35,6 +35,10 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
+import coil.request.ImageRequest
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 private val Brand = Color(0xFF6366F1)
 private val BrandDeep = Color(0xFF8B5CF6)
@@ -67,29 +71,48 @@ fun StarFindApp() {
     var loadError by remember { mutableStateOf(false) }
     var fromNetwork by remember { mutableStateOf(false) }
     var showSourceDialog by remember { mutableStateOf(false) }
+    // 数据源状态标签：本地秒开时立即显示，云端更新后刷新为云端时间
+    var dataStatus by remember { mutableStateOf("") }
 
-    suspend fun loadData(showToast: Boolean = false) {
-        isRefreshing = true
-        loadError = false
+    /** ① 本地秒开：只读缓存/assets，立即显示，绝不等网络 */
+    suspend fun loadLocal() {
         val result = withContext(Dispatchers.IO) {
-            try { Repository.load(context) } catch (e: Exception) { null }
+            try { Repository.loadLocal(context) } catch (e: Exception) { null }
         }
         if (result != null) {
             data = result.first
-            fromNetwork = result.second
-            if (showToast) {
-                val msg = if (result.second) "已从云端更新" else "已刷新（本地数据）"
-                Toast.makeText(context, msg, Toast.LENGTH_SHORT).show()
-            }
+            fromNetwork = false
+            dataStatus = if (result.second) "本地缓存" else "内置数据"
+            loadError = false
         } else {
             loadError = true
-            if (data == null) Toast.makeText(context, "数据加载失败", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    /** ② 后台云端更新：多源容灾拉取，成功则替换数据；manual=手动刷新给反馈 */
+    suspend fun loadRemote(manual: Boolean = false) {
+        isRefreshing = true
+        val result = withContext(Dispatchers.IO) {
+            try { Repository.fetchRemote(context) } catch (e: Exception) { null }
         }
         isRefreshing = false
+        if (result != null) {
+            data = result.data
+            fromNetwork = true
+            val ts = Repository.getRemoteUpdatedAt(context)
+            val timeStr = if (ts > 0L)
+                SimpleDateFormat("MM-dd HH:mm", Locale.getDefault()).format(Date(ts))
+            else result.host
+            dataStatus = "云端 · $timeStr"
+            if (manual) Toast.makeText(context, "✅ 已从云端更新（v${result.data.version}）", Toast.LENGTH_SHORT).show()
+        } else if (manual) {
+            Toast.makeText(context, "⚠️ 云端暂不可用，当前显示本地数据", Toast.LENGTH_SHORT).show()
+        }
     }
 
     LaunchedEffect(Unit) {
-        loadData()
+        loadLocal()                 // 秒开：先显示本地数据
+        loadRemote(manual = false)  // 后台静默更新，不打断用户
         UpdateScheduler.schedule(context)
     }
 
@@ -119,7 +142,7 @@ fun StarFindApp() {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text("数据加载失败", color = TextSub)
                     Spacer(Modifier.height(12.dp))
-                    Button(onClick = { scope.launch { loadData() } }) { Text("重试") }
+                    Button(onClick = { scope.launch { loadLocal(); loadRemote(manual = true) } }) { Text("重试") }
                 }
             } else {
                 CircularProgressIndicator(color = Brand)
@@ -146,14 +169,15 @@ fun StarFindApp() {
                     }
                 },
                 actions = {
-                    if (fromNetwork) {
-                        Text("☁️云端", fontSize = 10.sp, color = Brand,
+                    if (dataStatus.isNotBlank()) {
+                        Text(if (isRefreshing) "更新中…" else dataStatus, fontSize = 10.sp,
+                            color = if (fromNetwork) Brand else TextFaint,
                             modifier = Modifier.padding(end = 4.dp))
                     }
                     IconButton(onClick = { showSourceDialog = true }) {
                         Icon(Icons.Default.CloudDownload, contentDescription = "数据源", tint = Brand)
                     }
-                    IconButton(onClick = { scope.launch { loadData(showToast = true) } }) {
+                    IconButton(onClick = { scope.launch { loadRemote(manual = true) } }) {
                         Icon(Icons.Default.Refresh, contentDescription = "刷新", tint = Brand)
                     }
                 },
@@ -208,7 +232,7 @@ fun StarFindApp() {
             onSave = { url ->
                 Repository.setRemoteUrl(context, url)
                 showSourceDialog = false
-                scope.launch { loadData(showToast = true) }
+                scope.launch { loadRemote(manual = true) }
             }
         )
     }
@@ -421,6 +445,7 @@ fun ResultHeader(title: String, subtitle: String? = null) {
 
 @Composable
 fun AppIcon(app: AppItem, size: Int = 48) {
+    val context = LocalContext.current
     // 用应用名 hash 生成稳定的渐变色，让每个应用有辨识度
     val hash = app.name.fold(0) { acc, c -> acc * 31 + c.code }
     val hue = (hash and 0x7FFFFFFF) % 360
@@ -430,8 +455,16 @@ fun AppIcon(app: AppItem, size: Int = 48) {
     if (app.icon.isNotBlank()) {
         var failed by remember(app.icon) { mutableStateOf(false) }
         if (!failed) {
+            // 固定尺寸 + 内存缓存，避免列表滚动时重复请求拖慢界面；
+            // 慢速/失败图标快速降级为字母兜底，不阻塞列表
             AsyncImage(
-                model = app.icon, contentDescription = app.name,
+                model = coil.request.ImageRequest.Builder(context).apply {
+                    data(app.icon)
+                    crossfade(false)
+                    memoryCacheKey("icon_${app.id}_$size")
+                    size(size, size)
+                }.build(),
+                contentDescription = app.name,
                 modifier = Modifier.size(size.dp).clip(RoundedCornerShape(12.dp)),
                 contentScale = ContentScale.Crop,
                 onError = { failed = true },  // 网络图标加载失败自动降级

@@ -49,107 +49,204 @@ def translate(text):
         return text
 
 
-# 卖点维度标签：匹配到关键词就打上对应标签，让亮点结构化
-SELLING_POINTS = [
-    (r"免费|无广告|不收费", "💰 免费无广告"),
-    (r"开源|open.?source|github", "🔓 开源透明"),
-    (r"离线|offline|无需联网|本地运行", "📴 离线可用"),
-    (r"AI|智能|人工智能|大模型|agent", "🤖 AI 智能"),
-    (r"一键|自动|批量|快捷", "⚡ 一键自动化"),
-    (r"支持[\d百千万]+|上百|近百|数百|多种|多个", "🎯 丰富资源"),
-    (r"隐私|加密|安全|不收集", "🔒 隐私安全"),
-    (r"跨平台|多平台|同步|Windows|Mac|iOS|Android", "🌐 多端同步"),
-    (r"极速|快速|轻量|高效|小巧|省电", "🚀 轻快高效"),
-    (r"专业|强大|领先|顶尖|领先", "💪 专业级"),
+# ============ 结构化亮点提炼（v0.6）============
+# 设计：亮点不是复述描述，而是把事实归类到「技术机制 / 规模数据 / 适用场景 /
+# 差异化」四个维度，每条亮点 = 维度标签 + 具体事实（带数字/技术名词），
+# 与 core 去重，取消硬截断，让人一眼看到核心技术与含金量。
+
+# 技术/机制维度：识别核心技术，这是"看不到核心技术"的关键补强
+TECH_TERMS = [
+    (r"语音合成|TTS|文字转语音|智能配音|真人配音|语音识别|ASR", "🎙️ 语音技术"),
+    (r"AI|人工智能|大模型|LLM|GPT|Claude|DeepSeek|Agent|智能体|神经网络", "🤖 AI 智能"),
+    (r"开源|open.?source|GitHub|MIT|Apache", "🔓 开源项目"),
+    (r"跨平台|Windows|Mac|iOS|Android|多端|Linux", "🌐 跨平台"),
+    (r"离线|本地运行|无需联网|本机运行|端侧", "📴 本地离线"),
+    (r"加密|隐私|端到端|不收集|本地存储", "🔒 隐私安全"),
+    (r"自动化|批量|脚本|工作流|workflow|自动更新|定时任务", "⚡ 自动化"),
+    (r"webhook|API|接口|插件|SDK|扩展|钩子", "🔌 可扩展"),
+    (r"远程|遥控|远控|云同步|跨端控制|远程控制", "☁️ 远程协同"),
+    (r"爬虫|抓取|收集|聚合|索引|检索", "🕸️ 数据聚合"),
+    (r"OCR|识别|文档精读|翻译|划词", "🔍 智能识别"),
+    (r"渲染|剪辑|视频|直播|影视|K歌|配音", "🎬 音视频"),
+    (r"漏洞|红队|渗透|bug|调试|安全研究|攻防", "🛡️ 安全研究"),
+    (r"区块链|去中心化|web3|NFT", "⛓️ 区块链"),
+    (r"数据库|SQL|后台|服务器|自建", "🗄️ 服务端"),
 ]
 
-# 亮点压缩时反复去掉的冗余开头（循环剥离直到干净）
-REDUNDANT_PATTERNS = [
-    r"^(这款软件|这款应用|这款|本软件|本应用|该产品|该应用|该软件)",
-    r"^(它|此软件|此应用)",
-    r"^(是|为)(一款|一个|一款|一套|一款)",
-    r"^(专注于|致力于|提供了|提供|拥有|具有|采用|集)",
-    r"^(一款|一个|一套|的)",
+# 场景/人群维度：谁用、用在哪
+SCENE_TERMS = [
+    (r"中老人|老人|爸妈|长辈|老年|适老", "👴 长辈适老"),
+    (r"开发者|程序员|工程师|coding|编程|代码", "👨‍💻 开发者工具"),
+    (r"短视频|配音|朗读|宣传|自媒体|创作", "🎧 内容创作"),
+    (r"家庭|影音|电视|盒子|电视盒子", "📺 家庭娱乐"),
+    (r"学习|教育|宝宝|起名|考试|背单词", "📚 学习教育"),
+    (r"办公|工作|效率|报告|方案|文档|会议", "💼 办公效率"),
+    (r"游戏|对战|推理|阵营|电竞", "🎮 游戏娱乐"),
+    (r"生活|出行|购物|记账|健康|运动", "🏠 生活服务"),
 ]
 
+# 差异化维度：稀缺属性
+UNIQUE_TERMS = [
+    (r"免费|无广告|不收费|无需付费", "💰 免费无广告"),
+    (r"唯一|集大成者|首创|独家|首个", "⭐ 独一无二"),
+    (r"正版|官方授权|授权", "✅ 正版授权"),
+    (r"轻量|小巧|极速|省电|不占内存|体积小", "🚀 轻快省资源"),
+    (r"无需root|免root|免安装|绿色", "🟢 免折腾"),
+]
 
-def compress_point(sentence, name):
-    """把一句描述压缩成卖点短句：循环去主语/应用名/冗余开头"""
-    s = sentence.strip()
-    # 去掉应用名（中英文）
+# 套话开头：提炼事实时剥离
+FILLER_PREFIX = [
+    r"^(这款软件|这款应用|这款|本软件|本应用|该产品|该应用|该软件|本工具)",
+    r"^(它是|它|此软件|此应用|这是)",
+    r"^(是|为)(一款|一个|一套)",
+    r"^(专注于|致力于|提供了|提供|拥有|具有|采用|集成了|集)",
+    r"^(一款|一个|一套)",
+]
+
+# 数字规模提取：如 85个技能、681个模式、33,594 stars、上百种声音
+NUM_PATTERN = re.compile(
+    r"(?:超过|达|逾|近)?\s*[0-9][0-9,]*(?:\.[0-9]+)?[亿万万千]?\+?\s*"
+    r"(?:个|种|款|位|项|条|类|名|部|场|家|用户|交易|数据|文件格式)?[^，。；、\s]{0,6}"
+    r"|[上百近数]+[亿万万千]?\s*(?:个|种|款|位|项|条|类)"
+)
+
+
+def extract_numbers(text):
+    """提取描述中的量化数据（能力规模的最强信号）"""
+    found = []
+    for m in NUM_PATTERN.findall(text):
+        s = m.strip(" ：:·-—+")
+        if 1 < len(s) <= 16 and re.search(r"\d|[百千万数]", s):
+            found.append(s)
+    return found[:3]
+
+
+def clean_fact(seg, name):
+    """把句子清洗成紧凑事实：去应用名/套话、合并空白、控制长度但不硬截断"""
+    s = seg.strip()
     if name:
         s = s.replace(name, "")
-    # 循环剥离冗余开头（最多 4 轮）
+    # 剥离「XX是一款/XX是/XX为」的主语+系动词句式（如「配音神器是一款专注于…」）
+    s = re.sub(r"^.{1,8}?(是一款|是一个|是一套|是|为)(集|专注于|一款|一个)?", "", s)
     for _ in range(4):
         changed = False
-        for pat in REDUNDANT_PATTERNS:
+        for pat in FILLER_PREFIX:
             new = re.sub(pat, "", s).strip("，, 、：: ")
             if new != s:
                 s = new
                 changed = True
         if not changed:
             break
-    return " ".join(s.split())
+    s = " ".join(s.split()).strip("，, 、：: ")
+    # 40 字内尽量在语义完整处收尾，不硬加省略号
+    if len(s) > 40:
+        cut = s[:40]
+        pos = max(cut.rfind("，"), cut.rfind("、"), cut.rfind(" "))
+        s = cut[:pos] if pos > 18 else cut
+    return s
 
 
-def value_highlights(desc, name, core=""):
-    """深度价值亮点：卖点标签 + 具体卖点，避免与 core 重复"""
-    text = desc or core or ""
-    if not text:
+def value_highlights(app):
+    """结构化深度亮点：从描述中提炼技术/场景/差异化事实 + 量化规模。
+    每条 = 维度标签 + 具体事实，与 core 去重，至少 2 条、最多 3 条。"""
+    desc = app.get("description", "") or ""
+    name = app.get("name", "") or ""
+    core = app.get("core", "") or ""
+    metric = app.get("metric", "") or ""
+    subcat = app.get("subCategory", "") or ""
+    region = app.get("region", "")
+    source_name = (app.get("source", {}) or {}).get("name", "") or ""
+
+    # 从来源名提取 GitHub 编程语言（如「Python · 每日榜」→ Python）
+    language = ""
+    m = re.match(r"^([A-Za-z][A-Za-z+#.]*)\s*·", source_name)
+    if m:
+        language = m.group(1)
+
+    text = desc if desc and desc != core else (core or desc)
+    if not text and not metric:
         return ["💡 专注核心体验，上手即用", "🎯 解决明确痛点"]
 
-    # 按句切分（含冒号后的产品特点列表）
-    sentences = [s.strip() for s in re.split(r"[。；;！!\n]", text) if len(s.strip()) >= 5]
-    # 用 core 作为去重基准（core 单独展示，亮点要提供增量信息）
-    core_norm = re.sub(r"\s", "", core)
-    core_chars = set(core_norm)
+    # 分句：中英文标点，不拆 CamelCase
+    segments = [s.strip(" ：:·-—✅🛠️✨") for s in
+                re.split(r"[。；;！!\n，,]", text) if len(s.strip()) >= 4]
 
-    def dup_ratio(s):
-        """句子与 core 的字符重合率"""
-        sc = set(re.sub(r"\s", "", s))
-        return len(sc & core_chars) / max(len(sc), 1)
+    core_chars = set(re.sub(r"[\s，。；、：]", "", core))
 
-    # 每句打分：卖点维度 + 数字 + 特异性
-    scored = []
-    for s in sentences:
-        # 过滤噪声句（版本号、栏目名、纯标点）
-        if re.match(r"^\d+[、.．]", s) or re.search(r"应用描述|产品特点|功能介绍|基本信|版本更新", s):
+    candidates = []  # (score, label, fact)
+    for seg in segments:
+        if re.search(r"应用描述|产品特点|功能介绍|基本信息|版本更新|为您提供.*下载", seg):
             continue
-        score = 0
-        labels = []
-        for pattern, label in SELLING_POINTS:
-            if re.search(pattern, s, re.I):
-                score += 1.5
-                if label not in labels:
-                    labels.append(label)
-        if re.search(r"\d", s):
-            score += 0.8  # 具体数字是强卖点
-        if not labels:
-            score += 0.2  # 未命中卖点标签，基础分
-        # 与 core 重复的句子降权（但不淘汰，保证至少能产出亮点）
-        if dup_ratio(s) > 0.7:
-            score -= 1.0
-        scored.append((score, s, labels))
+        nums = extract_numbers(seg)
+        tech = [lab for pat, lab in TECH_TERMS if re.search(pat, seg, re.I)]
+        scene = [lab for pat, lab in SCENE_TERMS if re.search(pat, seg, re.I)]
+        unique = [lab for pat, lab in UNIQUE_TERMS if re.search(pat, seg, re.I)]
 
-    scored.sort(key=lambda x: -x[0])
+        seg_chars = set(re.sub(r"[\s，。；、：]", "", seg))
+        dup = len(seg_chars & core_chars) / max(len(seg_chars), 1)
+
+        score = 0
+        if nums:
+            score += 3
+        if tech:
+            score += 2.5
+        if scene:
+            score += 1.5
+        if unique:
+            score += 1.2
+        if dup > 0.75:
+            score -= 1  # 与 core 高度重合，降权但仍可保留（标签化后是增量）
+
+        # 主标签优先级：技术 > 差异化 > 场景 > 数字
+        label = None
+        for group in (tech, unique, scene):
+            if group:
+                label = group[0]
+                break
+        if label is None and nums:
+            label = "📊 硬核数据"
+
+        if label and score > 0:
+            fact = clean_fact(seg, name)
+            if len(fact) >= 5:
+                candidates.append((score, label, fact, nums))
+
+    candidates.sort(key=lambda x: -x[0])
 
     out = []
-    seen = set()
-    for score, s, labels in scored:
-        point = compress_point(s, name)
-        if len(point) < 6 or point in seen:
+    used_labels = set()
+    for score, label, fact, nums in candidates:
+        if label in used_labels:
             continue
-        seen.add(point)
-        if len(point) > 26:
-            cut = point[:26]
-            pos = cut.rfind("，")
-            point = (cut[:pos] if pos > 10 else cut) + "…"
-        label = labels[0] if labels else "✨ 核心亮点"
-        out.append(f"{label} · {point}")
+        used_labels.add(label)
+        out.append(f"{label} · {fact}")
         if len(out) >= 3:
             break
 
-    return out[:3] if out else ["💡 专注核心体验", "🎯 解决明确痛点"]
+    # GitHub 语言技术栈补位（硬核技术信息）
+    if len(out) < 3 and language and region == "overseas":
+        out.append(f"🔧 技术栈 · 基于 {language} 构建，源码开放可查阅")
+
+    # 用量化指标补位（GitHub stars 是最硬核的规模事实）
+    if len(out) < 3 and metric:
+        m = re.search(r"([\d,]+)", metric)
+        if m:
+            num = m.group(1)
+            if "stars today" in metric.lower():
+                out.append(f"🚀 增长势头 · 单日新增 {num} stars，社区热度飙升")
+            elif "⭐" in metric:
+                out.append(f"🏆 社区认可 · 累计 {num} stars，经开发者长期检验")
+            else:
+                out.append(f"📈 热度指标 · {metric}")
+
+    # 用子分类补位
+    if len(out) < 2 and subcat:
+        out.append(f"🎯 精准定位 · 专注{subcat}赛道，需求明确")
+
+    if not out:
+        out = [f"✨ 核心能力 · {clean_fact(core, name)}"] if core else ["💡 专注核心体验，上手即用"]
+
+    return out[:3]
 
 
 def parse_metric(metric):
@@ -382,13 +479,11 @@ def main():
                 if not has_cn(a["core"]):
                     a["core"] = translate(a["core"])
                 a["highlights"] = [translate(h) for h in a.get("highlights", [])]
-            a["highlights"] = value_highlights(
-                a.get("description", ""), a["name"], core=a.get("core", "")
-            )
+            a["highlights"] = value_highlights(a)
 
     print("生成深度报告...")
     d["reports"] = generate_reports(d["apps"])
-    d["version"] = "0.5"
+    d["version"] = "0.6"
 
     json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"✅ 完成: {len(d['apps'])} 应用, 4 份深度报告, {len(d['reports']['globalInsights'])} 条全局洞察")
