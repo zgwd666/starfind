@@ -9,6 +9,11 @@ on:
 permissions:
   contents: write
 
+# 防止 cron 与手动触发并发 push 冲突（排队，不取消正在运行的任务）
+concurrency:
+  group: starfind-daily-update
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest

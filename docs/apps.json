@@ -1,5 +1,5 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "updatedAt": "2026-11-28 17:57",
   "appName": "星探 StarFind",
   "categories": [
@@ -490,7 +490,7 @@
       "categoryId": "10",
       "category": "效率办公",
       "subCategory": "",
-      "core": "Migi 是一款时间轴记事软件，利用 Migi，您可以轻松地记录日常的碎碎念，如日记、个人事务管理、读书观影笔记...\n\n当前可以记录的内容",
+      "core": "Migi 是一款时间轴记事应用，可按时间线记录日记、个人事务与读书观影笔记，把日常碎碎念整理成可回顾的个人档案，便于随时查找与复盘。",
       "description": "Migi 是一款时间轴记事软件，利用 Migi，您可以轻松地记录日常的碎碎念，如日记、个人事务管理、读书观影笔记...\n\n当前可以记录的内容",
       "highlights": [
         "✨ 核心能力 · 时间轴记事软件，利用 ，您可以轻松地记录日常的碎碎念，如日记、个人事务管理"
@@ -832,7 +832,7 @@
       "categoryId": "2",
       "category": "聊天社交",
       "subCategory": "",
-      "core": "情侣打卡奖励升级！除了1520元提现红包，再送2克拉的情侣对戒，传世之宝，意义非凡！\n\n√深耕情侣应用13年 √苹果",
+      "core": "小恩爱是一款深耕情侣应用 13 年的关系经营工具，提供情侣打卡与专属互动，帮助伴侣记录日常、维系亲密关系。",
       "description": "情侣打卡奖励升级！除了1520元提现红包，再送2克拉的情侣对戒，传世之宝，意义非凡！\n\n√深耕情侣应用13年 √苹果",
       "highlights": [
         "📊 硬核数据 · 除了1520元提现红包"
@@ -1067,7 +1067,7 @@
       "categoryId": "27",
       "category": "影音视听",
       "subCategory": "",
-      "core": "直播、聊天、交友、小视频……知你所想，懂你所思",
+      "core": "六间房秀场提供直播、聊天、交友与小视频互动，用户可观看热门直播、发现生活中的有趣片段，并通过视频内容快速认识志趣相投的人。",
       "description": "直播、聊天、交友、小视频……知你所想，懂你所思。 【小视频】探索她的生活，帮你快速挑选心仪的她； 【热门直播】根",
       "highlights": [
         "🎬 音视频 · 【小视频】探索她的生活"
@@ -1725,7 +1725,7 @@
       "categoryId": "12",
       "category": "学习教育",
       "subCategory": "",
-      "core": "识字效果翻倍，家长省心不累\n\n千万家庭口碑之选\n15年专注识字启蒙\n1000多次迭代更新\n\n《悟空识字》是一款专注于汉字启蒙的产品，包含15",
+      "core": "《悟空识字》是一款专注汉字启蒙的产品，通过分级识字、趣味练习与复习巩固帮助孩子循序渐进认字，历经多年迭代，已有千万家庭使用。",
       "description": "识字效果翻倍，家长省心不累\n\n千万家庭口碑之选\n15年专注识字启蒙\n1000多次迭代更新\n\n《悟空识字》是一款专注于汉字启蒙的产品，包含15",
       "highlights": [
         "📊 硬核数据 · 15年专注识字启蒙",
@@ -2380,7 +2380,7 @@
       "categoryId": "11",
       "category": "新闻资讯",
       "subCategory": "",
-      "core": "今日头条，懂你的信息平台\n \n官方推荐精品应用，千万网友与你一起在头条！\n \n热点资讯应有尽有 — 智能推荐你感兴趣的信息、无数",
+      "core": "今日头条是一款智能资讯平台，基于兴趣推荐热点新闻与多元内容，帮助用户快速了解正在发生的事，并提供丰富的图文和视频内容。",
       "description": "今日头条，懂你的信息平台\n \n官方推荐精品应用，千万网友与你一起在头条！\n \n热点资讯应有尽有 — 智能推荐你感兴趣的信息、无数",
       "highlights": [
         "✨ 核心能力 · 懂你的信息平台 官方推荐精品应用，千万网友与你一起在头条！ 热点资讯应有尽有"
@@ -2592,7 +2592,7 @@
       "categoryId": "11",
       "category": "新闻资讯",
       "subCategory": "",
-      "core": "今日头条，懂你的信息平台\n \n官方推荐精品应用，千万网友与你一起在头条！\n \n热点资讯应有尽有 — 智能推荐你感兴趣的信息、无数",
+      "core": "今日头条极速版主打轻量省流量与极速启动，在保留热点资讯和个性化推荐的同时降低流量与存储占用，适合低配机型和网络环境使用。",
       "description": "今日头条，懂你的信息平台\n \n官方推荐精品应用，千万网友与你一起在头条！\n \n热点资讯应有尽有 — 智能推荐你感兴趣的信息、无数",
       "highlights": [
         "✨ 核心能力 · 今日头条，懂你的信息平台 官方推荐精品应用，千万网友与你一起在头条！"
@@ -2707,7 +2707,7 @@
       "description": "元宝电脑版，AI智能新体验，联网搜索+高速专线。●AI写作:轻松写报告、写方案、写文案、写代码●元宝派：开启公测，支持派内养龙虾●AI文档精读:支持识别36种文件格式●全局划词:一键翻译、搜索、朗读，对话窗直显●迷你对话窗:快捷启动，随时提问●代码能力升级:新增Python、C++等语言运行●AI画图:快速生成高质量图像●分组定制指令:指令库匹配多种场景，解决复杂难题●直连腾讯文档:支持导入与导出...",
       "highlights": [
         "🤖 AI 智能 · 支持派内养龙虾●AI文档精读:支持识别36种文件格式●全局划词:一键翻译、搜索",
-        "💼 办公效率 · 解决复杂难题●直连腾讯文档:支持导入与导出..."
+        "💼 办公效率 · 直连腾讯文档，支持导入与导出"
       ],
       "downloadUrl": "https://sj.qq.com/appdetail/com.tencent.pcgame.yuanbao",
       "source": {
@@ -2759,7 +2759,7 @@
       "categoryId": "appstore",
       "category": "应用宝精选",
       "subCategory": "精品推荐",
-      "core": "Marvis马维斯，是一款操作系统层级的个人AI助手，自然语言即可操控电脑，可通过App跨端远程控制电脑设备完成多Agent协作、移动远控PC…",
+      "core": "Marvis 是操作系统层级的个人 AI 助手，可用自然语言操控电脑，支持多 Agent 协作、跨端远程控制、智能文件处理与定时任务。",
       "description": "Marvis马维斯，是一款操作系统层级的个人AI助手，自然语言即可操控电脑，可通过App跨端远程控制电脑设备完成多Agent协作、移动远控PC、智能文件处理、定时任务等工作，更智能、更安全、更便捷。【多Agent协作】装上就能干活的AI协作团队，由PM统一派发任务给各子Agent：、FileAgent（文件处理）、WindowsAgent（系统运维）、APPAgent（应用操作）、BrowserA...",
       "highlights": [
         "🤖 AI 智能 · 可通过App跨端远程控制电脑设备完成多Agent协作、移动远控PC",
@@ -2840,7 +2840,7 @@
       "categoryId": "appstore",
       "category": "应用宝精选",
       "subCategory": "精品推荐",
-      "core": "《火影忍者》手游100%正统还原原著剧情，疾风传篇章登场，十年百忍强力降临，玩家可以任意扮演鸣人、佐助、宇智波鼬等忍者…",
+      "core": "《火影忍者》手游正统还原原著剧情与疾风传篇章，玩家可扮演鸣人、佐助等忍者施展忍术连招，并参与 2V2 跨服匹配与格斗大赛。",
       "description": "《火影忍者》手游100%正统还原原著剧情，疾风传篇章登场，十年百忍强力降临，玩家可以任意扮演鸣人、佐助、宇智波鼬等忍者，体验酣畅淋漓的忍术格斗连打和全屏奥义大招。此外，还可以进行跨服匹配2V2热血PK，参与无差别忍者格斗大赛，决出属于你的忍道！",
       "highlights": [
         "📊 硬核数据 · 还可以进行跨服匹配2V2热血PK",
@@ -2867,7 +2867,7 @@
       "categoryId": "appstore",
       "category": "应用宝精选",
       "subCategory": "精品推荐",
-      "core": "蛋仔派对有超多有趣的游戏等你来玩!不管是益智类、动作类,还是策略类、休闲类......应有尽有!快来蛋仔派对,开启你的游戏狂欢之旅吧~",
+      "core": "蛋仔派对提供益智、动作、策略、休闲等多种派对玩法，玩家可与好友组队闯关、对抗与休闲娱乐，在轻松画风中体验多人游戏的乐趣。",
       "description": "蛋仔派对有超多有趣的游戏等你来玩!不管是益智类、动作类,还是策略类、休闲类......应有尽有!快来蛋仔派对,开启你的游戏狂欢之旅吧~",
       "highlights": [
         "🎮 游戏娱乐 · 有超多有趣的游戏等你来玩",
@@ -2894,7 +2894,7 @@
       "categoryId": "appstore",
       "category": "应用宝精选",
       "subCategory": "精品推荐",
-      "core": "2026超自然行动组下载，应用宝为您提供超自然行动组手游官方下载，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏…",
+      "core": "《超自然行动组》是一款多人组队欢乐恐怖游戏，一人探索是恐怖、两人合作是冒险、三人寻宝、四人搞怪，适合和朋友联机体验。",
       "description": "2026超自然行动组下载，应用宝为您提供超自然行动组手游官方下载，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，四个人玩是搞笑游戏，《超自然行动组》作为一款多人组队欢乐恐怖游戏，能为你和你的朋友带来多种多样的游戏体验，所以快叫上你的“损友们”开展一场惊险刺激但又欢乐的冒险之旅哦！",
       "highlights": [
         "📊 硬核数据 · 2026超自然行动组下载",
@@ -2948,7 +2948,7 @@
       "categoryId": "appstore",
       "category": "应用宝精选",
       "subCategory": "精品推荐",
-      "core": "2026开心消消乐下载，应用宝为您提供开心消消乐手游官方下载，《开心消消乐》，以三消游戏的方式，让国民连接在一起！开心消消乐…",
+      "core": "开心消消乐是一款国民三消手游，提供 9 大关卡类型、60 余种障碍和 9000 多个关卡，玩家可随时随地进行轻量消除挑战。",
       "description": "2026开心消消乐下载，应用宝为您提供开心消消乐手游官方下载，《开心消消乐》，以三消游戏的方式，让国民连接在一起！开心消消乐，8亿玩家的共同选择!【玩法丰富，创意无限】9大关卡类型、60余种障碍设计、9000多个精心设计的关卡(持续更新中)，每一关都竭力给您带来超爽的消除体验。乐在其中，其乐无穷!【随时随地都能玩】无需下载，点击即玩，开启手机，快乐一触即发！消除无聊、消...",
       "highlights": [
         "📊 硬核数据 · 8亿玩家的共同选择",
@@ -3050,16 +3050,16 @@
     },
     {
       "id": "gh:/elementalsouls/Claude-BugHunter",
-      "name": "克劳德昆虫学者",
+      "name": "Claude 漏洞猎手",
       "icon": "",
-      "iconLetter": "克",
+      "iconLetter": "C",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "一个Claude Code技能包，用于寻找bug和外部红队工作…",
-      "description": "一个Claude Code技能包，用于bug搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式，涵盖24个核心漏洞类，以及企业身份和基础设施攻击矩阵。",
+      "core": "面向 Claude Code 的漏洞挖掘与红队技能包，内置 85 项技能、16 个斜线命令及 681 种披露报告模式，覆盖 24 类核心漏洞。",
+      "description": "一个Claude Code技能包，用于漏洞搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式，涵盖24个核心漏洞类，以及企业身份和基础设施攻击矩阵。",
       "highlights": [
-        "🛡️ 安全研究 · 用于bug搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
+        "🛡️ 安全研究 · 用于漏洞挖掘和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
         "🤖 AI 智能 · Claude Code技能包",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
       ],
@@ -3122,7 +3122,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "知识基础设施，使您的代理更聪明。搜索、刮……",
+      "core": "Firecrawl 为 AI 代理提供知识基础设施，通过单一 API 完成网页搜索、抓取与内容访问，并连接 550 多个数据提供商。",
       "description": "知识基础设施，使您的代理更聪明。通过一个API搜索、抓取和访问550多个数据提供商。",
       "highlights": [
         "🔌 可扩展 · 通过一个API搜索、抓取和访问550多个数据提供商",
@@ -3155,7 +3155,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "开源OpusClip替代-本地优先的AI剪辑…",
+      "core": "Autoclip 是开源、本地优先的 AI 视频剪辑工具与 MCP 服务器，可将播客、访谈等长视频自动剪成短视频并生成字幕、封面和文案，零订阅。",
       "description": "开源OpusClip替代方案-本地优先的AI剪辑和MCP服务器，零订阅。一个链接，一键出片。开源AI视频剪辑桌面工具,将播客,访谈,课程等长视频自动剪成短视频,生成字幕,封面和发布文案,适配抖音,小红书,TikTok,胶片与YouTube短裤。",
       "highlights": [
         "🤖 AI 智能 · 开源OpusClip替代方案-本地优先的AI剪辑和MCP服务器",
@@ -3188,7 +3188,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AI代理技能，研究Reddit， X, YouTube， HN，…",
+      "core": "Last30Days 是面向 AI 代理的研究技能，可检索 Reddit、X、YouTube、HN 及网络上的任意主题，并合成有依据的摘要。",
       "description": "AI代理技能，研究Reddit、X、YouTube、HN、Polymarket和网络上的任何主题，然后合成一个有根据的摘要",
       "highlights": [
         "🤖 AI 智能 · AI代理技能",
@@ -3221,7 +3221,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "“CLI-Anything：使所有软件代理原生化”——CLI-Hub：…",
+      "core": "CLI-Anything 通过 CLI-Hub 让软件对 AI 代理原生可用，把常用软件封装成代理可调用的命令行能力，降低自动化接入门槛。",
       "description": "“CLI-Anything：使所有软件代理原生”——CLI-Hub: https://clianything.cc/",
       "highlights": [
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
@@ -3275,8 +3275,8 @@
         "🔥最爆"
       ],
       "originalName": "Minimind",
-      "originalDescription": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }",
-      "originalCore": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }"
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/github/spec-kit",
@@ -3318,7 +3318,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "可以有比概念和米罗更多的东西。AFFiNE（发音为[æ ' fain]）是…",
+      "core": "AFFiNE 是新一代知识库，将计划、分类与创作整合在同一空间，强调隐私优先、开源可定制，并可随时部署使用。",
       "description": "可以有比概念和米罗更多的东西。AFFiNE（发音为[æ ' fain]）是一个新一代的知识库，它将计划、分类和创造结合在一起。隐私第一，开源，可定制，随时可用。",
       "highlights": [
         "🤖 AI 智能 · AFFiNE（发音为[æ ' fain]）是一个新一代的知识库",
@@ -3384,7 +3384,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "代理技能库设计与Stitch MCP服务器....工作",
+      "core": "Stitch Skills 是配合 Stitch MCP 服务器使用的代理技能库，遵循开放标准，可兼容 Claude Code、Gemini CLI 与 Cursor 等编码代理。",
       "description": "代理技能的一个库，旨在与Stitch MCP服务器工作。每个技能都遵循Agent Skills开放标准，以兼容编码代理，如Antigravity， Gemini CLI, Claude Code, Cursor。",
       "highlights": [
         "🗄️ 服务端 · 旨在与Stitch MCP服务器工作",
@@ -3417,7 +3417,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "OpenRouter用于代理工具。在这里加入社区：…",
+      "core": "Treg 是面向代理工具的 OpenRouter 客户端，帮助开发者在统一入口接入模型服务，并提供社区交流渠道。",
       "description": "OpenRouter用于代理工具。在这里加入社区：https://discord.gg/6mQYYfFMAn",
       "highlights": [
         "📊 硬核数据 · 在这里加入社区：https://discord.gg/6mQYYfFMAn",
@@ -3641,10 +3641,10 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "Claude Code的学术研究技能：研究→写作→评审→…",
-      "description": "《克劳德代码》学术研究技能：研究→撰写→评审→修改→定稿",
+      "core": "面向 Claude Code 的学术研究技能，覆盖从选题研究、论文撰写到同行评审、修改与定稿的完整流程。",
+      "description": "《Claude Code》学术研究技能：研究→撰写→评审→修改→定稿",
       "highlights": [
-        "👨‍💻 开发者工具 · 《克劳德代码》：研究→撰写→评审→修改→定稿",
+        "👨‍💻 开发者工具 · 《Claude Code》：研究→撰写→评审→修改→定稿",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
         "🚀 增长势头 · 单日新增 162 stars，社区热度飙升"
       ],
@@ -3672,7 +3672,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "无需培训的语言模型修改：删除审查，压制……",
+      "core": "Heretic 提供无需训练的语言模型修改方案，可调整审查强度、抑制粗话并减少阿谀奉承等输出行为。",
       "description": "无需培训的语言模型修改：删除审查，抑制粗话，减少阿谀奉承，等等",
       "highlights": [
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
@@ -3696,16 +3696,16 @@
     },
     {
       "id": "gh:/elementalsouls/Claude-BugHunter",
-      "name": "克劳德昆虫学者",
+      "name": "Claude 漏洞猎手",
       "icon": "",
-      "iconLetter": "克",
+      "iconLetter": "C",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "一个Claude Code技能包，用于寻找bug和外部红队工作…",
-      "description": "一个Claude Code技能包，用于bug搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式，涵盖24个核心漏洞类，以及企业身份和基础设施攻击矩阵。",
+      "core": "面向 Claude Code 的漏洞挖掘与红队技能包，内置 85 项技能、16 个斜线命令及 681 种披露报告模式，覆盖 24 类核心漏洞。",
+      "description": "一个Claude Code技能包，用于漏洞搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式，涵盖24个核心漏洞类，以及企业身份和基础设施攻击矩阵。",
       "highlights": [
-        "🛡️ 安全研究 · 用于bug搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
+        "🛡️ 安全研究 · 用于漏洞挖掘和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
         "🤖 AI 智能 · Claude Code技能包",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
       ],
@@ -3736,7 +3736,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "开源OpusClip替代-本地优先的AI剪辑…",
+      "core": "Autoclip 是开源、本地优先的 AI 视频剪辑工具与 MCP 服务器，可将播客、访谈等长视频自动剪成短视频并生成字幕、封面和文案，零订阅。",
       "description": "开源OpusClip替代方案-本地优先的AI剪辑和MCP服务器，零订阅。一个链接，一键出片。开源AI视频剪辑桌面工具,将播客,访谈,课程等长视频自动剪成短视频,生成字幕,封面和发布文案,适配抖音,小红书,TikTok,胶片与YouTube短裤。",
       "highlights": [
         "🤖 AI 智能 · 开源OpusClip替代方案-本地优先的AI剪辑和MCP服务器",
@@ -3770,7 +3770,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AI代理技能，研究Reddit， X, YouTube， HN，…",
+      "core": "Last30Days 是面向 AI 代理的研究技能，可检索 Reddit、X、YouTube、HN 及网络上的任意主题，并合成有依据的摘要。",
       "description": "AI代理技能，研究Reddit、X、YouTube、HN、Polymarket和网络上的任何主题，然后合成一个有根据的摘要",
       "highlights": [
         "🤖 AI 智能 · AI代理技能",
@@ -3826,8 +3826,8 @@
         "🔥最爆"
       ],
       "originalName": "Minimind",
-      "originalDescription": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }",
-      "originalCore": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }"
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/anthropics/skills",
@@ -3869,7 +3869,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "本地视频编辑器编码代理：42 FFmpeg工具与一个…",
+      "core": "面向编码代理的本地视频编辑技能，提供 42 个 FFmpeg 工具与 MCP 接口，支持剪辑、字幕、音量调节和平台输出，无需云端或 API 密钥。",
       "description": "用于编码代理的本地视频编辑器：42个FFmpeg工具，带有机器可读合同和MCP服务器，用于Claude Code， Cursor和Codex。剪辑、字幕、重组、音量、平台输出。没有云，没有API密钥。",
       "highlights": [
         "🎬 音视频 · 用于编码代理的本地视频编辑器：42个FFmpeg工具",
@@ -3902,7 +3902,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "代理技能库设计与Stitch MCP服务器....工作",
+      "core": "Stitch Skills 是配合 Stitch MCP 服务器使用的代理技能库，遵循开放标准，可兼容 Claude Code、Gemini CLI 与 Cursor 等编码代理。",
       "description": "代理技能的一个库，旨在与Stitch MCP服务器工作。每个技能都遵循Agent Skills开放标准，以兼容编码代理，如Antigravity， Gemini CLI, Claude Code, Cursor。",
       "highlights": [
         "🗄️ 服务端 · 旨在与Stitch MCP服务器工作",
@@ -3935,7 +3935,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "开源的Grok Bot替代方案与虚拟机，机器人可以…",
+      "core": "OpenMausBot 是开源的 Grok Bot 替代方案，为机器人提供可运行的虚拟机环境，便于在隔离环境中执行任务。",
       "description": "开源的Grok Bot替代品，带有Bot可以使用的虚拟机",
       "highlights": [
         "🔓 开源项目 · 开源的Grok Bot替代品",
@@ -4033,7 +4033,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "工作空间保持在循环中，并在代理的顶部-形状，决定，…",
+      "core": "Plannotator 是让开发者始终参与决策的工作空间，支持规划、代码注释与评审，并将团队反馈一键发送给 AI 代理。",
       "description": "保持在循环和代理之上的工作空间-形状，决定，计划，注释，审查代码，与团队共享，并将所有反馈发送给代理，只需单击一次。",
       "highlights": [
         "💼 办公效率 · 保持在循环和代理之上的工作空间-形状",
@@ -4099,7 +4099,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "自带计算机的开源个人代理。它追踪发票……",
+      "core": "nod 是自带计算环境的开源个人代理，可代管发票、为电话做准备并在真实网站上取消试用，执行前会主动征询用户。",
       "description": "自带计算机的开源个人代理。它会追踪发票，为你的电话做准备，取消在真实网站上的试用，并在行动前询问。使用您选择的型号在您的机器上运行。上帝。",
       "highlights": [
         "🔓 开源项目 · 自带计算机的开源个人代理",
@@ -4126,16 +4126,16 @@
     },
     {
       "id": "gh:/tradermonty/claude-trading-skills",
-      "name": "克劳德交易技巧",
+      "name": "Claude 交易技巧",
       "icon": "",
-      "iconLetter": "克",
+      "iconLetter": "C",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "克劳德代码技能股票投资者和交易员-市场分析，…",
-      "description": "克劳德代码技能股票投资者和交易员-市场分析，技术图表，经济日历，筛选器和交易策略的发展。",
+      "core": "面向股票投资者与交易员的 Claude Code 技能，涵盖市场分析、技术图表、经济日历、筛选器与交易策略开发。",
+      "description": "Claude Code技能股票投资者和交易员-市场分析，技术图表，经济日历，筛选器和交易策略的发展。",
       "highlights": [
-        "👨‍💻 开发者工具 · 克劳德代码技能股票投资者和交易员-市场分析",
+        "👨‍💻 开发者工具 · Claude Code技能股票投资者和交易员-市场分析",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
         "📈 热度指标 · 1,332 stars this week"
       ],
@@ -4165,7 +4165,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "使用Univer office SDK构建您自己的AI办公室。把编辑,……",
+      "core": "Univer 提供可扩展的开源 Office SDK，开发者可将编辑、计算、协作与文件处理能力集成到产品，服务人类用户与 AI 代理。",
       "description": "使用Univer office SDK构建您自己的AI办公室。将编辑、计算、协作和文件处理引入您的产品中，用于人和人工智能代理。构建在可扩展的开源核心之上。",
       "highlights": [
         "🤖 AI 智能 · 使用Univer office SDK构建您自己的AI办公室",
@@ -4198,7 +4198,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "开源生成UI框架：代理流布局数据，和…",
+      "core": "A2UI 是开源生成式 UI 框架，让代理流式传输布局与数据，应用再用 React、Flutter、SwiftUI 等本地组件渲染界面。",
       "description": "开源生成UI框架：代理流化布局数据，应用使用React、Angular、Lit、Flutter、SwiftUI和Jetpack Compose中的本地组件渲染。",
       "highlights": [
         "🎬 音视频 · 应用使用React、Angular、Lit、Flutter",
@@ -4231,7 +4231,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AG-UI: Agent-User交互协议。把代理带到前端…",
+      "core": "AG-UI 是代理与用户交互的开放协议，把 AI 代理能力带入前端应用，统一事件与状态交互方式。",
       "description": "AG-UI: Agent-User交互协议。将代理引入前端应用程序。",
       "highlights": [
         "🤖 AI 智能 · AG-UI: Agent-User交互协议",
@@ -4360,10 +4360,10 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "最好的方法来控制克劳德代码，法典和更多的从任何计算机…",
-      "description": "最好的方式来控制克劳德代码，法典和更多从任何电脑或电话",
+      "core": "T3Code 可从任意电脑或手机远程控制 Claude Code 等编码助手，方便随时发起会话、查看输出并推进开发任务。",
+      "description": "最好的方式来控制Claude Code 代码管理和更多从任何电脑或电话",
       "highlights": [
-        "👨‍💻 开发者工具 · 最好的方式来控制克劳德代码",
+        "👨‍💻 开发者工具 · 最好的方式来控制Claude Code",
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
         "📈 热度指标 · 51,428 stars this month"
       ],
@@ -4388,13 +4388,13 @@
     },
     {
       "id": "gh:/sherlock-project/sherlock",
-      "name": "《神探夏洛克》",
+      "name": "Sherlock 社交账号检索",
       "icon": "",
-      "iconLetter": "《",
+      "iconLetter": "S",
       "categoryId": "overseas",
       "category": "海外精选",
-      "subCategory": "影音娱乐",
-      "core": "在社交网络上通过用户名查找社交媒体账户",
+      "subCategory": "实用工具",
+      "core": "Sherlock 是按用户名检索社交网络公开账号的工具，输入一个用户名即可跨多个平台查找并汇总对应的公开资料。",
       "description": "在社交网络上通过用户名查找社交媒体账户",
       "highlights": [
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
@@ -4427,7 +4427,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "开源的Grok Bot替代方案与虚拟机，机器人可以…",
+      "core": "OpenMausBot 是开源的 Grok Bot 替代方案，为机器人提供可运行的虚拟机环境，便于在隔离环境中执行任务。",
       "description": "开源的Grok Bot替代品，带有Bot可以使用的虚拟机",
       "highlights": [
         "🔓 开源项目 · 开源的Grok Bot替代品",
@@ -4455,16 +4455,16 @@
     },
     {
       "id": "gh:/elementalsouls/Claude-BugHunter",
-      "name": "克劳德昆虫学者",
+      "name": "Claude 漏洞猎手",
       "icon": "",
-      "iconLetter": "克",
+      "iconLetter": "C",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "一个Claude Code技能包，用于寻找bug和外部红队工作…",
-      "description": "一个Claude Code技能包，用于bug搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式，涵盖24个核心漏洞类，以及企业身份和基础设施攻击矩阵。",
+      "core": "面向 Claude Code 的漏洞挖掘与红队技能包，内置 85 项技能、16 个斜线命令及 681 种披露报告模式，覆盖 24 类核心漏洞。",
+      "description": "一个Claude Code技能包，用于漏洞搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式，涵盖24个核心漏洞类，以及企业身份和基础设施攻击矩阵。",
       "highlights": [
-        "🛡️ 安全研究 · 用于bug搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
+        "🛡️ 安全研究 · 用于漏洞挖掘和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
         "🤖 AI 智能 · Claude Code技能包",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
       ],
@@ -4526,10 +4526,10 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "开源人工智能视频编辑器：编辑自己的素材，或创建和…",
-      "description": "开源人工智能视频编辑器：编辑自己的素材，或创建和重制任何视频与克劳德代码，Codex或免费的工作室应用程序。编写HTML，渲染MP4。HeyGen。",
+      "core": "Hyperframes 是开源 AI 视频编辑器，可编辑自有素材或用 Claude Code、Codex 重制视频，通过编写 HTML 渲染 MP4。",
+      "description": "开源人工智能视频编辑器：编辑自己的素材，或创建和重制任何视频与Claude Code，Codex或免费的工作室应用程序。编写HTML，渲染MP4。HeyGen。",
       "highlights": [
-        "🎬 音视频 · 或创建和重制任何视频与克劳德代码",
+        "🎬 音视频 · 或创建和重制任何视频与Claude Code",
         "💰 免费无广告 · Codex或免费的工作室应用程序",
         "🤖 AI 智能 · 开源人工智能视频编辑器：编辑自己的素材"
       ],
@@ -4585,13 +4585,13 @@
     },
     {
       "id": "gh:/thedotmack/claude-mem",
-      "name": "克劳德Mem",
+      "name": "Claude Mem",
       "icon": "",
-      "iconLetter": "克",
+      "iconLetter": "C",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "每个Agent的跨会话的持久上下文-捕获…",
+      "core": "claude-mem 为 AI 代理提供跨会话持久记忆，自动压缩会话中的工作记录，并在后续会话中注入相关上下文，兼容多种编码代理。",
       "description": "每个Agent跨会话的持久上下文——捕获Agent在会话期间所做的一切，用AI对其进行压缩，并将相关上下文注入未来的会话中。作品与Claude Code， OpenClaw, Codex, Gemini, Hermes, Copilot， OpenCode +更多",
       "highlights": [
         "🤖 AI 智能 · 每个Agent跨会话的持久上下文——捕获Agent在会话期间所做的一切",
@@ -4624,7 +4624,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "每月101亿代币。87个免费LLM提供商。1313个免费模型…",
+      "core": "FreeLLMapi 聚合 87 家免费 LLM 提供商与 1313 个模型端点，通过统一接口提供路由、自动故障转移与密钥加密能力。",
       "description": "每月101亿代币。87个免费LLM提供商。1,313个自由模型端点。所有这些都在一个/v1端点后面，加上任何自定义的openai兼容端点。智能路由，自动故障转移，加密密钥。只是个人实验。",
       "highlights": [
         "🤖 AI 智能 · 87个免费LLM提供商",
@@ -4657,7 +4657,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "最好的网页抓取框架，处理一切从…",
+      "core": "Scrapling 是覆盖从单次请求到全站抓取的网页抓取框架，提供统一接口处理不同规模的数据采集任务。",
       "description": "最好的网页抓取框架，可以处理从单个请求到全面抓取的所有内容！不要害羞，加入这里：https://discord.gg/EMgGbDceNQ，关注这里获取日常提示和技巧：https://x.com/Scrapling_dev",
       "highlights": [
         "🕸️ 数据聚合 · 可以处理从单个请求到全面抓取的所有内容",
@@ -4723,7 +4723,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AI代理技能，研究Reddit， X, YouTube， HN，…",
+      "core": "Last30Days 是面向 AI 代理的研究技能，可检索 Reddit、X、YouTube、HN 及网络上的任意主题，并合成有依据的摘要。",
       "description": "AI代理技能，研究Reddit、X、YouTube、HN、Polymarket和网络上的任何主题，然后合成一个有根据的摘要",
       "highlights": [
         "🤖 AI 智能 · AI代理技能",
@@ -4783,13 +4783,13 @@
     },
     {
       "id": "gh:/AgriciDaniel/claude-seo",
-      "name": "克劳德。搜索引擎优化",
+      "name": "Claude SEO",
       "icon": "",
-      "iconLetter": "克",
+      "iconLetter": "C",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "通用SEO技能克劳德代码。26子技能+ 19子代理…",
+      "core": "面向 Claude Code 的通用 SEO 技能，包含 26 个子技能和 19 个子代理，覆盖技术 SEO、内容结构、GEO/AEO 与报告生成。",
       "description": "适用于Claude Code的通用SEO技能。26个子技能+ 19个子代理，涵盖技术SEO， E-E-A-T，架构，GEO/AEO，代理准备（Lighthouse代理浏览，WebMCP, llms.txt），反向链接，本地SEO，电子商务，国际SEO，谷歌api和PDF/Excel报告。l的9个可选扩展",
       "highlights": [
         "🔌 可扩展 · l的9个可选扩展",
@@ -4822,7 +4822,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "本地视频编辑器编码代理：42 FFmpeg工具与一个…",
+      "core": "面向编码代理的本地视频编辑技能，提供 42 个 FFmpeg 工具与 MCP 接口，支持剪辑、字幕、音量调节和平台输出，无需云端或 API 密钥。",
       "description": "用于编码代理的本地视频编辑器：42个FFmpeg工具，带有机器可读合同和MCP服务器，用于Claude Code， Cursor和Codex。剪辑、字幕、重组、音量、平台输出。没有云，没有API密钥。",
       "highlights": [
         "🎬 音视频 · 用于编码代理的本地视频编辑器：42个FFmpeg工具",
@@ -4952,10 +4952,10 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "管理Instagram账号的13项克劳德技能：吐出26个……",
-      "description": "管理Instagram账户的13个克劳德技巧：26个得分公式，一个病毒研究技巧，一个标题过滤器和一个人性化的工具。免费的,麻省理工学院。",
+      "core": "面向 Instagram 运营的 Claude 技能包，提供 13 项账号管理能力，包括互动公式、爆款研究、标题过滤与文案人性化处理。",
+      "description": "管理Instagram账户的13个Claude技巧：26个得分公式，一个病毒研究技巧，一个标题过滤器和一个人性化的工具。免费的,麻省理工学院。",
       "highlights": [
-        "📊 硬核数据 · 管理Instagram账户的13个克劳德技巧：26个得分公式",
+        "📊 硬核数据 · 管理Instagram账户的13个Claude技巧：26个得分公式",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
         "📈 热度指标 · 6,548 stars this month"
       ],
@@ -4985,7 +4985,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "开放的，自我托管的替代封闭的AI机器人....",
+      "core": "OpenBot 是开放、自托管的 AI 机器人替代方案，生产就绪且完全可定制，可接入任意代理、模型与工具栈。",
       "description": "开放的，自我托管的替代封闭的人工智能机器人。生产就绪，完全可定制，并插入每个堆栈：任何代理，任何模型，任何工具。",
       "highlights": [
         "🤖 AI 智能 · 自我托管的替代封闭的人工智能机器人",
@@ -5018,10 +5018,10 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "：fire: Android开发者应该收集以下utils（更新）。",
+      "core": "Android 开发者常用工具类集合，封装日常开发中的高频功能并配有完整示例与单元测试，帮助开发者快速集成、少写重复代码。",
       "description": "：fire: Android开发者应该收集以下utils（更新）。",
       "highlights": [
-        "🌐 跨平台 · fire: Android开发者应该收集以下utils（更新）",
+        "🌐 跨平台 · Android 开发者常用工具类集合",
         "🏆 社区认可 · 累计 33,594 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/Blankj/AndroidUtilCode",
@@ -5085,7 +5085,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "网络工具",
-      "core": "短信转发器——监控安卓手机短信,来电,应用通知,并根据指定规则转发到其他手机:钉钉群自定义机器人,钉钉企业内机器人……",
+      "core": "短信转发器可监听安卓短信、来电与应用通知，并按规则转发到钉钉、企业微信、邮箱、Webhook 等多种渠道，支持远程查看与回复。",
       "description": "短信转发器——监控安卓手机短信,来电,应用通知,并根据指定规则转发到其他手机:钉钉群自定义机器人,钉钉企业内机器人,企业微信群机器人,飞书机器人,企业微信应用消息,邮箱,树皮,webhook,电报机器人,服务器酱,PushPlus,手机短信等。包括主动控制服务端与客户端,让你轻松远程发短信,查短信,查通话,查话簿,查电量等。(V3.0新增)PS。这个APK主要是学习与自用,如有错误请提问题,同时欢迎大家提公关指正",
       "highlights": [
         "📊 硬核数据 · (V3.0新增)PS",
@@ -5119,7 +5119,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "用Python编写的开源UI框架，运行在Windows， Linux，…",
+      "core": "Kivy 是用 Python 编写的开源 UI 框架，支持 Windows、Linux、macOS、Android 与 iOS 多平台，便于复用同一套界面代码。",
       "description": "用Python编写的开源UI框架，可在Windows， Linux, macOS， Android和iOS上运行",
       "highlights": [
         "🌐 跨平台 · macOS",
@@ -5152,7 +5152,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "🍃有机地图是一个免费的Android和iOS离线地图应用程序超过…",
+      "core": "Organic Maps 是基于 OpenStreetMap 的免费离线地图应用，面向旅行者与徒步骑行用户，无广告、无追踪，也不收集数据。",
       "description": "🍃有机地图是一个免费的Android和iOS离线地图应用程序，超过1200万旅行者，游客，徒步旅行者和骑自行车的人。它使用众包的OpenStreetMap数据，并在社区的热爱下开发。没有广告，没有跟踪，没有数据收集，没有垃圾软件。请捐款支持我们的发展！",
       "highlights": [
         "📊 硬核数据 · 超过1200万旅行者",
@@ -5215,7 +5215,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "效率工具",
-      "core": "Kotlin多平台音乐下载，支持Spotify / Gaana /…",
+      "core": "SpotiFlyer 是 Kotlin 多平台音乐下载工具，支持 Spotify、Gaana、YouTube Music、Jio Saavn 与 SoundCloud 等来源。",
       "description": "Kotlin多平台音乐下载，支持Spotify / Gaana / Youtube音乐/ Jio Saavn / SoundCloud。",
       "highlights": [
         "🏆 社区认可 · 累计 11,338 stars，经开发者长期检验",
@@ -5395,7 +5395,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "网络工具",
-      "core": "Android上功能最齐全的web-to-app工具包，一个完整的APK…",
+      "core": "web-to-app 是 Android 上的网页转应用工具包，可完全在手机上把网站打包成 APK，无需电脑即可完成构建。",
       "description": "Android上功能最齐全的网络到应用程序工具包，一个完整的APK研讨会，完全在您的手机上运行",
       "highlights": [
         "🌐 跨平台 · Android上功能最齐全的网络到应用程序工具包",
@@ -5455,7 +5455,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "🗡️  云阅：一款基于网易云音乐UI，使用玩Android Api，Retrofit2 + RxJava2 + Room +…",
+      "core": "云阅是一款基于网易云音乐 UI 的 Android 客户端，使用玩 Android API 与 Retrofit2、RxJava2、Room、MVVM 架构开发。",
       "description": "🗡️  云阅：一款基于网易云音乐UI，使用玩Android Api，Retrofit2 + RxJava2 + Room + MVVM-databinding架构开发的Android客户端",
       "highlights": [
         "🌐 跨平台 · Retrofit2 + RxJava2 + Room +",
@@ -5485,7 +5485,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "安全隐私",
-      "core": "生成自定义的隐私政策和使用条款文件为您的…",
+      "core": "App Privacy Policy Generator 可为移动应用生成定制的隐私政策与使用条款文档，帮助开发者快速准备合规文本。",
       "description": "为您的移动应用程序生成定制的隐私政策和使用条款文档",
       "highlights": [
         "🔒 隐私安全 · 为您的移动应用程序生成定制的隐私政策和使用条款文档",
@@ -5545,7 +5545,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "网络工具",
-      "core": "🥥EhViewer的分支，不接受功能请求。叉形从…",
+      "core": "EhViewer 分支版本，延续原应用阅读体验，不接受功能请求；源码分叉自 NekoInverter 的 GitLab 仓库。",
       "description": "🥥EhViewer的分支，不接受功能请求。分叉自https://gitlab.com/NekoInverter/EhViewer",
       "highlights": [
         "🏆 社区认可 · 累计 3,841 stars，经开发者长期检验",
@@ -5575,7 +5575,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "你口袋里的艺术世界或时尚科技公司的手提袋……",
+      "core": "Artsy 移动端应用把艺术世界装进口袋，用户可浏览艺术作品、艺术家与展览信息，跟进关注的内容和收藏。",
       "description": "艺术世界在你的口袋里或你的时尚科技公司的手提袋，Artsy的移动应用程序。",
       "highlights": [
         "🏆 社区认可 · 累计 3,793 stars，经开发者长期检验",
@@ -5605,7 +5605,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "设计创意",
-      "core": "LeafPic是一个流动的，材料设计的另类画廊，它也是…",
+      "core": "LeafPic 是采用 Material Design 的开源画廊应用，无广告且遵循 GPLv3，提供主流图库功能并持续加入实用特性。",
       "description": "LeafPic是一个流动的，材料设计的替代画廊，它也是无广告的，在GPLv3许可下开源。它没有遗漏任何一个图库的主要功能，而且我们还计划添加更多有用的功能。",
       "highlights": [
         "🔓 开源项目 · 在GPLv3许可下开源",
@@ -5851,7 +5851,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "网络工具",
-      "core": "🔥PlainApp是一个开源的应用程序，让您安全地管理您的…",
+      "core": "PlainApp 是开源应用，可通过浏览器安全管理手机中的文件、媒体、联系人、短信与通话记录，桌面端操作简洁直观。",
       "description": "🔥PlainApp是一个开源的应用程序，可以让您安全地管理您的手机从web浏览器。通过桌面上简单易用的界面访问文件、媒体、联系人、短信、电话等。",
       "highlights": [
         "🤖 AI 智能 · 🔥PlainApp是一个开源的应用程序",
@@ -5911,7 +5911,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "效率工具",
-      "core": "文本编辑器- Notes， ToDo和Filemanager (for Android) - Markdown，…",
+      "core": "Markor 是 Android 上的文本编辑器，支持 Markdown、ToDo、纯文本与数学内容，同时提供笔记和文件管理功能。",
       "description": "文本编辑器- Notes， ToDo和Filemanager (for Android) - Markdown, ToDo .txt，明文，数学，…",
       "highlights": [
         "🌐 跨平台 · ToDo和Filemanager (for Android) -",
@@ -5941,7 +5941,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "发现最好的根应用程序，Magisk， KernelSu和LSPosed（曝光）模块和…",
+      "core": "awesome-android-root 收录优秀的 Android Root 应用与 Magisk、KernelSu、LSPosed 模块，并提供 Root 入门指南。",
       "description": "发现最好的根应用程序，Magisk， KernelSu和LSPosed（曝光）模块和生根指南",
       "highlights": [
         "🏆 社区认可 · 累计 6,356 stars，经开发者长期检验",
@@ -5971,7 +5971,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "电子：一个非官方的https://bgm.tv ui第一个应用程序客户端为Android…",
+      "core": "Bangumi 是非官方的 bgm.tv 客户端，为 ACG 爱好者提供追番记录与评分，并针对移动端重做界面、加入网页端没有的增强功能。",
       "description": "：electron：一个非官方的https://bgm.tv ui第一个Android和iOS应用客户端，用React Native构建。一个无广告,以爱好为驱动,不以盈利为目的,专门做ACG的类似豆瓣的追番记录,bgm。电视为移动端重新设计，内置大量加强的网页端难以实现的功能，且提供了相当的自定义选项。 iOS / Android。",
       "highlights": [
         "🌐 跨平台 · electron：一个非官方的https://bgm.tv",
@@ -6002,7 +6002,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "网络工具",
-      "core": "DNS over HTTPS / DNS over Tor / DNSCrypt客户端，WireGuard代理，…",
+      "core": "Rethink App 集成 DNS over HTTPS、DNS over Tor 与 DNSCrypt 客户端，并提供 WireGuard 代理、防火墙和连接跟踪能力。",
       "description": "DNS over HTTPS / DNS over Tor / DNSCrypt客户端，WireGuard代理，防火墙，连接跟踪Android。",
       "highlights": [
         "🌐 跨平台 · 连接跟踪Android",
@@ -6092,7 +6092,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "代理线束性能优化系统。技能、本能……",
+      "core": "ECC 是代理线束性能优化系统，围绕技能、本能、记忆、安全与研究优先开发，适配 Claude Code、Codex、Cursor 等工具。",
       "description": "代理线束性能优化系统。技能、本能、记忆、安全性和研究优先开发，适用于Claude Code、Codex、Opencode、Cursor等。",
       "highlights": [
         "🤖 AI 智能 · 适用于Claude Code、Codex、Opencode、Cursor等",
@@ -6125,7 +6125,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "🙃一个令人愉快的社区驱动（与2600 +贡献者）框架…",
+      "core": "Oh My Zsh 是社区驱动的 zsh 配置框架，拥有 2600 多位贡献者、300 多个插件和 140 多个主题，并内置自动更新工具。",
       "description": "🙃一个令人愉快的社区驱动框架（有2,600多个贡献者），用于管理zsh配置。包括300多个可选插件（rails, git, macOS, hub, docker, homebrew, node, php， python等），140多个主题，为您的早晨增添乐趣，以及一个自动更新工具，使您可以轻松跟上w",
       "highlights": [
         "🤖 AI 智能 · 包括300多个可选插件（rails",
@@ -6190,7 +6190,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "CLI代理，减少LLM令牌消耗60-90%在普通开发…",
+      "core": "rtk 是面向开发命令的 CLI 代理，可把常见开发命令的 LLM 令牌消耗降低 60% 至 90%，以单个零依赖 Rust 二进制发布。",
       "description": "CLI代理，可以在普通开发命令上减少60-90%的LLM令牌消耗。单个Rust二进制文件，零依赖",
       "highlights": [
         "🤖 AI 智能 · 可以在普通开发命令上减少60-90%的LLM令牌消耗",
@@ -6223,7 +6223,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "阻止编码代理隐藏答案的技能....",
+      "core": "i-have-adhd 是一组编码代理技能，要求代理直接给出答案而非隐藏过程，输出更适合注意力不足用户阅读。",
       "description": "阻止你的编码代理隐藏答案的技能。ADHD-friendly输出。",
       "highlights": [
         "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
@@ -6287,7 +6287,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "💥用Rust编写的快速终端文件管理器，基于async…",
+      "core": "yazi 是用 Rust 编写的快速终端文件管理器，基于异步 I/O 设计，提供流畅的大目录浏览与文件操作体验。",
       "description": "💥用Rust编写的快速终端文件管理器，基于异步I/O。",
       "highlights": [
         "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
@@ -6319,7 +6319,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "ShareX是一个免费的开源应用程序，允许用户…",
+      "core": "ShareX 是免费开源的截图与录屏工具，可捕获屏幕任意区域，并把图像、文本及各类文件上传到多种目标服务。",
       "description": "ShareX是一个免费的开源应用程序，用户可以通过一个按键捕获或记录屏幕的任何区域。它还支持将图像、文本和各种文件类型上传到广泛的目的地。",
       "highlights": [
         "🔓 开源项目 · 免费的开源应用程序",
@@ -6384,7 +6384,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "你的人工智能第二大脑。Self-hostable。从网上或你的…",
+      "core": "Khoj 是可自托管的 AI 第二大脑，能从网页或个人文档中查找答案，并支持自定义代理、自动化调度与深度研究。",
       "description": "你的人工智能第二大脑。Self-hostable。从网上或你的文档中找到答案。建立自定义代理，调度自动化，做深入的研究。把任何在线或本地的法学硕士变成你个人的、自主的人工智能（gpt、claude、gemini、llama、qwen、mistral）。免费开始。",
       "highlights": [
         "⚡ 自动化 · 调度自动化",
@@ -6411,7 +6411,7 @@
     }
   ],
   "reports": {
-    "generatedAt": "2026-11-28 20:01",
+    "generatedAt": "2026-11-28 20:44",
     "summary": {
       "total": 216,
       "domestic": 111,
@@ -6468,21 +6468,21 @@
       "本期共收录 216 款应用，覆盖 5 个数据源、10 个分类，其中国内 111 款、海外 105 款，地域分布趋于均衡。",
       "分类格局上，海外精选类以 105 款居首，前三大分类合计占比 61%，头部集中度较高，效率与智能化是主线。",
       "海外应用中 AI工具类最活跃（40 款），AI 与开发工具的开源项目占据海外榜单主力。",
-      "评价体系共产出 87 个标签，其中 🔥最爆最多（63 款），高频关键词：社区、技术、构建、开放、源码、查阅。"
+      "评价体系共产出 87 个标签，其中 🔥最爆最多（63 款），高频关键词：技术、社区、开放、构建、源码、查阅。"
     ],
     "keywords": [
-      "社区",
       "技术",
-      "构建",
+      "社区",
       "开放",
+      "构建",
       "源码",
       "查阅",
+      "代理",
       "开源",
       "数据",
+      "开发者",
       "游戏",
-      "代理",
-      "热度",
-      "开发者"
+      "热度"
     ],
     "daily": {
       "title": "11月28日 应用日报",
@@ -6518,8 +6518,8 @@
           ]
         },
         {
-          "name": "克劳德昆虫学者",
-          "core": "一个Claude Code技能包，用于寻找bug和外部红队工作…",
+          "name": "Claude 漏洞猎手",
+          "core": "面向 Claude Code 的漏洞挖掘与红队技能包，内置 85 项技能、16 个斜线命令及 681 种披露报告模式，覆盖 24 类核心漏洞。",
           "badges": [
             "🔥最爆"
           ],
@@ -6527,7 +6527,7 @@
           "rank": 1,
           "subCategory": "开发工具",
           "highlights": [
-            "🛡️ 安全研究 · 用于bug搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
+            "🛡️ 安全研究 · 用于漏洞挖掘和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
             "🤖 AI 智能 · Claude Code技能包"
           ]
         },
@@ -6611,7 +6611,7 @@
         {
           "emoji": "💡",
           "title": "高频关键词",
-          "desc": "社区、技术、构建、开放、源码"
+          "desc": "技术、社区、开放、构建、源码"
         }
       ],
       "categoryTrend": [
@@ -6644,7 +6644,7 @@
       "rising": [
         {
           "name": "Ecc",
-          "core": "代理线束性能优化系统。技能、本能……",
+          "core": "ECC 是代理线束性能优化系统，围绕技能、本能、记忆、安全与研究优先开发，适配 Claude Code、Codex、Cursor 等工具。",
           "badges": [
             "🔥最爆"
           ],
@@ -6654,7 +6654,7 @@
         },
         {
           "name": "Ohmyzsh",
-          "core": "🙃一个令人愉快的社区驱动（与2600 +贡献者）框架…",
+          "core": "Oh My Zsh 是社区驱动的 zsh 配置框架，拥有 2600 多位贡献者、300 多个插件和 140 多个主题，并内置自动更新工具。",
           "badges": [
             "🔥最爆"
           ],
@@ -6674,7 +6674,7 @@
         },
         {
           "name": "Rtk",
-          "core": "CLI代理，减少LLM令牌消耗60-90%在普通开发…",
+          "core": "rtk 是面向开发命令的 CLI 代理，可把常见开发命令的 LLM 令牌消耗降低 60% 至 90%，以单个零依赖 Rust 二进制发布。",
           "badges": [
             "🔥最爆"
           ],
@@ -6689,8 +6689,8 @@
         "数据",
         "技术",
         "核心",
-        "硬核",
         "能力",
+        "硬核",
         "开放"
       ]
     },
@@ -6700,8 +6700,8 @@
       "insight": "本周榜单 20 款应用，国内 0 / 海外 20。周榜过滤掉了日榜的偶然波动，能存活一周的应用往往有真实需求支撑。海外精选类占比 100% 居首，说明这类需求具有高频、刚需特征。观察周榜的关键看「留存」——连续多周在榜的应用，生命周期和口碑通常更可靠。",
       "picks": [
         {
-          "name": "克劳德昆虫学者",
-          "core": "一个Claude Code技能包，用于寻找bug和外部红队工作…",
+          "name": "Claude 漏洞猎手",
+          "core": "面向 Claude Code 的漏洞挖掘与红队技能包，内置 85 项技能、16 个斜线命令及 681 种披露报告模式，覆盖 24 类核心漏洞。",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -6710,13 +6710,13 @@
           "rank": 1,
           "subCategory": "开发工具",
           "highlights": [
-            "🛡️ 安全研究 · 用于bug搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
+            "🛡️ 安全研究 · 用于漏洞挖掘和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
             "🤖 AI 智能 · Claude Code技能包"
           ]
         },
         {
           "name": "Autoclip",
-          "core": "开源OpusClip替代-本地优先的AI剪辑…",
+          "core": "Autoclip 是开源、本地优先的 AI 视频剪辑工具与 MCP 服务器，可将播客、访谈等长视频自动剪成短视频并生成字幕、封面和文案，零订阅。",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -6731,7 +6731,7 @@
         },
         {
           "name": "Last30Days技能",
-          "core": "AI代理技能，研究Reddit， X, YouTube， HN，…",
+          "core": "Last30Days 是面向 AI 代理的研究技能，可检索 Reddit、X、YouTube、HN 及网络上的任意主题，并合成有依据的摘要。",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -6774,7 +6774,7 @@
         },
         {
           "name": "Ffmpeg技能",
-          "core": "本地视频编辑器编码代理：42 FFmpeg工具与一个…",
+          "core": "面向编码代理的本地视频编辑技能，提供 42 个 FFmpeg 工具与 MCP 接口，支持剪辑、字幕、音量调节和平台输出，无需云端或 API 密钥。",
           "badges": [
             "🔥最爆"
           ],
@@ -6819,7 +6819,7 @@
         {
           "emoji": "💡",
           "title": "高频关键词",
-          "desc": "社区、技术、构建、开放、源码"
+          "desc": "技术、社区、开放、构建、源码"
         }
       ],
       "categoryTrend": [
@@ -6831,12 +6831,12 @@
       ],
       "rising": [],
       "keywords": [
-        "构建",
         "开放",
+        "构建",
         "技术",
+        "代理",
         "源码",
         "查阅",
-        "代理",
         "开源",
         "热度"
       ]
@@ -6848,7 +6848,7 @@
       "picks": [
         {
           "name": "T3Code",
-          "core": "最好的方法来控制克劳德代码，法典和更多的从任何计算机…",
+          "core": "T3Code 可从任意电脑或手机远程控制 Claude Code 等编码助手，方便随时发起会话、查看输出并推进开发任务。",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -6857,20 +6857,20 @@
           "rank": 1,
           "subCategory": "开发工具",
           "highlights": [
-            "👨‍💻 开发者工具 · 最好的方式来控制克劳德代码",
+            "👨‍💻 开发者工具 · 最好的方式来控制Claude Code",
             "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
           ]
         },
         {
-          "name": "《神探夏洛克》",
-          "core": "在社交网络上通过用户名查找社交媒体账户",
+          "name": "Sherlock 社交账号检索",
+          "core": "Sherlock 是按用户名检索社交网络公开账号的工具，输入一个用户名即可跨多个平台查找并汇总对应的公开资料。",
           "badges": [
             "🔥最爆",
             "📈最热"
           ],
           "source": "GitHub Trending",
           "rank": 2,
-          "subCategory": "影音娱乐",
+          "subCategory": "实用工具",
           "highlights": [
             "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
             "📈 热度指标 · 23,807 stars this month"
@@ -6878,7 +6878,7 @@
         },
         {
           "name": "Openmausbot",
-          "core": "开源的Grok Bot替代方案与虚拟机，机器人可以…",
+          "core": "OpenMausBot 是开源的 Grok Bot 替代方案，为机器人提供可运行的虚拟机环境，便于在隔离环境中执行任务。",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -6892,8 +6892,8 @@
           ]
         },
         {
-          "name": "克劳德昆虫学者",
-          "core": "一个Claude Code技能包，用于寻找bug和外部红队工作…",
+          "name": "Claude 漏洞猎手",
+          "core": "面向 Claude Code 的漏洞挖掘与红队技能包，内置 85 项技能、16 个斜线命令及 681 种披露报告模式，覆盖 24 类核心漏洞。",
           "badges": [
             "🔥最爆"
           ],
@@ -6901,7 +6901,7 @@
           "rank": 4,
           "subCategory": "开发工具",
           "highlights": [
-            "🛡️ 安全研究 · 用于bug搜索和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
+            "🛡️ 安全研究 · 用于漏洞挖掘和外部红队工作——85个技能、16个斜线命令、681个披露报告模式",
             "🤖 AI 智能 · Claude Code技能包"
           ]
         },
@@ -6921,7 +6921,7 @@
         },
         {
           "name": "Hyperframes",
-          "core": "开源人工智能视频编辑器：编辑自己的素材，或创建和…",
+          "core": "Hyperframes 是开源 AI 视频编辑器，可编辑自有素材或用 Claude Code、Codex 重制视频，通过编写 HTML 渲染 MP4。",
           "badges": [
             "🔥最爆"
           ],
@@ -6929,7 +6929,7 @@
           "rank": 6,
           "subCategory": "开发工具",
           "highlights": [
-            "🎬 音视频 · 或创建和重制任何视频与克劳德代码",
+            "🎬 音视频 · 或创建和重制任何视频与Claude Code",
             "💰 免费无广告 · Codex或免费的工作室应用程序"
           ]
         }
@@ -6966,7 +6966,7 @@
         {
           "emoji": "💡",
           "title": "高频关键词",
-          "desc": "社区、技术、构建、开放、源码"
+          "desc": "技术、社区、开放、构建、源码"
         }
       ],
       "categoryTrend": [
@@ -6978,8 +6978,8 @@
       ],
       "rising": [],
       "keywords": [
-        "开放",
         "技术",
+        "开放",
         "构建",
         "源码",
         "查阅",
@@ -6995,7 +6995,7 @@
       "picks": [
         {
           "name": "Androidutilcode",
-          "core": "：fire: Android开发者应该收集以下utils（更新）。",
+          "core": "Android 开发者常用工具类集合，封装日常开发中的高频功能并配有完整示例与单元测试，帮助开发者快速集成、少写重复代码。",
           "badges": [
             "🔥最爆",
             "🏆经典"
@@ -7004,7 +7004,7 @@
           "rank": 1,
           "subCategory": "开发工具",
           "highlights": [
-            "🌐 跨平台 · fire: Android开发者应该收集以下utils（更新）",
+            "🌐 跨平台 · Android 开发者常用工具类集合",
             "🏆 社区认可 · 累计 33,594 stars，经开发者长期检验"
           ]
         },
@@ -7025,7 +7025,7 @@
         },
         {
           "name": "Smsforwarder",
-          "core": "短信转发器——监控安卓手机短信,来电,应用通知,并根据指定规则转发到其他手机:钉钉群自定义机器人,钉钉企业内机器人……",
+          "core": "短信转发器可监听安卓短信、来电与应用通知，并按规则转发到钉钉、企业微信、邮箱、Webhook 等多种渠道，支持远程查看与回复。",
           "badges": [
             "🔥最爆",
             "🏆经典"
@@ -7040,7 +7040,7 @@
         },
         {
           "name": "Kivy",
-          "core": "用Python编写的开源UI框架，运行在Windows， Linux，…",
+          "core": "Kivy 是用 Python 编写的开源 UI 框架，支持 Windows、Linux、macOS、Android 与 iOS 多平台，便于复用同一套界面代码。",
           "badges": [
             "🏆经典"
           ],
@@ -7054,7 +7054,7 @@
         },
         {
           "name": "Organicmaps",
-          "core": "🍃有机地图是一个免费的Android和iOS离线地图应用程序超过…",
+          "core": "Organic Maps 是基于 OpenStreetMap 的免费离线地图应用，面向旅行者与徒步骑行用户，无广告、无追踪，也不收集数据。",
           "badges": [
             "🏆经典"
           ],
@@ -7116,7 +7116,7 @@
         {
           "emoji": "💡",
           "title": "高频关键词",
-          "desc": "社区、技术、构建、开放、源码"
+          "desc": "技术、社区、开放、构建、源码"
         }
       ],
       "categoryTrend": [
@@ -7129,7 +7129,7 @@
       "rising": [
         {
           "name": "Androidutilcode",
-          "core": "：fire: Android开发者应该收集以下utils（更新）。",
+          "core": "Android 开发者常用工具类集合，封装日常开发中的高频功能并配有完整示例与单元测试，帮助开发者快速集成、少写重复代码。",
           "badges": [
             "🔥最爆",
             "🏆经典"
@@ -7151,7 +7151,7 @@
         },
         {
           "name": "Smsforwarder",
-          "core": "短信转发器——监控安卓手机短信,来电,应用通知,并根据指定规则转发到其他手机:钉钉群自定义机器人,钉钉企业内机器人……",
+          "core": "短信转发器可监听安卓短信、来电与应用通知，并按规则转发到钉钉、企业微信、邮箱、Webhook 等多种渠道，支持远程查看与回复。",
           "badges": [
             "🔥最爆",
             "🏆经典"
@@ -7162,7 +7162,7 @@
         },
         {
           "name": "Kivy",
-          "core": "用Python编写的开源UI框架，运行在Windows， Linux，…",
+          "core": "Kivy 是用 Python 编写的开源 UI 框架，支持 Windows、Linux、macOS、Android 与 iOS 多平台，便于复用同一套界面代码。",
           "badges": [
             "🏆经典"
           ],
@@ -7178,8 +7178,8 @@
         "认可",
         "累计",
         "检验",
-        "跨平台",
-        "开源"
+        "开源",
+        "跨平台"
       ]
     }
   }

@@ -2,6 +2,7 @@ package com.appradar.app
 
 import android.content.Context
 import java.util.Calendar
+import java.util.concurrent.atomic.AtomicBoolean
 
 /**
  * 定时更新调度器
@@ -14,12 +15,16 @@ object UpdateScheduler {
     private const val KEY_LAST_CHECK = "last_check"
     private const val KEY_LOCAL_VERSION = "local_version"
     private const val KEY_AUTO_UPDATE = "auto_update"
+    // 进程内单例标志：避免旋转屏幕/重复进入页面累积多条定时循环链
+    private val scheduled = AtomicBoolean(false)
 
     private fun prefs(context: Context) =
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 
     fun schedule(context: Context) {
-        if (!prefs(context).getBoolean(KEY_AUTO_UPDATE, true)) return
+        val appContext = context.applicationContext // 持有应用上下文，不泄漏 Activity
+        if (!prefs(appContext).getBoolean(KEY_AUTO_UPDATE, true)) return
+        if (!scheduled.compareAndSet(false, true)) return // 已调度则不重复注册
 
         val now = Calendar.getInstance()
         val hour = now.get(Calendar.HOUR_OF_DAY)
@@ -33,9 +38,10 @@ object UpdateScheduler {
             set(Calendar.SECOND, 0)
             set(Calendar.MILLISECOND, 0)
         }
-        val delay = (next.timeInMillis - now.timeInMillis).coerceAtMost(12 * 60 * 60 * 1000L)
+        // 直接等到下一个 8:00 / 18:00；不截断为 12h，否则 18 点后会漂移到 8/20 点
+        val delay = next.timeInMillis - now.timeInMillis
         android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({
-            checkInBackground(context)
+            checkInBackground(appContext)
         }, delay)
     }
 
@@ -55,9 +61,9 @@ object UpdateScheduler {
         return try {
             val latest = Repository.checkRemote(context) ?: return false
             val localVersion = p.getString(KEY_LOCAL_VERSION, "") ?: ""
-            if (latest.version != localVersion) {
-                Repository.fetchRemote(context) // 拉取并写入缓存（多源容灾）
-                p.edit().putString(KEY_LOCAL_VERSION, latest.version).apply()
+            if (latest.data.version != localVersion) {
+                Repository.applyRemote(context, latest) // 复用已下载的原始数据，不二次请求
+                p.edit().putString(KEY_LOCAL_VERSION, latest.data.version).apply()
                 true
             } else false
         } catch (e: Exception) {

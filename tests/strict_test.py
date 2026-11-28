@@ -42,7 +42,7 @@ domestic = [a for a in apps if a.get("region") == "domestic"]
 
 # ========== 1. 数据完整性 ==========
 print("\n【1. 数据完整性】")
-check(d.get("version") in ("0.6", "0.7"), "版本号", d.get("version", "缺失"))
+check(d.get("version") in ("0.6", "0.7", "0.8"), "版本号", d.get("version", "缺失"))
 check(len(apps) >= 200, "应用数量", f"{len(apps)} 个")
 check(len(d.get("categories", [])) > 0, "分类数据", f"{len(d.get('categories', []))} 个")
 check(len(d.get("periods", [])) == 4, "四周期数据", f"{len(d.get('periods', []))} 个")

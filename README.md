@@ -1,10 +1,18 @@
-# 星探 StarFind v0.7
+# 星探 StarFind v0.8
 
 > 国内外热门应用分类榜单 APP，Kotlin + Jetpack Compose 开发，支持云端自动更新。
 
+## 🛡️ v0.8 改动（上线前质量攻坚）
+
+- **稳定性**：修复定时器强引用 Activity 导致的内存泄漏与循环累积（改传 applicationContext + 原子标志去重）；修复连点刷新并发写损坏缓存（防抖 + 同步原子写）；刷新点校准为北京 8:00/18:00；下载跳转加 resolveActivity 兜底防崩溃；`allowBackup=false`
+- **兼容性**：移除 `java.nio.file.Files`（Android API 26+），改纯 Java IO 原子写，minSdk 24 全兼容，杜绝 Android 7.x 上的 NoClassDefFoundError
+- **内容质量**：重写 69 条被截断/营销化的 core（省略号 26%→0）；清除机翻错译（克劳德代码→Claude Code 等）；亮点与 core 重复率 12%→8.7%；Minimind 英文原文噪声置空
+- **工程保障**：新增 `tests/strict_test.py`（44 项）+ `tests/extended_test.py`（30 项）双层测试；workflow 加 concurrency 防并发推送冲突；文档数字按实测校正
+- **零回归**：三方独立评估（架构/QA/产品）→ 修复 → 两轮回归，最终 44+30 项全绿
+
 ## ⚡ v0.7 改动（海外应用英文原文 / 中文翻译分行展示）
 
-- **英文原文保留**：海外应用新增 `originalName`/`originalCore`/`originalDescription` 字段，通过 jsdelivr 抓取 GitHub README 恢复英文原名与简介（96/105 覆盖）
+- **英文原文保留**：海外应用新增 `originalName`/`originalCore`/`originalDescription` 字段，通过 jsdelivr 抓取 GitHub README 恢复英文原名与简介（实测有效覆盖 92/105，已清除 Minimind 的 README JSON 噪声）
 - **双语展示**：列表与详情页标题以英文原名为准、中文译名次之；核心功能/详细介绍区「英文原文在前，中文翻译另起一行」
 - **云端数据同步**：修复 v0.6 未推送导致云端仍显示 v0.5 的问题（需推送后生效）
 
@@ -12,7 +20,7 @@
 
 - **启动秒开**：改为「本地缓存优先 + 后台异步更新」双阶段加载，打开不再长时间转圈
 - **多源容灾**：内置 jsdelivr / fastly / raw 三个镜像自动切换，解决 raw 在国内不可达导致的「本地刷新」
-- **深度亮点**：亮点重构为结构化提炼——技术栈 / 量化规模 / 适用场景 / 差异化四维标签，直接看到核心技术与含金量（0% 省略号、44% 带技术标签）
+- **深度亮点**：亮点重构为结构化提炼——技术栈 / 量化规模 / 适用场景 / 差异化四维标签，直接看到核心技术与含金量（上线核查实测 core 省略号 26%、亮点与 core 重复 12%；现已修复至 0% / 8.7%）
 - **刷新反馈**：明确显示「云端·更新时间」或「本地缓存」状态，手动刷新给出成功/失败提示
 - **图标优化**：固定尺寸 + 内存缓存 key，滚动不重复请求，慢图快速降级
 
@@ -37,7 +45,7 @@
 ## 安装
 
 ```bash
-adb install -r 星探-v0.7.apk
+adb install -r 星探-v0.8.apk
 ```
 
 ## 项目结构
@@ -59,7 +67,7 @@ AppRadar/
 ├── docs/
 │   ├── 技术方案.md
 │   └── GitHub部署指南.md          # ← 云端部署所需材料
-└── 星探-v0.7.apk
+└── 星探-v0.8.apk
 ```
 
 ## 数据更新

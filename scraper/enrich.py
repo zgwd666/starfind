@@ -483,7 +483,7 @@ def main():
 
     print("生成深度报告...")
     d["reports"] = generate_reports(d["apps"])
-    d["version"] = "0.7"
+    d["version"] = "0.8"
 
     json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"✅ 完成: {len(d['apps'])} 应用, 4 份深度报告, {len(d['reports']['globalInsights'])} 条全局洞察")

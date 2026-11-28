@@ -91,6 +91,7 @@ fun StarFindApp() {
 
     /** ② 后台云端更新：多源容灾拉取，成功则替换数据；manual=手动刷新给反馈 */
     suspend fun loadRemote(manual: Boolean = false) {
+        if (isRefreshing) return // 防抖：刷新中忽略后续触发，避免并发写缓存
         isRefreshing = true
         val result = withContext(Dispatchers.IO) {
             try { Repository.fetchRemote(context) } catch (e: Exception) { null }
@@ -113,7 +114,7 @@ fun StarFindApp() {
     LaunchedEffect(Unit) {
         loadLocal()                 // 秒开：先显示本地数据
         loadRemote(manual = false)  // 后台静默更新，不打断用户
-        UpdateScheduler.schedule(context)
+        UpdateScheduler.schedule(context.applicationContext)
     }
 
     var region by remember { mutableStateOf("domestic") }
@@ -177,7 +178,10 @@ fun StarFindApp() {
                     IconButton(onClick = { showSourceDialog = true }) {
                         Icon(Icons.Default.CloudDownload, contentDescription = "数据源", tint = Brand)
                     }
-                    IconButton(onClick = { scope.launch { loadRemote(manual = true) } }) {
+                    IconButton(
+                        onClick = { scope.launch { loadRemote(manual = true) } },
+                        enabled = !isRefreshing, // 刷新中禁用按钮，杜绝连点并发
+                    ) {
                         Icon(Icons.Default.Refresh, contentDescription = "刷新", tint = Brand)
                     }
                 },
@@ -641,7 +645,14 @@ fun DetailScreen(app: AppItem, onBack: () -> Unit) {
             }
             item {
                 Spacer(Modifier.height(20.dp))
-                Button(onClick = { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(app.downloadUrl))) },
+                Button(onClick = {
+                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse(app.downloadUrl))
+                    if (intent.resolveActivity(context.packageManager) != null) {
+                        context.startActivity(intent)
+                    } else {
+                        Toast.makeText(context, "未找到可用浏览器", Toast.LENGTH_SHORT).show()
+                    }
+                },
                     modifier = Modifier.fillMaxWidth().height(48.dp), shape = RoundedCornerShape(14.dp)) {
                     Text(if (app.region == "overseas") "前往 GitHub 查看项目" else "前往应用商店下载", fontSize = 14.sp, fontWeight = FontWeight.Bold)
                 }

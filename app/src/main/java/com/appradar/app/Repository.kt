@@ -92,14 +92,24 @@ object Repository {
         return null
     }
 
-    /** 检查远程是否有更新版本（供定时调度使用，不写缓存） */
-    fun checkRemote(context: Context): AppData? {
+    /** 检查远程是否有更新版本（供定时调度使用，不写缓存）。
+     *  连同原始 JSON 一起返回，调用方确认有新版本时可直接复用，避免二次下载。 */
+    fun checkRemote(context: Context): RemoteResult? {
         for (url in candidateUrls(context)) {
             try {
-                return json.decodeFromString(fetch(url))
+                val raw = fetch(url)
+                val data = json.decodeFromString<AppData>(raw)
+                val host = try { URL(url).host } catch (e: Exception) { "云端" }
+                return RemoteResult(data, host, raw)
             } catch (e: Exception) { /* 换下一个源 */ }
         }
         return null
+    }
+
+    /** 把 checkRemote 已下载的原始数据落盘，不重复请求网络 */
+    fun applyRemote(context: Context, result: RemoteResult) {
+        cache(context, result.raw)
+        prefs(context).edit().putLong(KEY_UPDATED_AT, System.currentTimeMillis()).apply()
     }
 
     /** 拉取单个地址：gzip 压缩传输（体积 278KB→53KB），解压后返回 JSON 文本 */
@@ -109,7 +119,7 @@ object Repository {
             requestMethod = "GET"
             connectTimeout = 10000
             readTimeout = 20000
-            setRequestProperty("User-Agent", "StarFind/0.7")
+            setRequestProperty("User-Agent", "StarFind/0.8")
             setRequestProperty("Accept", "application/json")
             setRequestProperty("Accept-Encoding", "gzip")  // 关键：启用 gzip，体积降到 1/5
         }
@@ -128,9 +138,18 @@ object Repository {
         }
     }
 
+    /** 原子写缓存：纯 Java IO，同目录临时文件 rename，minSdk 24 全兼容。
+     *  @Synchronized 防止并发刷新交叉写；renameTo 失败时回退直接写。 */
+    @Synchronized
     private fun cache(context: Context, raw: String) {
+        val target = File(context.cacheDir, CACHE_FILE)
+        val tmp = File(context.cacheDir, "$CACHE_FILE.tmp")
         try {
-            File(context.cacheDir, CACHE_FILE).writeText(raw)
+            tmp.writeText(raw)
+            if (!tmp.renameTo(target)) {
+                target.writeText(raw)
+                tmp.delete()
+            }
         } catch (e: Exception) { /* 缓存写入失败不影响主流程 */ }
     }
 }
