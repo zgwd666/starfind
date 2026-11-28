@@ -31,10 +31,14 @@ jobs:
       - name: 生成深度报告
         run: python3 scraper/enrich.py
 
+      - name: 恢复海外应用英文原文（通过 jsdelivr 抓 README）
+        run: python3 scraper/restore_en.py
+
       - name: 同步数据到 Web 根目录（供 GitHub Pages 访问）
         run: |
           mkdir -p docs
           cp app/src/main/assets/apps.json docs/apps.json
+          cp app/src/main/assets/apps.json apps-preview.json
           # 记录更新时间
           echo "{\"updatedAt\": \"$(date -u +'%Y-%m-%dT%H:%M:%SZ')\"}" > docs/meta.json
 
@@ -42,7 +46,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add app/src/main/assets/apps.json docs/apps.json docs/meta.json
+          git add app/src/main/assets/apps.json docs/apps.json apps-preview.json docs/meta.json
           if git diff --staged --quiet; then
             echo "数据无变化，跳过提交"
           else
