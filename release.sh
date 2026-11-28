@@ -6,7 +6,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 MSG="${1:-chore: 版本更新}"
-APK="星探-$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts).apk"
+APK="星探-v$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts).apk"
 VERSION=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
 CODE=$(grep -oP 'versionCode = \K\d+' app/build.gradle.kts)
 
