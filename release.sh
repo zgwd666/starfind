@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+# 星探 StarFind 一键发布脚本
+# 用法：./release.sh "v0.8 简短说明"
+# 流程：校验版本 → 构建 → 签名验证 → 提交 → 推送 → 验证云端
+set -euo pipefail
+
+cd "$(dirname "$0")"
+MSG="${1:-chore: 版本更新}"
+APK="星探-$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts).apk"
+VERSION=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
+CODE=$(grep -oP 'versionCode = \K\d+' app/build.gradle.kts)
+
+echo "==> 发布版本 v${VERSION} (code ${CODE})"
+
+# 1. 构建
+echo "==> 构建 APK..."
+gradle assembleDebug --no-daemon --offline -q
+
+# 2. 签名验证
+SRC="app/build/outputs/apk/debug/app-debug.apk"
+/opt/android-sdk/build-tools/35.0.0/apksigner verify "$SRC"
+cp "$SRC" "$APK"
+echo "==> 签名验证通过: $APK ($(du -h "$APK" | cut -f1))"
+
+# 3. 校验 APK 内置数据版本
+BUILT_VER=$(unzip -p "$APK" assets/apps.json | python3 -c "import json,sys; print(json.load(sys.stdin)['version'])")
+if [ "$BUILT_VER" != "$VERSION" ]; then
+  echo "!! 内置数据版本 $BUILT_VER 与 build.gradle $VERSION 不一致，请先运行 enrich.py 并同步三份数据"
+  exit 1
+fi
+echo "==> 内置数据版本一致: $BUILT_VER"
+
+# 4. 提交并推送
+echo "==> 提交代码..."
+git add -A
+if git diff --staged --quiet; then
+  echo "    无代码改动，跳过提交"
+else
+  git commit -m "$MSG"
+fi
+echo "==> 推送到 GitHub..."
+git push origin main
+
+# 5. 刷新 jsdelivr 缓存并验证云端
+echo "==> 刷新 CDN 缓存..."
+curl -s -m 20 "https://purge.jsdelivr.net/gh/zgwd666/starfind/docs/apps.json" >/dev/null || true
+CLOUD_VER=$(curl -s -m 20 "https://cdn.jsdelivr.net/gh/zgwd666/starfind/docs/apps.json" | python3 -c "import json,sys; print(json.load(sys.stdin)['version'])")
+echo "==> 云端版本: $CLOUD_VER"
+if [ "$CLOUD_VER" != "$VERSION" ]; then
+  echo "!! 警告: 云端版本 $CLOUD_VER 未同步到 $VERSION，请检查推送或稍后重试"
+else
+  echo "✅ 发布完成: v${VERSION} 已构建、推送并同步云端"
+fi
