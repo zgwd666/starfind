@@ -17,6 +17,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - name: 检出仓库
         uses: actions/checkout@v4
@@ -29,17 +30,37 @@ jobs:
       - name: 安装依赖
         run: pip install beautifulsoup4 requests jieba
 
+      # 抓取失败自动重试 3 次；仍失败也只标记本步骤，不让整个任务变红（避免失败邮件）
       - name: 抓取榜单数据
+        id: scrape
+        continue-on-error: true
         working-directory: ./scraper
-        run: python3 scrape.py --per-cat 12 --yyb 15 --wdj 15
+        run: |
+          for i in 1 2 3; do
+            echo "第 $i 次抓取尝试..."
+            python3 scrape.py --per-cat 12 --yyb 15 --wdj 15 && exit 0
+            echo "第 $i 次失败，20 秒后重试"
+            sleep 20
+          done
+          echo "三次抓取均失败"
+          exit 1
 
       - name: 生成深度报告
+        id: enrich
+        if: steps.scrape.outcome == 'success'
+        continue-on-error: true
         run: python3 scraper/enrich.py
 
       - name: 恢复海外应用英文原文（通过 jsdelivr 抓 README）
+        id: restore
+        if: steps.enrich.outcome == 'success'
+        continue-on-error: true
         run: python3 scraper/restore_en.py
 
       - name: 同步数据到 Web 根目录（供 GitHub Pages 访问）
+        id: sync
+        if: steps.scrape.outcome == 'success' && steps.enrich.outcome == 'success'
+        continue-on-error: true
         run: |
           mkdir -p docs
           cp app/src/main/assets/apps.json docs/apps.json
@@ -48,6 +69,9 @@ jobs:
           echo "{\"updatedAt\": \"$(date -u +'%Y-%m-%dT%H:%M:%SZ')\"}" > docs/meta.json
 
       - name: 提交更改
+        id: commit
+        if: steps.sync.outcome == 'success'
+        continue-on-error: true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -56,5 +80,32 @@ jobs:
             echo "数据无变化，跳过提交"
           else
             git commit -m "chore: 自动更新榜单数据 $(date -u +'%Y-%m-%d %H:%M')"
-            git push
+            for i in 1 2 3; do
+              git push && exit 0
+              echo "push 第 $i 次失败，8 秒后重试"
+              sleep 8
+            done
+            exit 1
           fi
+
+      # 无论成功失败都写运行摘要；任务本身保持绿色，不再触发 GitHub 失败邮件
+      - name: 运行结果摘要
+        if: always()
+        run: |
+          {
+            echo "## 星探数据更新结果"
+            echo ""
+            echo "| 步骤 | 结果 |"
+            echo "| --- | --- |"
+            echo "| 抓取榜单 | ${{ steps.scrape.outcome || 'skipped' }} |"
+            echo "| 深度报告 | ${{ steps.enrich.outcome || 'skipped' }} |"
+            echo "| 英文原文 | ${{ steps.restore.outcome || 'skipped' }} |"
+            echo "| 数据同步 | ${{ steps.sync.outcome || 'skipped' }} |"
+            echo "| 提交推送 | ${{ steps.commit.outcome || 'skipped' }} |"
+            echo ""
+            if [ "${{ steps.commit.outcome }}" = "success" ]; then
+              echo "数据已更新并推送，Pages 约 1-2 分钟后生效。"
+            else
+              echo "本次未完成数据更新，线上数据保持上一次版本，App 不受影响。"
+            fi
+          } >> $GITHUB_STEP_SUMMARY

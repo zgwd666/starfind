@@ -60,7 +60,7 @@ HIGHLIGHT_HINTS = ["支持", "免费", "无广告", "离线", "一键", "智能"
 _trans_cache = {}
 
 
-def fetch(url, retries=2, timeout=15, headers=None):
+def fetch(url, retries=2, timeout=15, headers=None, post_data=None):
     h = {"User-Agent": UA, "Accept-Language": "zh-CN,zh;q=0.9"}
     if headers:
         h.update(headers)
