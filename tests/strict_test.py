@@ -149,8 +149,11 @@ if APK:
     vn = re.search(r'versionName = "([^"]+)"', gradle)
     vc = re.search(r'versionCode = (\d+)', gradle)
     check(bool(vn and vc), "Gradle 版本号", f"v{vn.group(1) if vn else '?'} code {vc.group(1) if vc else '?'}")
-    check(vn and vn.group(1) == str(d.get("version")), "版本名与数据版本一致",
-          f"gradle {vn.group(1) if vn else '?'} vs data {d.get('version')}")
+    # App 版本与数据版本解耦：1.0.x 修复版共用 1.0 数据格式
+    data_ver = str(d.get("version"))
+    compatible = bool(vn) and (vn.group(1) == data_ver or vn.group(1).startswith(data_ver + "."))
+    check(compatible, "版本名与数据版本兼容",
+          f"gradle {vn.group(1) if vn else '?'} vs data {data_ver}")
 
 # ========== 8. 源码一致性 ==========
 print("\n【8. 源码一致性】")

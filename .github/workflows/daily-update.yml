@@ -57,6 +57,13 @@ jobs:
         continue-on-error: true
         run: python3 scraper/restore_en.py
 
+      # README 噪声清洗、缺失翻译补齐、过短文案修复（幂等）
+      - name: 数据质检与清洗
+        id: quality
+        if: steps.restore.outcome == 'success'
+        continue-on-error: true
+        run: python3 scraper/fix_quality.py
+
       - name: 同步数据到 Web 根目录（供 GitHub Pages 访问）
         id: sync
         if: steps.scrape.outcome == 'success' && steps.enrich.outcome == 'success'
@@ -100,6 +107,7 @@ jobs:
             echo "| 抓取榜单 | ${{ steps.scrape.outcome || 'skipped' }} |"
             echo "| 深度报告 | ${{ steps.enrich.outcome || 'skipped' }} |"
             echo "| 英文原文 | ${{ steps.restore.outcome || 'skipped' }} |"
+            echo "| 数据清洗 | ${{ steps.quality.outcome || 'skipped' }} |"
             echo "| 数据同步 | ${{ steps.sync.outcome || 'skipped' }} |"
             echo "| 提交推送 | ${{ steps.commit.outcome || 'skipped' }} |"
             echo ""

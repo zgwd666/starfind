@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-11-30 15:08",
+  "updatedAt": "2026-11-30 15:55",
   "appName": "星探 StarFind",
   "categories": [
     {
@@ -2708,7 +2708,7 @@
       "description": "元宝电脑版，AI智能新体验，联网搜索+高速专线。●AI写作:轻松写报告、写方案、写文案、写代码●元宝派：开启公测，支持派内养龙虾●AI文档精读:支持识别36种文件格式●全局划词:一键翻译、搜索、朗读，对话窗直显●迷你对话窗:快捷启动，随时提问●代码能力升级:新增Python、C++等语言运行●AI画图:快速生成高质量图像●分组定制指令:指令库匹配多种场景，解决复杂难题●直连腾讯文档:支持导入与导出...",
       "highlights": [
         "🤖 AI 智能 · 支持派内养龙虾●AI文档精读:支持识别36种文件格式●全局划词:一键翻译、搜索",
-        "💼 办公效率 · 解决复杂难题●直连腾讯文档:支持导入与导出..."
+        "💼 办公效率 · 解决复杂难题●直连腾讯文档:支持导入与导出"
       ],
       "downloadUrl": "https://sj.qq.com/appdetail/com.tencent.pcgame.yuanbao",
       "source": {
@@ -3123,7 +3123,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:…",
+      "core": "“CLI-Anything：使所有软件代理原生化”——CLI-Hub：",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "highlights": [
         "🤖 AI 智能 · \"CLI-Anything: Making ALL Software",
@@ -3145,8 +3145,8 @@
         "🔥最爆"
       ],
       "originalName": "CLI-Anything",
-      "originalDescription": "- 2026-05-20 🎛️ Rekordbox CLI merged 252 with guarded SQLCipher write paths, backup-required forced writes, smoke coverage, and root skill sync. 📚 Calibre CLI merged 223 with library/search/metadata/conversion/export workflows, 41 unit tests, real-Calibre E2E evidence, and root skill validation. 🧊…",
-      "originalCore": "- 2026-05-20 🎛️ Rekordbox CLI merged 252 with guarded SQLCipher write paths, backup-required forced writes, smoke covera"
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/XiaoYouChR/Ghost-Downloader-3",
@@ -3189,7 +3189,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping…",
+      "core": "一个链接，一键出片",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "highlights": [
         "🎬 音视频 · 将播客、访谈、课程等长视频自动剪成短视频",
@@ -3222,7 +3222,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AI agent skill that researches any topic across Reddit, X, YouTube, HN,…",
+      "core": "AI代理技能，研究Reddit， X, YouTube， HN，",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "highlights": [
         "🤖 AI 智能 · AI agent skill that researches any",
@@ -3310,8 +3310,8 @@
         "🚀最潜"
       ],
       "originalName": "Minimind",
-      "originalDescription": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }",
-      "originalCore": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }"
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/google-labs-code/stitch-skills",
@@ -3321,7 +3321,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "A library of Agent Skills designed to work with the Stitch MCP server.…",
+      "core": "代理技能的一个库，旨在与Stitch MCP服务器工作。",
       "description": "代理技能的一个库，旨在与Stitch MCP服务器工作。每个技能都遵循Agent Skills开放标准，以兼容编码代理，如Antigravity， Gemini CLI, Claude Code, Cursor。",
       "highlights": [
         "🗄️ 服务端 · 旨在与Stitch MCP服务器工作",
@@ -3354,7 +3354,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "The open-source agent for CI/CD reliability.",
+      "core": "用于CI/CD可靠性的开源代理",
       "description": "The open-source agent for CI/CD reliability.",
       "highlights": [
         "🤖 AI 智能 · The open-source agent for CI/CD",
@@ -3387,7 +3387,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "💫 Toolkit to help you get started with SDD or any other process!",
+      "core": "💫工具包，帮助您开始使用SDD或任何其他过程！",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "highlights": [
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
@@ -3419,7 +3419,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Training-free language model modification: Remove censorship, suppress…",
+      "core": "无培训语言模型修改：删除审查，压制",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "highlights": [
         "🤖 AI 智能 · Training-free language model",
@@ -3452,7 +3452,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "The open source coding agent.",
+      "core": "开源编码代理",
       "description": "The open source coding agent.",
       "highlights": [
         "🤖 AI 智能 · The open source coding agent.",
@@ -3485,7 +3485,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "core": "AI代理工具包：统一LLM API，代理循环，TUI，编码代理CLI",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "highlights": [
         "🤖 AI 智能 · coding agent CLI",
@@ -3583,7 +3583,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "影音娱乐",
-      "core": "Made for listening, not logging in. Levyra is an open-source music…",
+      "core": "专为倾听而设计，而不是登录。Levyra是一个开源音乐",
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "highlights": [
         "🔓 开源项目 · not logging in. Levyra is an",
@@ -3616,7 +3616,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "let your agent control your phone",
+      "core": "让你的代理控制你的手机",
       "description": "let your agent control your phone",
       "highlights": [
         "🤖 AI 智能 · let your agent control your phone",
@@ -3782,7 +3782,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AI agent skill that researches any topic across Reddit, X, YouTube, HN,…",
+      "core": "AI代理技能，研究Reddit， X, YouTube， HN，",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "highlights": [
         "🤖 AI 智能 · AI agent skill that researches any",
@@ -3839,8 +3839,8 @@
         "📈最热"
       ],
       "originalName": "Minimind",
-      "originalDescription": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }",
-      "originalCore": "{\"conversations\": {\"role\": \"user\", \"content\": \"请问xxx\"}, {\"role\": \"assistant\", \"content\": \"xxx...\"} }"
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/anthropics/skills",
@@ -3850,7 +3850,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Public repository for Agent Skills",
+      "core": "代理技能的公共存储库",
       "description": "Public repository for Agent Skills",
       "highlights": [
         "🤖 AI 智能 · Public repository for Agent",
@@ -3918,7 +3918,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "A library of Agent Skills designed to work with the Stitch MCP server.…",
+      "core": "代理技能的一个库，旨在与Stitch MCP服务器工作",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "highlights": [
         "🤖 AI 智能 · for compatibility with coding agents",
@@ -3952,7 +3952,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "Open-source Grok Bot alternative with a virtual machine that bots can…",
+      "core": "开源的Grok Bot替代了一个虚拟机，机器人可以",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "highlights": [
         "🔓 开源项目 · Open-source Grok Bot alternative with a",
@@ -4054,7 +4054,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "LLM",
+      "core": "LLM 驱动的多市场股票智能分析，含行情、新闻与决策看板",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "highlights": [
         "🤖 AI 智能 · LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送",
@@ -4077,8 +4077,8 @@
         "📈最热"
       ],
       "originalName": "daily_stock_analysis",
-      "originalDescription": "Settings → Secrets and variables → Actions → New repository secret",
-      "originalCore": "Settings → Secrets and variables → Actions → New repository secret"
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:/GoogleChrome/modern-web-guidance-src",
@@ -4155,7 +4155,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "Claude Code skills for equity investors and traders — market analysis,…",
+      "core": "克劳德代码技能股票投资者和交易员-市场分析，",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "highlights": [
         "🤖 AI 智能 · Claude Code skills for equity investors",
@@ -4183,13 +4183,13 @@
     },
     {
       "id": "gh:/tidain/YunX-Desktop",
-      "name": "Yunx桌面",
+      "name": "云析桌面版",
       "icon": "",
       "iconLetter": "Y",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "云（云）",
+      "core": "粘贴分享链接即可高速下载，支持多网盘、视频平台与磁力链接",
       "description": "云（云）",
       "highlights": [
         "🔧 技术栈 · 基于 Kotlin 构建，源码开放可查阅",
@@ -4222,7 +4222,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Build your own AI office with Univer Office SDK. Bring editing,…",
+      "core": "使用Univer office SDK构建您自己的AI办公室。把编辑,",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "highlights": [
         "🤖 AI 智能 · and file processing into your product",
@@ -4256,7 +4256,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Chrome DevTools for coding agents",
+      "core": "Chrome DevTools的编码代理",
       "description": "Chrome DevTools for coding agents",
       "highlights": [
         "🤖 AI 智能 · Chrome DevTools for coding agents",
@@ -4290,7 +4290,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "影音娱乐",
-      "core": "Made for listening, not logging in. Levyra is an open-source music…",
+      "core": "专为倾听而设计，而不是登录。Levyra是一个开源音乐",
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "highlights": [
         "🔓 开源项目 · not logging in. Levyra is an",
@@ -4324,7 +4324,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend…",
+      "core": "AG-UI: Agent-User交互协议。把特工带到前端",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "highlights": [
         "🤖 AI 智能 · AG-UI: the Agent-User Interaction",
@@ -4493,7 +4493,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "Open-source Grok Bot alternative with a virtual machine that bots can…",
+      "core": "开源的Grok Bot替代品，带有Bot可以使用的虚拟机",
       "description": "开源的Grok Bot替代品，带有Bot可以使用的虚拟机",
       "highlights": [
         "🔓 开源项目 · 开源的Grok Bot替代品",
@@ -4527,7 +4527,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Public repository for Agent Skills",
+      "core": "代理技能的公共存储库",
       "description": "Public repository for Agent Skills",
       "highlights": [
         "🤖 AI 智能 · Public repository for Agent",
@@ -4561,7 +4561,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "Open-source AI video editor: edit your own footage, or create and…",
+      "core": "开源人工智能视频编辑器：编辑自己的素材，或创建和",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "highlights": [
         "📊 硬核数据 · render MP4. By HeyGen.",
@@ -4663,7 +4663,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model…",
+      "core": "每月101亿代币。87个免费LLM提供商。1313自由模型",
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "highlights": [
         "🤖 AI 智能 · 10.1 billion tokens per month. 87 free",
@@ -4730,7 +4730,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Agent skill that removes signs of AI-generated writing from text",
+      "core": "代理技能，从文本中删除ai生成的文字的迹象",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "highlights": [
         "🤖 AI 智能 · Agent skill that removes signs of",
@@ -4764,7 +4764,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "AI agent skill that researches any topic across Reddit, X, YouTube, HN,…",
+      "core": "AI代理技能，研究Reddit， X, YouTube， HN，",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "highlights": [
         "🤖 AI 智能 · AI agent skill that researches any",
@@ -4968,7 +4968,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "TradingAgents: Towards Agentic Finance Research",
+      "core": "交易代理：走向代理金融研究",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "highlights": [
         "🤖 AI 智能 · TradingAgents: Towards Agentic Finance",
@@ -4996,13 +4996,13 @@
     },
     {
       "id": "gh:/tidain/YunX-Desktop",
-      "name": "Yunx桌面",
+      "name": "云析桌面版",
       "icon": "",
       "iconLetter": "Y",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "云（云）",
+      "core": "粘贴分享链接即可高速下载，支持多网盘、视频平台与磁力链接",
       "description": "云（云）",
       "highlights": [
         "🔧 技术栈 · 基于 Kotlin 构建，源码开放可查阅",
@@ -5035,7 +5035,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "The open, self-hostable alternative to closed AI bots.…",
+      "core": "开放的，自我托管的替代封闭的人工智能机器人",
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "highlights": [
         "🤖 AI 智能 · and plugs into every stack: any agent",
@@ -5170,7 +5170,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "Open source UI framework written in Python, running on Windows, Linux,…",
+      "core": "用Python编写的开源UI框架，运行在Windows， Linux，",
       "description": "Open source UI framework written in Python, running on Windows, Linux, macOS, Android and iOS",
       "highlights": [
         "🔓 开源项目 · Open source UI framework written in",
@@ -5203,7 +5203,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "🍃 Organic Maps is a free Android & iOS offline maps app for more than…",
+      "core": "🍃有机地图是一个免费的Android和iOS离线地图应用程序",
       "description": "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!",
       "highlights": [
         "🌐 跨平台 · 🍃 Organic Maps is a free Android & iOS",
@@ -5235,7 +5235,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "No clever tagline needed.",
+      "core": "不需要什么巧妙的标语",
       "description": "No clever tagline needed.",
       "highlights": [
         "🏆 社区认可 · 累计 14,055 stars，经开发者长期检验",
@@ -5385,7 +5385,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "RikkaHub is an Android APP that supports for multiple LLM providers.",
+      "core": "RikkaHub是一个支持多个LLM提供商的Android应用程序",
       "description": "RikkaHub is an Android APP that supports for multiple LLM providers.",
       "highlights": [
         "🤖 AI 智能 · RikkaHub is an Android APP that",
@@ -5445,7 +5445,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "网络工具",
-      "core": "The most full featured web-to-app toolkit on Android, a complete APK…",
+      "core": "Android上功能最齐全的web-to-app工具包，完整的APK",
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "highlights": [
         "🌐 跨平台 · The most full featured web-to-app",
@@ -5475,7 +5475,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "An Android Alerting Library",
+      "core": "Android警报库",
       "description": "An Android Alerting Library",
       "highlights": [
         "🌐 跨平台 · An Android Alerting Library",
@@ -5535,7 +5535,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "安全隐私",
-      "core": "Generate a customized Privacy Policy and Terms of Use document for your…",
+      "core": "生成自定义的隐私政策和使用条款文件",
       "description": "Generate a customized Privacy Policy and Terms of Use document for your mobile apps",
       "highlights": [
         "🏆 社区认可 · 累计 5,009 stars，经开发者长期检验",
@@ -5565,7 +5565,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Fully featured, open source, privacy friendly email app for Android",
+      "core": "全功能，开源，隐私友好的电子邮件应用程序为Android",
       "description": "Fully featured, open source, privacy friendly email app for Android",
       "highlights": [
         "🔓 开源项目 · open source",
@@ -5596,7 +5596,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "网络工具",
-      "core": "🥥 A fork of EhViewer, feature requests are not accepted. Forked from…",
+      "core": "🥥EhViewer的分支，不接受功能请求。叉形的",
       "description": "🥥 A fork of EhViewer, feature requests are not accepted. Forked from https://gitlab.com/NekoInverter/EhViewer",
       "highlights": [
         "🏆 社区认可 · 累计 3,844 stars，经开发者长期检验",
@@ -5680,13 +5680,13 @@
     },
     {
       "id": "gh:ccch1mneyyy/dsh-Go",
-      "name": "近年来走",
+      "name": "dsh-Go",
       "icon": "",
       "iconLetter": "近",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "深寻脊甲",
+      "core": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "highlights": [
         "🤖 AI 智能 · dsh-go — DeepSeek Harness 装进口袋：手机本机运行",
@@ -5708,8 +5708,8 @@
         "🔥最爆"
       ],
       "originalName": "dsh-Go",
-      "originalDescription": "DSH BETA TOKEN FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon",
-      "originalCore": "DSH BETA TOKEN FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon"
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
       "id": "gh:BeyondDimension/SteamTools",
@@ -5781,7 +5781,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "A comic app",
+      "core": "开源漫画阅读器，支持本地与网络多源阅读、收藏管理与离线下载",
       "description": "A comic app",
       "highlights": [
         "🏆 社区认可 · 累计 11,535 stars，经开发者长期检验",
@@ -5811,7 +5811,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "Open source real-time translation app for Android that runs locally",
+      "core": "开源的实时翻译应用程序，Android运行本地",
       "description": "Open source real-time translation app for Android that runs locally",
       "highlights": [
         "🔓 开源项目 · Open source real-time translation app",
@@ -5871,7 +5871,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "GameStream client for Android",
+      "core": "Android的GameStream客户端",
       "description": "GameStream client for Android",
       "highlights": [
         "🌐 跨平台 · GameStream client for Android",
@@ -5901,7 +5901,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "网络工具",
-      "core": "🔥 PlainApp is an open-source app that lets you securely manage your…",
+      "core": "🔥PlainApp是一个开源的应用程序，可以让您安全地管理您的",
       "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "highlights": [
         "🤖 AI 智能 · 🔥 PlainApp is an open-source app that",
@@ -5931,7 +5931,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "Reqable issue track repo",
+      "core": "合理的发行跟踪回购",
       "description": "Reqable issue track repo",
       "highlights": [
         "🏆 社区认可 · 累计 7,003 stars，经开发者长期检验",
@@ -6082,7 +6082,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "FastHub the ultimate GitHub client for Android.",
+      "core": "fastthub是Android的终极GitHub客户端",
       "description": "FastHub the ultimate GitHub client for Android.",
       "highlights": [
         "🔓 开源项目 · FastHub the ultimate GitHub client for",
@@ -6112,7 +6112,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "开发工具",
-      "core": "An Android Alerting Library",
+      "core": "Android警报库",
       "description": "An Android Alerting Library",
       "highlights": [
         "🌐 跨平台 · An Android Alerting Library",
@@ -6142,7 +6142,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "The agent harness performance optimization system. Skills, instincts,…",
+      "core": "代理线束性能优化系统。技能,本能,",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "highlights": [
         "🤖 AI 智能 · and research-first development for",
@@ -6175,7 +6175,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "🙃 A delightful, community-driven framework for managing your zsh…",
+      "core": "🙃一个令人愉快的、社区驱动的框架，用于管理您的zsh",
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "highlights": [
         "📊 硬核数据 · 600+ contributors",
@@ -6273,7 +6273,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "A skill to stop your coding agent from burying the answer.…",
+      "core": "阻止你的编码代理隐藏答案的技能",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "highlights": [
         "🤖 AI 智能 · A skill to stop your coding agent from",
@@ -6306,7 +6306,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "A modern file manager that helps users organize their files and folders.",
+      "core": "一个现代的文件管理器，帮助用户组织他们的文件和文件夹",
       "description": "A modern file manager that helps users organize their files and folders.",
       "highlights": [
         "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
@@ -6338,7 +6338,7 @@
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "💥 Blazing fast terminal file manager written in Rust, based on async…",
+      "core": "💥用Rust编写的快速终端文件管理器，基于async",
       "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
       "highlights": [
         "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
@@ -6462,7 +6462,7 @@
     }
   ],
   "reports": {
-    "generatedAt": "2026-11-30 15:13",
+    "generatedAt": "2026-11-30 15:57",
     "summary": {
       "total": 216,
       "domestic": 111,
@@ -6583,8 +6583,8 @@
           ]
         },
         {
-          "name": "近年来走",
-          "core": "深寻脊甲",
+          "name": "dsh-Go",
+          "core": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
           "badges": [
             "🔥最爆"
           ],
@@ -6695,7 +6695,7 @@
       "rising": [
         {
           "name": "Ecc",
-          "core": "The agent harness performance optimization system. Skills, instincts,…",
+          "core": "代理线束性能优化系统。技能,本能,",
           "badges": [
             "🔥最爆"
           ],
@@ -6705,7 +6705,7 @@
         },
         {
           "name": "Ohmyzsh",
-          "core": "🙃 A delightful, community-driven framework for managing your zsh…",
+          "core": "🙃一个令人愉快的、社区驱动的框架，用于管理您的zsh",
           "badges": [
             "🔥最爆"
           ],
@@ -6782,7 +6782,7 @@
         },
         {
           "name": "Last30Days Skill",
-          "core": "AI agent skill that researches any topic across Reddit, X, YouTube, HN,…",
+          "core": "AI代理技能，研究Reddit， X, YouTube， HN，",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -6812,7 +6812,7 @@
         },
         {
           "name": "Skills",
-          "core": "Public repository for Agent Skills",
+          "core": "代理技能的公共存储库",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -6885,8 +6885,8 @@
       ],
       "rising": [],
       "keywords": [
-        "技术",
         "构建",
+        "技术",
         "源码",
         "开放",
         "查阅",
@@ -6947,7 +6947,7 @@
         },
         {
           "name": "Openmausbot",
-          "core": "Open-source Grok Bot alternative with a virtual machine that bots can…",
+          "core": "开源的Grok Bot替代品，带有Bot可以使用的虚拟机",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -6962,7 +6962,7 @@
         },
         {
           "name": "Skills",
-          "core": "Public repository for Agent Skills",
+          "core": "代理技能的公共存储库",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -6977,7 +6977,7 @@
         },
         {
           "name": "Hyperframes",
-          "core": "Open-source AI video editor: edit your own footage, or create and…",
+          "core": "开源人工智能视频编辑器：编辑自己的素材，或创建和",
           "badges": [
             "🔥最爆",
             "📈最热"
@@ -7035,10 +7035,10 @@
       ],
       "rising": [],
       "keywords": [
+        "开放",
         "技术",
         "构建",
         "源码",
-        "开放",
         "查阅",
         "热度",
         "指标",
@@ -7097,7 +7097,7 @@
         },
         {
           "name": "Kivy",
-          "core": "Open source UI framework written in Python, running on Windows, Linux,…",
+          "core": "用Python编写的开源UI框架，运行在Windows， Linux，",
           "badges": [
             "🏆经典"
           ],
@@ -7111,7 +7111,7 @@
         },
         {
           "name": "Organicmaps",
-          "core": "🍃 Organic Maps is a free Android & iOS offline maps app for more than…",
+          "core": "🍃有机地图是一个免费的Android和iOS离线地图应用程序",
           "badges": [
             "🏆经典"
           ],
@@ -7125,7 +7125,7 @@
         },
         {
           "name": "Lawnchair",
-          "core": "No clever tagline needed.",
+          "core": "不需要什么巧妙的标语",
           "badges": [],
           "source": "GitHub Search",
           "rank": 6,
@@ -7219,7 +7219,7 @@
         },
         {
           "name": "Kivy",
-          "core": "Open source UI framework written in Python, running on Windows, Linux,…",
+          "core": "用Python编写的开源UI框架，运行在Windows， Linux，",
           "badges": [
             "🏆经典"
           ],
@@ -7235,8 +7235,8 @@
         "认可",
         "累计",
         "检验",
-        "跨平台",
-        "开源"
+        "开源",
+        "跨平台"
       ]
     }
   }

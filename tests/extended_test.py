@@ -184,13 +184,18 @@ check(not bad_ratio and ratios, "中英长度比合理(0~1.5)",
 
 # ========== 5. 异常数据 ==========
 print("\n【5. 异常数据】")
-# 5.1 跨不同 ID 的重复 core（排除同一应用多周期）
+# 5.1 跨不同 ID 的重复 core（排除同一应用多周期；同厂商主/极速版共用简介属正常）
+def _vendor(app_id):
+    """com.ss.android.article.news / .lite -> com.ss.android.article"""
+    return ".".join(app_id.split(".")[:3]) if not app_id.startswith("gh:") else app_id
+
 core_by_id = {}
 for a in apps:
     core_by_id.setdefault(a["core"], set()).add(a["id"])
-cross_dup = {c: ids for c, ids in core_by_id.items() if len(ids) > 1}
+cross_dup = {c: ids for c, ids in core_by_id.items()
+             if len(ids) > 1 and len({_vendor(i) for i in ids}) > 1}
 check(not cross_dup, "无跨应用重复 core",
-      f"{len(cross_dup)} 组: {list(cross_dup.items())[:2]}" if cross_dup else "0 组(多周期重复已排除)")
+      f"{len(cross_dup)} 组: {list(cross_dup.items())[:2]}" if cross_dup else "0 组(多周期/同厂商已排除)")
 
 # 5.2 超长字段 / 控制字符 / HTML 残留
 long_fields = [(a["id"], k, len(v)) for a in apps for k, v in a.items()

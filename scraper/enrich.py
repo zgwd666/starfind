@@ -485,7 +485,16 @@ def main():
     d["reports"] = generate_reports(d["apps"])
     d["version"] = "1.0"
 
-    json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    payload = json.dumps(d, ensure_ascii=False, indent=2)
+    with open(p, "w", encoding="utf-8") as f:
+        f.write(payload)
+    # 同步三份数据，避免本地跑完只有 assets 更新、Pages/preview 仍是旧版
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for rel in ("docs/apps.json", "apps-preview.json"):
+        fp = os.path.join(root, rel)
+        if os.path.isdir(os.path.dirname(fp)):
+            with open(fp, "w", encoding="utf-8") as f:
+                f.write(payload)
     print(f"✅ 完成: {len(d['apps'])} 应用, 4 份深度报告, {len(d['reports']['globalInsights'])} 条全局洞察")
 
 
