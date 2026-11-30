@@ -60,15 +60,17 @@ fi
 # 5. 验证云端（首选 GitHub Pages，带重试应对网络波动）
 echo "==> 验证云端数据..."
 CLOUD_VER=""
+CLOUD_TIME=""
 for attempt in 1 2 3; do
-  CLOUD_VER=$(curl -s --compressed -m 15 "https://zgwd666.github.io/starfind/apps.json" | python3 -c "import json,sys; print(json.load(sys.stdin)['version'])" 2>/dev/null || true)
+  read -r CLOUD_VER CLOUD_TIME < <(curl -s --compressed -m 15 "https://zgwd666.github.io/starfind/apps.json" \
+    | python3 -c "import json,sys; d=json.load(sys.stdin); print(d.get('version',''), d.get('updatedAt',''))" 2>/dev/null || true) || true
   [ -n "$CLOUD_VER" ] && break
   echo "    云端验证第 ${attempt} 次失败，重试..."
   sleep 2
 done
-echo "==> 云端版本: ${CLOUD_VER:-获取失败}"
-if [ "$CLOUD_VER" != "$VERSION" ]; then
-  echo "!! 警告: 云端版本 $CLOUD_VER 未同步到 $VERSION，请检查推送或稍后重试"
+echo "==> 云端数据: ${CLOUD_VER:-获取失败}（更新于 ${CLOUD_TIME:-未知}）"
+if [ -z "$CLOUD_VER" ]; then
+  echo "!! 警告: 云端数据暂时不可达，请稍后打开 Pages 确认"
 else
-  echo "✅ 发布完成: v${VERSION} 已构建、推送并同步云端"
+  echo "✅ 发布完成: App v${VERSION} 已构建、推送；云端数据 ${CLOUD_TIME} 在线"
 fi
