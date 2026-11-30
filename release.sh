@@ -22,13 +22,17 @@ SRC="app/build/outputs/apk/debug/app-debug.apk"
 cp "$SRC" "$APK"
 echo "==> 签名验证通过: $APK ($(du -h "$APK" | cut -f1))"
 
-# 3. 校验 APK 内置数据版本
+# 3. 校验 APK 内置数据版本（数据版本与 App 版本解耦：1.0.x 均使用 1.0 数据格式）
 BUILT_VER=$(unzip -p "$APK" assets/apps.json | python3 -c "import json,sys; print(json.load(sys.stdin)['version'])")
-if [ "$BUILT_VER" != "$VERSION" ]; then
-  echo "!! 内置数据版本 $BUILT_VER 与 build.gradle $VERSION 不一致，请先运行 enrich.py 并同步三份数据"
-  exit 1
-fi
-echo "==> 内置数据版本一致: $BUILT_VER"
+BUILT_TIME=$(unzip -p "$APK" assets/apps.json | python3 -c "import json,sys; print(json.load(sys.stdin).get('updatedAt',''))")
+case "$BUILT_VER" in
+  1.*) : ;;
+  *)
+    echo "!! 内置数据版本 $BUILT_VER 异常，请先运行 enrich.py 并同步三份数据"
+    exit 1
+    ;;
+esac
+echo "==> 内置数据版本 $BUILT_VER（更新于 $BUILT_TIME）"
 
 # 4. 提交并推送
 echo "==> 提交代码..."

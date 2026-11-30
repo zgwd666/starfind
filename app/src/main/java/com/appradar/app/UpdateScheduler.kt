@@ -13,7 +13,8 @@ import java.util.concurrent.atomic.AtomicBoolean
 object UpdateScheduler {
     private const val PREFS_NAME = "starfind_update"
     private const val KEY_LAST_CHECK = "last_check"
-    private const val KEY_LOCAL_VERSION = "local_version"
+    /** 与 Repository 共用：数据生成时间才是真实的新旧依据（version 恒为 1.0） */
+    private const val KEY_DATA_UPDATED = "data_updated_at"
     private const val KEY_AUTO_UPDATE = "auto_update"
     // 进程内单例标志：避免旋转屏幕/重复进入页面累积多条定时循环链
     private val scheduled = AtomicBoolean(false)
@@ -65,10 +66,9 @@ object UpdateScheduler {
         p.edit().putLong(KEY_LAST_CHECK, System.currentTimeMillis()).apply()
         return try {
             val latest = Repository.checkRemote(context) ?: return false
-            val localVersion = p.getString(KEY_LOCAL_VERSION, "") ?: ""
-            if (latest.data.version != localVersion) {
+            val localUpdated = p.getString(KEY_DATA_UPDATED, "") ?: ""
+            if (latest.data.updatedAt != localUpdated) {
                 Repository.applyRemote(context, latest) // 复用已下载的原始数据，不二次请求
-                p.edit().putString(KEY_LOCAL_VERSION, latest.data.version).apply()
                 true
             } else false
         } catch (e: Exception) {

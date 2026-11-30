@@ -42,6 +42,9 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
+/** "2026-11-30 14:50" -> "11-30 14:50"，状态栏只展示有信息量的部分 */
+private fun shortStamp(s: String): String = if (s.length >= 16) s.substring(5) else s
+
 private val Brand = Color(0xFF6366F1)
 private val BrandDeep = Color(0xFF8B5CF6)
 private val Bg = Color(0xFFF6F7FB)
@@ -91,7 +94,10 @@ fun StarFindApp() {
         if (result != null) {
             data = result.first
             fromNetwork = false
-            dataStatus = if (result.second) "本地缓存" else "内置数据"
+            dataStatus = if (result.second)
+                "本地缓存 · ${shortStamp(result.first.updatedAt)}"
+            else
+                "内置数据 · ${shortStamp(result.first.updatedAt)}"
             loadError = false
         } else {
             loadError = true
@@ -109,12 +115,8 @@ fun StarFindApp() {
         if (result != null) {
             data = result.data
             fromNetwork = true
-            val ts = Repository.getRemoteUpdatedAt(context)
-            val timeStr = if (ts > 0L)
-                SimpleDateFormat("MM-dd HH:mm", Locale.getDefault()).format(Date(ts))
-            else result.host
-            dataStatus = "云端 · $timeStr"
-            if (manual) Toast.makeText(context, "✅ 已从云端更新（v${result.data.version}）", Toast.LENGTH_SHORT).show()
+            dataStatus = "云端 · ${shortStamp(result.data.updatedAt)}"
+            if (manual) Toast.makeText(context, "✅ 云端数据 ${result.data.updatedAt}", Toast.LENGTH_SHORT).show()
         } else if (manual) {
             Toast.makeText(context, "⚠️ 云端暂不可用，当前显示本地数据", Toast.LENGTH_SHORT).show()
         }

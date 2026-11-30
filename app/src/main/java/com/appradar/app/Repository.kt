@@ -23,6 +23,8 @@ object Repository {
     private const val KEY_REMOTE_URL = "remote_url"
     private const val KEY_UPDATED_AT = "remote_updated_at"
     private const val KEY_LOCAL_VERSION = "local_version"
+    /** 数据内容指纹：抓取时间。版本号固定 1.0，只有 updatedAt 能真实反映数据是否换新 */
+    private const val KEY_DATA_UPDATED = "data_updated_at"
 
     /** 内置镜像源，按「数据新鲜度 + 国内可达性」排序；逐个尝试，成功即止。
      *  GitHub Pages 为首选：推送后官方 CDN 自动更新，缓存可靠（jsdelivr 的分支/无分支路径
@@ -67,7 +69,10 @@ object Repository {
         if (cacheFile.exists()) {
             try {
                 val data = json.decodeFromString<AppData>(cacheFile.readText())
-                prefs(context).edit().putString(KEY_LOCAL_VERSION, data.version).apply()
+                prefs(context).edit()
+                    .putString(KEY_LOCAL_VERSION, data.version)
+                    .putString(KEY_DATA_UPDATED, data.updatedAt)
+                    .apply()
                 return data to true
             } catch (e: Exception) {
                 cacheFile.delete() // 坏缓存立即清除，避免每次启动重复解码失败
@@ -75,7 +80,10 @@ object Repository {
         }
         val raw = context.assets.open("apps.json").bufferedReader().use { it.readText() }
         val data = json.decodeFromString<AppData>(raw)
-        prefs(context).edit().putString(KEY_LOCAL_VERSION, data.version).apply()
+        prefs(context).edit()
+            .putString(KEY_LOCAL_VERSION, data.version)
+            .putString(KEY_DATA_UPDATED, data.updatedAt)
+            .apply()
         return data to false
     }
 
@@ -88,11 +96,17 @@ object Repository {
             try {
                 val raw = fetch(url)
                 val data = json.decodeFromString<AppData>(raw)
-                val sameVer = prefs(context).getString(KEY_LOCAL_VERSION, "") == data.version
-                // 版本相同且缓存仍在：跳过 320KB 重复写盘，仅刷新检查时间
-                if (!sameVer || !File(context.cacheDir, CACHE_FILE).exists()) {
+                val lastUpdated = prefs(context).getString(KEY_DATA_UPDATED, "") ?: ""
+                // 以数据生成时间判断是否换新（version 恒为 1.0，不能作为新旧依据）
+                val sameData = lastUpdated == data.updatedAt &&
+                    File(context.cacheDir, CACHE_FILE).exists()
+                // 内容未变且缓存仍在：跳过 320KB 重复写盘，仅刷新检查时间
+                if (!sameData) {
                     cache(context, raw)
-                    prefs(context).edit().putString(KEY_LOCAL_VERSION, data.version).apply()
+                    prefs(context).edit()
+                        .putString(KEY_LOCAL_VERSION, data.version)
+                        .putString(KEY_DATA_UPDATED, data.updatedAt)
+                        .apply()
                 }
                 prefs(context).edit().putLong(KEY_UPDATED_AT, System.currentTimeMillis()).apply()
                 val host = try { URL(url).host } catch (e: Exception) { "云端" }
@@ -118,11 +132,15 @@ object Repository {
         return null
     }
 
-    /** 把 checkRemote 已下载的原始数据落盘，不重复请求网络；版本相同不写盘 */
+    /** 把 checkRemote 已下载的原始数据落盘，不重复请求网络；数据未换新则不写盘 */
     fun applyRemote(context: Context, result: RemoteResult) {
-        if (prefs(context).getString(KEY_LOCAL_VERSION, "") == result.data.version) return
+        if (prefs(context).getString(KEY_DATA_UPDATED, "") == result.data.updatedAt) return
         cache(context, result.raw)
-        prefs(context).edit().putLong(KEY_UPDATED_AT, System.currentTimeMillis()).apply()
+        prefs(context).edit()
+            .putLong(KEY_UPDATED_AT, System.currentTimeMillis())
+            .putString(KEY_LOCAL_VERSION, result.data.version)
+            .putString(KEY_DATA_UPDATED, result.data.updatedAt)
+            .apply()
     }
 
     /** 拉取单个地址：gzip 压缩传输（体积 278KB→53KB），解压后返回 JSON 文本 */
