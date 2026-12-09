@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-07 03:07",
+  "updatedAt": "2026-12-09 17:58",
   "appName": "星探 StarFind",
   "categories": [
     {
@@ -1405,7 +1405,7 @@
     {
       "id": "com.dangdang.buy2",
       "name": "当当",
-      "icon": "https://file.market.xiaomi.com/thumbnail/PNG/l62/AppStore/0608d6a202940499b887e5191f9fe334026939efc",
+      "icon": "https://file.market.xiaomi.com/thumbnail/PNG/l62/AppStore/0f11f5634502a4a9299f046c55ae82e84cb8614ec",
       "iconLetter": "当",
       "categoryId": "9",
       "category": "时尚购物",
@@ -2807,6 +2807,33 @@
       "badges": []
     },
     {
+      "id": "com.pi.czrxdfirst",
+      "name": "超自然行动组app-官方正版软件2026最新版游戏免费",
+      "icon": "",
+      "iconLetter": "超",
+      "categoryId": "appstore",
+      "category": "应用宝精选",
+      "subCategory": "精品推荐",
+      "core": "2026超自然行动组下载，应用宝为您提供超自然行动组手游官方下载，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏…",
+      "description": "2026超自然行动组下载，应用宝为您提供超自然行动组手游官方下载，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，四个人玩是搞笑游戏，《超自然行动组》作为一款多人组队欢乐恐怖游戏，能为你和你的朋友带来多种多样的游戏体验，所以快叫上你的“损友们”开展一场惊险刺激但又欢乐的冒险之旅哦！",
+      "highlights": [
+        "📊 硬核数据 · 2026超自然行动组下载",
+        "🎮 游戏娱乐 · 《超自然行动组》作为一款多人组队欢乐恐怖游戏"
+      ],
+      "downloadUrl": "https://sj.qq.com/appdetail/com.pi.czrxdfirst",
+      "source": {
+        "platform": "应用宝",
+        "name": "首页热门榜",
+        "url": "https://sj.qq.com"
+      },
+      "region": "domestic",
+      "period": "daily",
+      "rank": 7,
+      "metric": "",
+      "translated": false,
+      "badges": []
+    },
+    {
       "id": "com.tencent.tmgp.pubgmhd",
       "name": "和平精英模拟器版本",
       "icon": "",
@@ -2821,33 +2848,6 @@
         "📊 硬核数据 · 虚幻引擎4研发"
       ],
       "downloadUrl": "https://sj.qq.com/appdetail/com.tencent.tmgp.pubgmhd",
-      "source": {
-        "platform": "应用宝",
-        "name": "首页热门榜",
-        "url": "https://sj.qq.com"
-      },
-      "region": "domestic",
-      "period": "daily",
-      "rank": 7,
-      "metric": "",
-      "translated": false,
-      "badges": []
-    },
-    {
-      "id": "com.tencent.tmgp.party",
-      "name": "蛋仔派对",
-      "icon": "",
-      "iconLetter": "蛋",
-      "categoryId": "appstore",
-      "category": "应用宝精选",
-      "subCategory": "精品推荐",
-      "core": "蛋仔派对有超多有趣的游戏等你来玩!不管是益智类、动作类,还是策略类、休闲类......应有尽有!快来蛋仔派对,开启你的游戏狂欢之旅吧~",
-      "description": "蛋仔派对有超多有趣的游戏等你来玩!不管是益智类、动作类,还是策略类、休闲类......应有尽有!快来蛋仔派对,开启你的游戏狂欢之旅吧~",
-      "highlights": [
-        "🎮 游戏娱乐 · 有超多有趣的游戏等你来玩",
-        "🎯 精准定位 · 专注精品推荐赛道，需求明确"
-      ],
-      "downloadUrl": "https://sj.qq.com/appdetail/com.tencent.tmgp.party",
       "source": {
         "platform": "应用宝",
         "name": "首页热门榜",
@@ -2888,20 +2888,20 @@
       "badges": []
     },
     {
-      "id": "com.pi.czrxdfirst",
-      "name": "超自然行动组app-官方正版软件2026最新版游戏免费",
+      "id": "com.tencent.tmgp.party",
+      "name": "蛋仔派对",
       "icon": "",
-      "iconLetter": "超",
+      "iconLetter": "蛋",
       "categoryId": "appstore",
       "category": "应用宝精选",
       "subCategory": "精品推荐",
-      "core": "2026超自然行动组下载，应用宝为您提供超自然行动组手游官方下载，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏…",
-      "description": "2026超自然行动组下载，应用宝为您提供超自然行动组手游官方下载，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，四个人玩是搞笑游戏，《超自然行动组》作为一款多人组队欢乐恐怖游戏，能为你和你的朋友带来多种多样的游戏体验，所以快叫上你的“损友们”开展一场惊险刺激但又欢乐的冒险之旅哦！",
+      "core": "蛋仔派对有超多有趣的游戏等你来玩!不管是益智类、动作类,还是策略类、休闲类......应有尽有!快来蛋仔派对,开启你的游戏狂欢之旅吧~",
+      "description": "蛋仔派对有超多有趣的游戏等你来玩!不管是益智类、动作类,还是策略类、休闲类......应有尽有!快来蛋仔派对,开启你的游戏狂欢之旅吧~",
       "highlights": [
-        "📊 硬核数据 · 2026超自然行动组下载",
-        "🎮 游戏娱乐 · 《超自然行动组》作为一款多人组队欢乐恐怖游戏"
+        "🎮 游戏娱乐 · 有超多有趣的游戏等你来玩",
+        "🎯 精准定位 · 专注精品推荐赛道，需求明确"
       ],
-      "downloadUrl": "https://sj.qq.com/appdetail/com.pi.czrxdfirst",
+      "downloadUrl": "https://sj.qq.com/appdetail/com.tencent.tmgp.party",
       "source": {
         "platform": "应用宝",
         "name": "首页热门榜",
@@ -2942,33 +2942,6 @@
       "badges": []
     },
     {
-      "id": "com.tencent.tmgp.dwrg",
-      "name": "第五人格app-官方正版软件2026最新版游戏免费",
-      "icon": "",
-      "iconLetter": "第",
-      "categoryId": "appstore",
-      "category": "应用宝精选",
-      "subCategory": "精品推荐",
-      "core": "2026第五人格下载，应用宝为您提供第五人格手游官方下载，第五人格是网易非对称性对抗竞技手游",
-      "description": "2026第五人格下载，应用宝为您提供第五人格手游官方下载，第五人格是网易非对称性对抗竞技手游。玩家将扮演侦探奥尔菲斯，在收到一封神秘的委托信后，进入恶名昭著的庄园调查一件失踪案。在进行证据调查过程中，玩家扮演的奥尔菲斯将采用演绎法，对案情进行回顾。在案情回顾时，玩家可以选择扮演监管者或逃生者，展开激烈的对抗。而在调查的过程，无限接近真相时，却发现越来越恐怖的真相。",
-      "highlights": [
-        "📊 硬核数据 · 2026第五人格下载",
-        "🎯 精准定位 · 专注精品推荐赛道，需求明确"
-      ],
-      "downloadUrl": "https://sj.qq.com/appdetail/com.tencent.tmgp.dwrg",
-      "source": {
-        "platform": "应用宝",
-        "name": "首页热门榜",
-        "url": "https://sj.qq.com"
-      },
-      "region": "domestic",
-      "period": "daily",
-      "rank": 12,
-      "metric": "",
-      "translated": false,
-      "badges": []
-    },
-    {
       "id": "com.qqgame.hlddz",
       "name": "斗地主游戏",
       "icon": "",
@@ -2990,26 +2963,53 @@
       },
       "region": "domestic",
       "period": "daily",
+      "rank": 12,
+      "metric": "",
+      "translated": false,
+      "badges": []
+    },
+    {
+      "id": "com.tencent.tmgp.supercell.clashofclans",
+      "name": "部落冲突",
+      "icon": "",
+      "iconLetter": "部",
+      "categoryId": "appstore",
+      "category": "应用宝精选",
+      "subCategory": "精品推荐",
+      "core": "《部落冲突》是一款享誉全球的模拟塔防策略手游，开创了COC游戏品类，至今运营超过十年，得到无数玩家好评，并保持超高人气",
+      "description": "《部落冲突》是一款享誉全球的模拟塔防策略手游，开创了COC游戏品类，至今运营超过十年，得到无数玩家好评，并保持超高人气。在游戏中，你可以使用野蛮人、弓箭手、野猪骑士、皮卡、龙和其他强大的军队战士，与其他玩家一起建立强大的部落进行史诗级的部落战争。",
+      "highlights": [
+        "🎮 游戏娱乐 · 开创了COC游戏品类",
+        "🎯 精准定位 · 专注精品推荐赛道，需求明确"
+      ],
+      "downloadUrl": "https://sj.qq.com/appdetail/com.tencent.tmgp.supercell.clashofclans",
+      "source": {
+        "platform": "应用宝",
+        "name": "首页热门榜",
+        "url": "https://sj.qq.com"
+      },
+      "region": "domestic",
+      "period": "daily",
       "rank": 13,
       "metric": "",
       "translated": false,
       "badges": []
     },
     {
-      "id": "bf.sgs.hdexp",
-      "name": "三国杀app-官方正版软件2026最新版游戏免费",
+      "id": "com.tencent.tmgp.dwrg",
+      "name": "第五人格app-官方正版软件2026最新版游戏免费",
       "icon": "",
-      "iconLetter": "三",
+      "iconLetter": "第",
       "categoryId": "appstore",
       "category": "应用宝精选",
       "subCategory": "精品推荐",
-      "core": "2026三国杀下载，应用宝为您提供三国杀手游官方下载，《三国杀》是游卡网络发行的国民游戏",
-      "description": "2026三国杀下载，应用宝为您提供三国杀手游官方下载，《三国杀》是游卡网络发行的国民游戏。新手助力礼包码：无中生有666【玩法特色】1-身份场玩法：5人军争、8人军争，开局随机身份！主公击败反贼和内奸获得胜利，忠臣护卫主公并击败反贼和内奸可获得胜利，反贼击败主公可获得胜利，内奸先击败忠臣和反贼，再和主公1V1击败主公才可获得胜利。2-排位赛：2V2公平竞技！双人匹配，队...",
+      "core": "2026第五人格下载，应用宝为您提供第五人格手游官方下载，第五人格是网易非对称性对抗竞技手游",
+      "description": "2026第五人格下载，应用宝为您提供第五人格手游官方下载，第五人格是网易非对称性对抗竞技手游。玩家将扮演侦探奥尔菲斯，在收到一封神秘的委托信后，进入恶名昭著的庄园调查一件失踪案。在进行证据调查过程中，玩家扮演的奥尔菲斯将采用演绎法，对案情进行回顾。在案情回顾时，玩家可以选择扮演监管者或逃生者，展开激烈的对抗。而在调查的过程，无限接近真相时，却发现越来越恐怖的真相。",
       "highlights": [
-        "📊 硬核数据 · 新手助力礼包码：无中生有666【玩法特色】1-身份场玩法：5人军争、8人军争",
-        "🎮 游戏娱乐 · 游卡网络发行的国民游戏"
+        "📊 硬核数据 · 2026第五人格下载",
+        "🎯 精准定位 · 专注精品推荐赛道，需求明确"
       ],
-      "downloadUrl": "https://sj.qq.com/appdetail/bf.sgs.hdexp",
+      "downloadUrl": "https://sj.qq.com/appdetail/com.tencent.tmgp.dwrg",
       "source": {
         "platform": "应用宝",
         "name": "首页热门榜",
@@ -3023,20 +3023,20 @@
       "badges": []
     },
     {
-      "id": "wx427f355f753d30c9",
-      "name": "捞火锅啊游戏",
+      "id": "wx141bfb9b73c970a9",
+      "name": "羊了个羊：星球游戏",
       "icon": "",
-      "iconLetter": "捞",
+      "iconLetter": "羊",
       "categoryId": "appstore",
       "category": "应用宝精选",
       "subCategory": "精品推荐",
-      "core": "捞火锅啊是一个有趣好玩的微信小游戏，应用宝电脑版支持在线游玩捞火锅啊小游戏，快来享受大屏畅玩捞火锅啊小游戏的快感吧！",
-      "description": "捞火锅啊是一个有趣好玩的微信小游戏，应用宝电脑版支持在线游玩捞火锅啊小游戏，快来享受大屏畅玩捞火锅啊小游戏的快感吧！",
+      "core": "羊了个羊：星球是一个有趣好玩的微信小游戏，应用宝电脑版支持在线游玩羊了个羊：星球小游戏，快来享受大屏畅玩羊了个羊：星球小游戏的快感吧！",
+      "description": "羊了个羊：星球是一个有趣好玩的微信小游戏，应用宝电脑版支持在线游玩羊了个羊：星球小游戏，快来享受大屏畅玩羊了个羊：星球小游戏的快感吧！",
       "highlights": [
         "🎮 游戏娱乐 · 有趣好玩的微信小游戏",
         "🎯 精准定位 · 专注精品推荐赛道，需求明确"
       ],
-      "downloadUrl": "https://sj.qq.com/appdetail/wx427f355f753d30c9",
+      "downloadUrl": "https://sj.qq.com/appdetail/wx141bfb9b73c970a9",
       "source": {
         "platform": "应用宝",
         "name": "首页热门榜",
@@ -3062,7 +3062,7 @@
       "highlights": [
         "🤖 AI 智能 · Agent skill: design any process",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 2,810 stars，社区热度飙升"
+        "🚀 增长势头 · 单日新增 1,709 stars，社区热度飙升"
       ],
       "downloadUrl": "https://github.com/RinDig/icm-architect",
       "source": {
@@ -3073,7 +3073,7 @@
       "region": "overseas",
       "period": "daily",
       "rank": 1,
-      "metric": "2,810 stars today",
+      "metric": "1,709 stars today",
       "translated": true,
       "badges": [
         "🔥最爆"
@@ -3094,7 +3094,7 @@
       "description": "The Open Standard for Generative UI",
       "highlights": [
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 1,055 stars，社区热度飙升"
+        "🚀 增长势头 · 单日新增 1,187 stars，社区热度飙升"
       ],
       "downloadUrl": "https://github.com/thesysdev/openui",
       "source": {
@@ -3105,31 +3105,31 @@
       "region": "overseas",
       "period": "daily",
       "rank": 2,
-      "metric": "1,055 stars today",
+      "metric": "1,187 stars today",
       "translated": true,
       "badges": [
         "🔥最爆"
       ],
       "originalName": "Openui",
-      "originalDescription": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces.…",
+      "originalDescription": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native,…",
       "originalCore": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A f"
     },
     {
-      "id": "gh:/Alishahryar1/free-claude-code",
-      "name": "Free Claude Code",
+      "id": "gh:/Panniantong/Agent-Reach",
+      "name": "Agent Reach",
       "icon": "",
-      "iconLetter": "F",
+      "iconLetter": "A",
       "categoryId": "overseas",
       "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6…",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "subCategory": "AI工具",
+      "core": "Give your AI agent eyes to see the entire internet. Read & search…",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "highlights": [
-        "📊 硬核数据 · and OpenCode (and 6 other harnesses)",
-        "🤖 AI 智能 · Use Claude Code",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
+        "🔓 开源项目 · GitHub",
+        "🔌 可扩展 · zero API fees.",
+        "🤖 AI 智能 · Give your AI agent eyes to see the"
       ],
-      "downloadUrl": "https://github.com/Alishahryar1/free-claude-code",
+      "downloadUrl": "https://github.com/Panniantong/Agent-Reach",
       "source": {
         "platform": "GitHub Trending",
         "name": "Python · 每日榜",
@@ -3138,31 +3138,31 @@
       "region": "overseas",
       "period": "daily",
       "rank": 3,
-      "metric": "809 stars today",
+      "metric": "748 stars today",
       "translated": true,
       "badges": [
         "🔥最爆"
       ],
-      "originalName": "Free Claude Code",
-      "originalDescription": "- Use any model through any of four APIs: Anthropic Messages /v1/messages , OpenAI Chat Completions /v1/chat/completions , OpenAI Responses /v1/responses , or Gemini generateContent . See Use The API Directly use-the-api-directly .",
-      "originalCore": "- Use any model through any of four APIs: Anthropic Messages /v1/messages , OpenAI Chat Completions /v1/chat/completions"
+      "originalName": "Agent Reach",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
-      "id": "gh:/debpalash/VoiceStudio",
-      "name": "Voicestudio",
+      "id": "gh:/BitterSecurity/Decepticon",
+      "name": "Decepticon",
       "icon": "",
-      "iconLetter": "V",
+      "iconLetter": "D",
       "categoryId": "overseas",
       "category": "海外精选",
-      "subCategory": "影音娱乐",
-      "core": "VoiceStudio is the open-source, fully-local ElevenLabs alternative —…",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "subCategory": "AI工具",
+      "core": "Autonomous Hacking Agent for Red Team",
+      "description": "Autonomous Hacking Agent for Red Team",
       "highlights": [
-        "📊 硬核数据 · transcription & audiobook creation in",
-        "🔓 开源项目 · VoiceStudio is the open-source",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
+        "🤖 AI 智能 · Autonomous Hacking Agent for Red Team",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 714 stars，社区热度飙升"
       ],
-      "downloadUrl": "https://github.com/debpalash/VoiceStudio",
+      "downloadUrl": "https://github.com/BitterSecurity/Decepticon",
       "source": {
         "platform": "GitHub Trending",
         "name": "Python · 每日榜",
@@ -3171,14 +3171,47 @@
       "region": "overseas",
       "period": "daily",
       "rank": 4,
-      "metric": "736 stars today",
+      "metric": "714 stars today",
       "translated": true,
       "badges": [
         "🔥最爆"
       ],
-      "originalName": "Voicestudio",
-      "originalDescription": "Experimental Windows ROCm setup docs/install/windows-rocm.md supports selected RDNA 2 RX 6000 GPUs with targets gfx1030 , gfx1031 or gfx1032 ; RX 6500 XT gfx1034 is excluded. GPU transcription uses a CTranslate2 build with native",
-      "originalCore": "Experimental Windows ROCm setup docs/install/windows-rocm.md supports selected RDNA 2 RX 6000 GPUs with targets gfx1030 "
+      "originalName": "Decepticon",
+      "originalDescription": "Supported on macOS Apple Silicon + Intel , Linux amd64 + arm64 , and Windows amd64 + arm64 — native via PowerShell or via WSL2 Ubuntu / Kali .",
+      "originalCore": "Supported on macOS Apple Silicon + Intel , Linux amd64 + arm64 , and Windows amd64 + arm64 — native via PowerShell or vi"
+    },
+    {
+      "id": "gh:/unslothai/unsloth",
+      "name": "Unsloth",
+      "icon": "",
+      "iconLetter": "U",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "Local UI to run and train LLMs and diffusion models. Supports GGUF,…",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "highlights": [
+        "🤖 AI 智能 · DeepSeek-V4.1",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 465 stars，社区热度飙升"
+      ],
+      "downloadUrl": "https://github.com/unslothai/unsloth",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Python · 每日榜",
+        "url": "https://github.com/trending/python?since=daily"
+      },
+      "region": "overseas",
+      "period": "daily",
+      "rank": 5,
+      "metric": "465 stars today",
+      "translated": true,
+      "badges": [
+        "🚀最潜"
+      ],
+      "originalName": "Unsloth",
+      "originalDescription": "Download the native Unsloth Desktop app for your operating system:",
+      "originalCore": "Download the native Unsloth Desktop app for your operating system:"
     },
     {
       "id": "gh:/Infisical/infisical",
@@ -3203,113 +3236,15 @@
       },
       "region": "overseas",
       "period": "daily",
-      "rank": 5,
-      "metric": "702 stars today",
+      "rank": 6,
+      "metric": "418 stars today",
       "translated": true,
       "badges": [
-        "🔥最爆"
+        "🚀最潜"
       ],
       "originalName": "Infisical",
       "originalDescription": "Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access.",
       "originalCore": "Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged acces"
-    },
-    {
-      "id": "gh:/nextlevelbuilder/ui-ux-pro-max-skill",
-      "name": "Ui Ux Pro Max Skill",
-      "icon": "",
-      "iconLetter": "U",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "设计创意",
-      "core": "An AI skill that provides design intelligence for building professional…",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "highlights": [
-        "🤖 AI 智能 · An AI skill that provides design",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 610 stars，社区热度飙升"
-      ],
-      "downloadUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每日榜",
-        "url": "https://github.com/trending/python?since=daily"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 6,
-      "metric": "610 stars today",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Ui Ux Pro Max Skill",
-      "originalDescription": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.",
-      "originalCore": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks."
-    },
-    {
-      "id": "gh:/andrewyng/openworker",
-      "name": "Openworker",
-      "icon": "",
-      "iconLetter": "O",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "Openworker — 值得体验的实用应用",
-      "description": "Openworker — 值得体验的实用应用",
-      "highlights": [
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 498 stars，社区热度飙升"
-      ],
-      "downloadUrl": "https://github.com/andrewyng/openworker",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每日榜",
-        "url": "https://github.com/trending/python?since=daily"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 7,
-      "metric": "498 stars today",
-      "translated": true,
-      "badges": [
-        "🚀最潜"
-      ],
-      "originalName": "Openworker",
-      "originalDescription": "Use the TypeScript SDK from npm, or embed the Rust engine in your application. Start with one agent. Add sub-agents, teams, OpenShell sandboxing and observability as your application grows.",
-      "originalCore": "Use the TypeScript SDK from npm, or embed the Rust engine in your application. Start with one agent. Add sub-agents, tea"
-    },
-    {
-      "id": "gh:/unslothai/unsloth",
-      "name": "Unsloth",
-      "icon": "",
-      "iconLetter": "U",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "Local UI to run and train LLMs and diffusion models. Supports GGUF,…",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "highlights": [
-        "🤖 AI 智能 · DeepSeek-V4.1",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 476 stars，社区热度飙升"
-      ],
-      "downloadUrl": "https://github.com/unslothai/unsloth",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每日榜",
-        "url": "https://github.com/trending/python?since=daily"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 8,
-      "metric": "476 stars today",
-      "translated": true,
-      "badges": [
-        "🚀最潜"
-      ],
-      "originalName": "Unsloth",
-      "originalDescription": "Download the native Unsloth Desktop app for your operating system:",
-      "originalCore": "Download the native Unsloth Desktop app for your operating system:"
     },
     {
       "id": "gh:/ChromeDevTools/chrome-devtools-mcp",
@@ -3324,7 +3259,7 @@
       "highlights": [
         "🤖 AI 智能 · Chrome DevTools for coding agents",
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 405 stars，社区热度飙升"
+        "🚀 增长势头 · 单日新增 398 stars，社区热度飙升"
       ],
       "downloadUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "source": {
@@ -3334,8 +3269,8 @@
       },
       "region": "overseas",
       "period": "daily",
-      "rank": 9,
-      "metric": "405 stars today",
+      "rank": 7,
+      "metric": "398 stars today",
       "translated": true,
       "badges": [
         "🚀最潜"
@@ -3345,53 +3280,118 @@
       "originalCore": "Chrome and automatically wait for action results."
     },
     {
-      "id": "gh:/ArnasDon/wacrm",
-      "name": "Wacrm",
+      "id": "gh:/realidkroo/Mochy-Music",
+      "name": "Mochy Music",
       "icon": "",
-      "iconLetter": "W",
+      "iconLetter": "M",
       "categoryId": "overseas",
       "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales…",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "subCategory": "影音娱乐",
+      "core": "A modern, cool, sleek music player. made with <3",
+      "description": "A modern, cool, sleek music player. made with <3",
       "highlights": [
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 357 stars，社区热度飙升"
+        "🔧 技术栈 · 基于 Kotlin 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 342 stars，社区热度飙升"
       ],
-      "downloadUrl": "https://github.com/ArnasDon/wacrm",
+      "downloadUrl": "https://github.com/realidkroo/Mochy-Music",
       "source": {
         "platform": "GitHub Trending",
-        "name": "Typescript · 每日榜",
-        "url": "https://github.com/trending/typescript?since=daily"
+        "name": "Kotlin · 每日榜",
+        "url": "https://github.com/trending/kotlin?since=daily"
       },
       "region": "overseas",
       "period": "daily",
-      "rank": 10,
-      "metric": "357 stars today",
+      "rank": 8,
+      "metric": "342 stars today",
       "translated": true,
       "badges": [
         "🚀最潜"
       ],
-      "originalName": "Wacrm",
-      "originalDescription": "This repo is the product — clone or fork it to run your own CRM. The",
-      "originalCore": "This repo is the product — clone or fork it to run your own CRM. The"
+      "originalName": "Mochy Music",
+      "originalDescription": "Updating works the same way: install the new apk over the old one and your library stays. Mochy also tells you inside the app when there is a new one.",
+      "originalCore": "Updating works the same way: install the new apk over the old one and your library stays. Mochy also tells you inside th"
     },
     {
-      "id": "gh:/jundot/omlx",
-      "name": "Omlx",
+      "id": "gh:/ayghri/i-have-adhd",
+      "name": "I Have Adhd",
       "icon": "",
-      "iconLetter": "O",
+      "iconLetter": "I",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "LLM inference server with continuous batching & SSD caching for Apple…",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "core": "A skill to stop your coding agent from burying the answer.…",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "highlights": [
-        "🤖 AI 智能 · LLM inference server with continuous",
+        "🤖 AI 智能 · A skill to stop your coding agent from",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 307 stars，社区热度飙升"
+        "🚀 增长势头 · 单日新增 303 stars，社区热度飙升"
       ],
-      "downloadUrl": "https://github.com/jundot/omlx",
+      "downloadUrl": "https://github.com/ayghri/i-have-adhd",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Python · 每日榜",
+        "url": "https://github.com/trending/python?since=daily"
+      },
+      "region": "overseas",
+      "period": "daily",
+      "rank": 9,
+      "metric": "303 stars today",
+      "translated": true,
+      "badges": [
+        "🚀最潜"
+      ],
+      "originalName": "I Have Adhd",
+      "originalDescription": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this helps!\"",
+      "originalCore": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this hel"
+    },
+    {
+      "id": "gh:/rushiranpise/Shizuku-Next",
+      "name": "Shizuku Next",
+      "icon": "",
+      "iconLetter": "S",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "设计创意",
+      "core": "A feature-rich Shizuku fork with improved setup, reliability, UI, and…",
+      "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
+      "highlights": [
+        "🔧 技术栈 · 基于 Kotlin 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 291 stars，社区热度飙升"
+      ],
+      "downloadUrl": "https://github.com/rushiranpise/Shizuku-Next",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Kotlin · 每日榜",
+        "url": "https://github.com/trending/kotlin?since=daily"
+      },
+      "region": "overseas",
+      "period": "daily",
+      "rank": 10,
+      "metric": "291 stars today",
+      "translated": true,
+      "badges": [
+        "🚀最潜"
+      ],
+      "originalName": "Shizuku Next",
+      "originalDescription": "BETA In-app updates: option to automatically check for new updates, and can automatically download/install the latest version from GitHub",
+      "originalCore": "BETA In-app updates: option to automatically check for new updates, and can automatically download/install the latest ve"
+    },
+    {
+      "id": "gh:/langbot-app/LangBot",
+      "name": "Langbot",
+      "icon": "",
+      "iconLetter": "L",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "highlights": [
+        "🤖 AI 智能 · Production-grade platform for building",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 282 stars，社区热度飙升"
+      ],
+      "downloadUrl": "https://github.com/langbot-app/LangBot",
       "source": {
         "platform": "GitHub Trending",
         "name": "Python · 每日榜",
@@ -3400,14 +3400,46 @@
       "region": "overseas",
       "period": "daily",
       "rank": 11,
-      "metric": "307 stars today",
+      "metric": "282 stars today",
       "translated": true,
       "badges": [
         "🚀最潜"
       ],
-      "originalName": "Omlx",
-      "originalDescription": "The server discovers LLMs, VLMs, embedding models, and rerankers from subdirectories automatically. Any OpenAI-compatible client can connect to . A built-in chat UI is also available at .",
-      "originalCore": "The server discovers LLMs, VLMs, embedding models, and rerankers from subdirectories automatically. Any OpenAI-compatibl"
+      "originalName": "Langbot",
+      "originalDescription": "LangBot is an open-source, production-grade platform for building AI-powered instant messaging bots. It connects Large Language Models LLMs to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows.",
+      "originalCore": "LangBot is an open-source, production-grade platform for building AI-powered instant messaging bots. It connects Large L"
+    },
+    {
+      "id": "gh:/vinta/awesome-python",
+      "name": "Awesome Python",
+      "icon": "",
+      "iconLetter": "A",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "实用工具",
+      "core": "The definitive list that answers \"I want to do X in Python, which tool…",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "highlights": [
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 277 stars，社区热度飙升"
+      ],
+      "downloadUrl": "https://github.com/vinta/awesome-python",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Python · 每日榜",
+        "url": "https://github.com/trending/python?since=daily"
+      },
+      "region": "overseas",
+      "period": "daily",
+      "rank": 12,
+      "metric": "277 stars today",
+      "translated": true,
+      "badges": [
+        "🚀最潜"
+      ],
+      "originalName": "Awesome Python",
+      "originalDescription": "- iPulse AI source=awesome-python&utm medium=sponsorship&utm campaign=sponsor&utm content=readme - Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.",
+      "originalCore": "- iPulse AI source=awesome-python&utm medium=sponsorship&utm campaign=sponsor&utm content=readme - Open Agentic Investme"
     },
     {
       "id": "gh:/sudiptacmd/homedroid",
@@ -3432,8 +3464,8 @@
       },
       "region": "overseas",
       "period": "daily",
-      "rank": 12,
-      "metric": "291 stars today",
+      "rank": 13,
+      "metric": "274 stars today",
       "translated": true,
       "badges": [
         "🚀最潜"
@@ -3443,118 +3475,86 @@
       "originalCore": "- A personal file server without a PC running 24/7. Turn an old Android phone into a home NAS for documents, photos, and"
     },
     {
-      "id": "gh:/Hao0321/Editkin",
-      "name": "Editkin",
+      "id": "gh:/ZhuLinsen/daily_stock_analysis",
+      "name": "每日股票分析",
       "icon": "",
-      "iconLetter": "E",
+      "iconLetter": "D",
       "categoryId": "overseas",
       "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "Community source for Editkin, a local-first video editor with an…",
-      "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
+      "subCategory": "AI工具",
+      "core": "LLM 驱动的多市场股票智能分析，含行情、新闻与决策看板",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "highlights": [
-        "🤖 AI 智能 · a local-first video editor with an",
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 284 stars，社区热度飙升"
+        "🤖 AI 智能 · LLM-powered multi-market stock analysis",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 249 stars，社区热度飙升"
       ],
-      "downloadUrl": "https://github.com/Hao0321/Editkin",
+      "downloadUrl": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "source": {
         "platform": "GitHub Trending",
-        "name": "Typescript · 每日榜",
-        "url": "https://github.com/trending/typescript?since=daily"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 13,
-      "metric": "284 stars today",
-      "translated": true,
-      "badges": [
-        "🚀最潜"
-      ],
-      "originalName": "Editkin",
-      "originalDescription": "Editkin is a local-first video editor with an editable timeline, a shared EditGraph, and structured commands for AI tools. This repository is the community source edition. It includes neutral default presets and synthetic demo footage. It does not contain the maintainer's private creative packs,…",
-      "originalCore": "Editkin is a local-first video editor with an editable timeline, a shared EditGraph, and structured commands for AI tool"
-    },
-    {
-      "id": "gh:/realidkroo/Mochy-Music",
-      "name": "Mochy Music",
-      "icon": "",
-      "iconLetter": "M",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "影音娱乐",
-      "core": "A modern, cool, sleek music player. made with <3",
-      "description": "A modern, cool, sleek music player. made with <3",
-      "highlights": [
-        "🔧 技术栈 · 基于 Kotlin 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 269 stars，社区热度飙升"
-      ],
-      "downloadUrl": "https://github.com/realidkroo/Mochy-Music",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Kotlin · 每日榜",
-        "url": "https://github.com/trending/kotlin?since=daily"
+        "name": "Python · 每日榜",
+        "url": "https://github.com/trending/python?since=daily"
       },
       "region": "overseas",
       "period": "daily",
       "rank": 14,
-      "metric": "269 stars today",
+      "metric": "249 stars today",
       "translated": true,
       "badges": [
         "🚀最潜"
       ],
-      "originalName": "Mochy Music",
-      "originalDescription": "Updating works the same way: install the new apk over the old one and your library stays. Mochy also tells you inside the app when there is a new one.",
-      "originalCore": "Updating works the same way: install the new apk over the old one and your library stays. Mochy also tells you inside th"
+      "originalName": "Daily Stock Analysis",
+      "originalDescription": "",
+      "originalCore": ""
     },
     {
-      "id": "gh:/cursor/plugins",
-      "name": "Plugins",
+      "id": "gh:/andrewyng/openworker",
+      "name": "Openworker",
       "icon": "",
-      "iconLetter": "P",
+      "iconLetter": "O",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "实用工具",
-      "core": "Cursor plugin specification and official plugins",
-      "description": "Cursor plugin specification and official plugins",
+      "core": "Openworker — 值得体验的实用应用",
+      "description": "Openworker — 值得体验的实用应用",
       "highlights": [
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 250 stars，社区热度飙升"
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 247 stars，社区热度飙升"
       ],
-      "downloadUrl": "https://github.com/cursor/plugins",
+      "downloadUrl": "https://github.com/andrewyng/openworker",
       "source": {
         "platform": "GitHub Trending",
-        "name": "Typescript · 每日榜",
-        "url": "https://github.com/trending/typescript?since=daily"
+        "name": "Python · 每日榜",
+        "url": "https://github.com/trending/python?since=daily"
       },
       "region": "overseas",
       "period": "daily",
       "rank": 15,
-      "metric": "250 stars today",
+      "metric": "247 stars today",
       "translated": true,
       "badges": [
         "🚀最潜"
       ],
-      "originalName": "Plugins",
-      "originalDescription": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.",
-      "originalCore": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone director"
+      "originalName": "Openworker",
+      "originalDescription": "Use the TypeScript SDK from npm, or embed the Rust engine in your application. Start with one agent. Add sub-agents, teams, OpenShell sandboxing and observability as your application grows.",
+      "originalCore": "Use the TypeScript SDK from npm, or embed the Rust engine in your application. Start with one agent. Add sub-agents, tea"
     },
     {
-      "id": "gh:/ethanplusai/sellbird",
-      "name": "Sellbird",
+      "id": "gh:/rohitg00/ai-engineering-from-scratch",
+      "name": "Ai Engineering From Scratch",
       "icon": "",
-      "iconLetter": "S",
+      "iconLetter": "A",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Sellbird (formerly Harvey): the open-source outreach platform that runs…",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "core": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "highlights": [
-        "🤖 AI 智能 · (formerly Harvey): the open-source",
+        "🤖 AI 智能 · Learn AI Engineering",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 243 stars，社区热度飙升"
+        "🚀 增长势头 · 单日新增 219 stars，社区热度飙升"
       ],
-      "downloadUrl": "https://github.com/ethanplusai/sellbird",
+      "downloadUrl": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "source": {
         "platform": "GitHub Trending",
         "name": "Python · 每日榜",
@@ -3563,63 +3563,64 @@
       "region": "overseas",
       "period": "daily",
       "rank": 16,
-      "metric": "243 stars today",
+      "metric": "219 stars today",
       "translated": true,
       "badges": [
         "🚀最潜"
       ],
-      "originalName": "Sellbird",
-      "originalDescription": "Sellbird is a pipeline you can run end to end, or stop at any step.",
-      "originalCore": "Sellbird is a pipeline you can run end to end, or stop at any step."
+      "originalName": "Ai Engineering From Scratch",
+      "originalDescription": "Free, open source, MIT. Learn on the website, with a coding agent, or by running local code.",
+      "originalCore": "Free, open source, MIT. Learn on the website, with a coding agent, or by running local code."
     },
     {
-      "id": "gh:/figma/mcp-server-guide",
-      "name": "Mcp Server Guide",
-      "icon": "",
-      "iconLetter": "M",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "设计创意",
-      "core": "A guide on how to use the Figma MCP server",
-      "description": "A guide on how to use the Figma MCP server",
-      "highlights": [
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 203 stars，社区热度飙升"
-      ],
-      "downloadUrl": "https://github.com/figma/mcp-server-guide",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每日榜",
-        "url": "https://github.com/trending/python?since=daily"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 17,
-      "metric": "203 stars today",
-      "translated": true,
-      "badges": [
-        "🚀最潜"
-      ],
-      "originalName": "Mcp Server Guide",
-      "originalDescription": "Note: We're quickly improving how Figma supports AI agents. The write to canvas feature will eventually be a usage-based paid feature, but is currently available for free during the beta period.",
-      "originalCore": "Note: We're quickly improving how Figma supports AI agents. The write to canvas feature will eventually be a usage-based"
-    },
-    {
-      "id": "gh:/cheaper-inference/OmniRoute",
-      "name": "Omniroute",
+      "id": "gh:/openclaw/openclaw",
+      "name": "Openclaw",
       "icon": "",
       "iconLetter": "O",
       "categoryId": "overseas",
       "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "OmniRoute is a free, open-source (MIT) AI gateway: one…",
-      "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,600+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
+      "subCategory": "AI工具",
+      "core": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "highlights": [
-        "🤖 AI 智能 · open-source (MIT) AI gateway: one",
-        "📊 硬核数据 · 600+ models",
+        "🤖 AI 智能 · The AI that really does things. Any OS.",
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 132 stars，社区热度飙升"
+      ],
+      "downloadUrl": "https://github.com/openclaw/openclaw",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每日榜",
+        "url": "https://github.com/trending/typescript?since=daily"
+      },
+      "region": "overseas",
+      "period": "daily",
+      "rank": 17,
+      "metric": "132 stars today",
+      "translated": true,
+      "badges": [
+        "🚀最潜"
+      ],
+      "originalName": "Openclaw",
+      "originalDescription": "OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop…",
+      "originalCore": "OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Di"
+    },
+    {
+      "id": "gh:/ruvnet/ruflo",
+      "name": "Ruflo",
+      "icon": "",
+      "iconLetter": "R",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "🌊 The original agent harness. Deploy intelligent multi-player swarms,…",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "highlights": [
+        "⚡ 自动化 · coordinate autonomous workflows",
+        "🤖 AI 智能 · and build conversational AI systems.",
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
       ],
-      "downloadUrl": "https://github.com/cheaper-inference/OmniRoute",
+      "downloadUrl": "https://github.com/ruvnet/ruflo",
       "source": {
         "platform": "GitHub Trending",
         "name": "Typescript · 每日榜",
@@ -3628,64 +3629,31 @@
       "region": "overseas",
       "period": "daily",
       "rank": 18,
-      "metric": "201 stars today",
+      "metric": "129 stars today",
       "translated": true,
       "badges": [
         "🚀最潜"
       ],
-      "originalName": "Omniroute",
-      "originalDescription": "",
-      "originalCore": ""
+      "originalName": "Ruflo",
+      "originalDescription": "init adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start .",
+      "originalCore": "init adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start. "
     },
     {
-      "id": "gh:/TauricResearch/TradingAgents",
-      "name": "Tradingagents",
+      "id": "gh:/vllm-project/vllm",
+      "name": "Vllm",
       "icon": "",
-      "iconLetter": "T",
+      "iconLetter": "V",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "TradingAgents: Towards Agentic Finance Research",
-      "description": "TradingAgents: Towards Agentic Finance Research",
+      "core": "A high-throughput and memory-efficient inference and serving engine for…",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "highlights": [
-        "🤖 AI 智能 · TradingAgents: Towards Agentic Finance",
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 152 stars，社区热度飙升"
-      ],
-      "downloadUrl": "https://github.com/TauricResearch/TradingAgents",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Typescript · 每日榜",
-        "url": "https://github.com/trending/typescript?since=daily"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 19,
-      "metric": "152 stars today",
-      "translated": true,
-      "badges": [
-        "🚀最潜"
-      ],
-      "originalName": "Tradingagents",
-      "originalDescription": "title={TradingAgents: Multi-agents LLM financial trading framework},",
-      "originalCore": "title={TradingAgents: Multi-agents LLM financial trading framework},"
-    },
-    {
-      "id": "gh:/karpathy/autoresearch",
-      "name": "Autoresearch",
-      "icon": "",
-      "iconLetter": "A",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "AI agents running research on single-GPU nanochat training automatically",
-      "description": "AI agents running research on single-GPU nanochat training automatically",
-      "highlights": [
-        "🤖 AI 智能 · AI agents running research on",
+        "🤖 AI 智能 · A high-throughput and memory-efficient",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "🚀 增长势头 · 单日新增 148 stars，社区热度飙升"
+        "🚀 增长势头 · 单日新增 100 stars，社区热度飙升"
       ],
-      "downloadUrl": "https://github.com/karpathy/autoresearch",
+      "downloadUrl": "https://github.com/vllm-project/vllm",
       "source": {
         "platform": "GitHub Trending",
         "name": "Python · 每日榜",
@@ -3693,15 +3661,47 @@
       },
       "region": "overseas",
       "period": "daily",
-      "rank": 20,
-      "metric": "148 stars today",
+      "rank": 19,
+      "metric": "100 stars today",
       "translated": true,
       "badges": [
         "🚀最潜"
       ],
-      "originalName": "Autoresearch",
-      "originalDescription": "The idea: give an AI agent a small but real LLM training setup and let it experiment autonomously overnight. It modifies the code, trains for 5 minutes, checks if the result improved, keeps or discards, and repeats. You wake up in the morning to a log of experiments and hopefully a better model.…",
-      "originalCore": "The idea: give an AI agent a small but real LLM training setup and let it experiment autonomously overnight. It modifies"
+      "originalName": "Vllm",
+      "originalDescription": "vLLM is a fast and easy-to-use library for LLM inference and serving.",
+      "originalCore": "vLLM is a fast and easy-to-use library for LLM inference and serving."
+    },
+    {
+      "id": "gh:/ArnasDon/wacrm",
+      "name": "Wacrm",
+      "icon": "",
+      "iconLetter": "W",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "开发工具",
+      "core": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales…",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "highlights": [
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "🚀 增长势头 · 单日新增 100 stars，社区热度飙升"
+      ],
+      "downloadUrl": "https://github.com/ArnasDon/wacrm",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每日榜",
+        "url": "https://github.com/trending/typescript?since=daily"
+      },
+      "region": "overseas",
+      "period": "daily",
+      "rank": 20,
+      "metric": "100 stars today",
+      "translated": true,
+      "badges": [
+        "🚀最潜"
+      ],
+      "originalName": "Wacrm",
+      "originalDescription": "This repo is the product — clone or fork it to run your own CRM. The",
+      "originalCore": "This repo is the product — clone or fork it to run your own CRM. The"
     },
     {
       "id": "gh:/stablyai/orca",
@@ -3716,7 +3716,7 @@
       "highlights": [
         "🤖 AI 智能 · Codex). Available on desktop",
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 14,537 stars this week"
+        "📈 热度指标 · 17,137 stars this week"
       ],
       "downloadUrl": "https://github.com/stablyai/orca",
       "source": {
@@ -3727,7 +3727,7 @@
       "region": "overseas",
       "period": "weekly",
       "rank": 1,
-      "metric": "14,537 stars this week",
+      "metric": "17,137 stars this week",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -3736,6 +3736,73 @@
       "originalName": "Orca",
       "originalDescription": "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.",
       "originalCore": "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from S"
+    },
+    {
+      "id": "gh:/RinDig/icm-architect",
+      "name": "Icm Architect",
+      "icon": "",
+      "iconLetter": "I",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "Agent skill: design any process, idea, or problem into an ICM workspace…",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "highlights": [
+        "🤖 AI 智能 · Agent skill: design any process",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "📈 热度指标 · 7,394 stars this week"
+      ],
+      "downloadUrl": "https://github.com/RinDig/icm-architect",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Python · 每周榜",
+        "url": "https://github.com/trending/python?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 2,
+      "metric": "7,394 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Icm Architect",
+      "originalDescription": "ICM Interpretable Context Methodology replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person…",
+      "originalCore": "ICM Interpretable Context Methodology replaces orchestration code with structure: numbered folders carry sequencing, hie"
+    },
+    {
+      "id": "gh:/thesysdev/openui",
+      "name": "Openui",
+      "icon": "",
+      "iconLetter": "O",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "设计创意",
+      "core": "The Open Standard for Generative UI",
+      "description": "The Open Standard for Generative UI",
+      "highlights": [
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "📈 热度指标 · 5,688 stars this week"
+      ],
+      "downloadUrl": "https://github.com/thesysdev/openui",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每周榜",
+        "url": "https://github.com/trending/typescript?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 3,
+      "metric": "5,688 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Openui",
+      "originalDescription": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native,…",
+      "originalCore": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A f"
     },
     {
       "id": "gh:/elementalsouls/Claude-BugHunter",
@@ -3760,8 +3827,8 @@
       },
       "region": "overseas",
       "period": "weekly",
-      "rank": 2,
-      "metric": "8,163 stars this week",
+      "rank": 4,
+      "metric": "5,551 stars this week",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -3772,55 +3839,21 @@
       "originalCore": "- Think — bb-methodology + redteam-mindset : the 5-phase non-linear workflow, critical-thinking framework, and red-team "
     },
     {
-      "id": "gh:/firecrawl/firecrawl",
-      "name": "Firecrawl",
+      "id": "gh:/mvanhorn/last30days-skill",
+      "name": "Last30Days Skill",
       "icon": "",
-      "iconLetter": "F",
+      "iconLetter": "L",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Firecrawl is the knowledge infrastructure to make your agents smarter.…",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "core": "The #1 agentic social search engine. AI agent skill that researches any…",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "highlights": [
-        "🤖 AI 智能 · is the knowledge infrastructure to make",
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 5,254 stars this week"
+        "🤖 AI 智能 · The #1 agentic social search engine. AI",
+        "📊 硬核数据 · Polymarket & 15+ sources.",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
       ],
-      "downloadUrl": "https://github.com/firecrawl/firecrawl",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Typescript · 每周榜",
-        "url": "https://github.com/trending/typescript?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 3,
-      "metric": "5,254 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Firecrawl",
-      "originalDescription": "Firecrawl connects your agents to the web, and to Alexandria alexandria , our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the…",
-      "originalCore": "Firecrawl connects your agents to the web, and to Alexandria alexandria , our library of everything else. On the web, yo"
-    },
-    {
-      "id": "gh:/XiaoYouChR/Ghost-Downloader-3",
-      "name": "Ghost Downloader 3",
-      "icon": "",
-      "iconLetter": "G",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "效率工具",
-      "core": "The only downloader you need. 下载器的集大成者",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "highlights": [
-        "⭐ 独一无二 · The only downloader you need. 下载器的集大成者",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 4,566 stars this week"
-      ],
-      "downloadUrl": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "downloadUrl": "https://github.com/mvanhorn/last30days-skill",
       "source": {
         "platform": "GitHub Trending",
         "name": "Python · 每周榜",
@@ -3828,16 +3861,16 @@
       },
       "region": "overseas",
       "period": "weekly",
-      "rank": 4,
-      "metric": "4,566 stars this week",
+      "rank": 5,
+      "metric": "3,692 stars this week",
       "translated": true,
       "badges": [
         "🔥最爆",
         "📈最热"
       ],
-      "originalName": "Ghost Downloader 3",
-      "originalDescription": "Fast where it matters. Every downloader is fast on a good connection. The real test is a bad one. Smart chunking without file merging. Auto-detects bandwidth. Real-browser TLS fingerprints, invisible to anti-bot checks.",
-      "originalCore": "Fast where it matters. Every downloader is fast on a good connection. The real test is a bad one. Smart chunking without"
+      "originalName": "Last30Days Skill",
+      "originalDescription": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds.",
+      "originalCore": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your t"
     },
     {
       "id": "gh:/zhouxiaoka/autoclip",
@@ -3862,8 +3895,8 @@
       },
       "region": "overseas",
       "period": "weekly",
-      "rank": 5,
-      "metric": "4,478 stars this week",
+      "rank": 6,
+      "metric": "3,360 stars this week",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -3872,108 +3905,6 @@
       "originalName": "Autoclip",
       "originalDescription": "The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents . Zero subscriptions, no paywall.",
       "originalCore": "The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart r"
-    },
-    {
-      "id": "gh:/mvanhorn/last30days-skill",
-      "name": "Last30Days Skill",
-      "icon": "",
-      "iconLetter": "L",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "The #1 agentic social search engine. AI agent skill that researches any…",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "highlights": [
-        "🤖 AI 智能 · The #1 agentic social search engine. AI",
-        "📊 硬核数据 · Polymarket & 15+ sources.",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
-      ],
-      "downloadUrl": "https://github.com/mvanhorn/last30days-skill",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每周榜",
-        "url": "https://github.com/trending/python?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 6,
-      "metric": "4,425 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Last30Days Skill",
-      "originalDescription": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds.",
-      "originalCore": "Zero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your t"
-    },
-    {
-      "id": "gh:/RinDig/icm-architect",
-      "name": "Icm Architect",
-      "icon": "",
-      "iconLetter": "I",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "Agent skill: design any process, idea, or problem into an ICM workspace…",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "highlights": [
-        "🤖 AI 智能 · Agent skill: design any process",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 4,134 stars this week"
-      ],
-      "downloadUrl": "https://github.com/RinDig/icm-architect",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每周榜",
-        "url": "https://github.com/trending/python?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 7,
-      "metric": "4,134 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Icm Architect",
-      "originalDescription": "ICM Interpretable Context Methodology replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person…",
-      "originalCore": "ICM Interpretable Context Methodology replaces orchestration code with structure: numbered folders carry sequencing, hie"
-    },
-    {
-      "id": "gh:/HKUDS/CLI-Anything",
-      "name": "Cli Anything",
-      "icon": "",
-      "iconLetter": "C",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:…",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "highlights": [
-        "🤖 AI 智能 · \"CLI-Anything: Making ALL Software",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 3,951 stars this week"
-      ],
-      "downloadUrl": "https://github.com/HKUDS/CLI-Anything",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每周榜",
-        "url": "https://github.com/trending/python?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 8,
-      "metric": "3,951 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Cli Anything",
-      "originalDescription": "",
-      "originalCore": ""
     },
     {
       "id": "gh:/Alishahryar1/free-claude-code",
@@ -3998,8 +3929,8 @@
       },
       "region": "overseas",
       "period": "weekly",
-      "rank": 9,
-      "metric": "3,397 stars this week",
+      "rank": 7,
+      "metric": "2,843 stars this week",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4010,21 +3941,88 @@
       "originalCore": "- Use any model through any of four APIs: Anthropic Messages /v1/messages , OpenAI Chat Completions /v1/chat/completions"
     },
     {
-      "id": "gh:/jingyaogong/minimind",
-      "name": "Minimind",
+      "id": "gh:/Infisical/infisical",
+      "name": "Infisical",
       "icon": "",
-      "iconLetter": "M",
+      "iconLetter": "I",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "🧠 两小时从 0 训出你的 64M 大模型",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "core": "Infisical is the open-source platform for securing secrets,…",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "highlights": [
-        "🤖 AI 智能 · Train your own 64M LLM from scratch in",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 3,262 stars this week"
+        "🤖 AI 智能 · and AI Agents.",
+        "🔓 开源项目 · is the open-source platform for",
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
       ],
-      "downloadUrl": "https://github.com/jingyaogong/minimind",
+      "downloadUrl": "https://github.com/Infisical/infisical",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每周榜",
+        "url": "https://github.com/trending/typescript?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 8,
+      "metric": "2,408 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Infisical",
+      "originalDescription": "Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access.",
+      "originalCore": "Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged acces"
+    },
+    {
+      "id": "gh:/andrewyng/openworker",
+      "name": "Openworker",
+      "icon": "",
+      "iconLetter": "O",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "实用工具",
+      "core": "Openworker — 值得体验的实用应用",
+      "description": "Openworker — 值得体验的实用应用",
+      "highlights": [
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "📈 热度指标 · 2,300 stars this week"
+      ],
+      "downloadUrl": "https://github.com/andrewyng/openworker",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Python · 每周榜",
+        "url": "https://github.com/trending/python?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 9,
+      "metric": "2,300 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Openworker",
+      "originalDescription": "Use the TypeScript SDK from npm, or embed the Rust engine in your application. Start with one agent. Add sub-agents, teams, OpenShell sandboxing and observability as your application grows.",
+      "originalCore": "Use the TypeScript SDK from npm, or embed the Rust engine in your application. Start with one agent. Add sub-agents, tea"
+    },
+    {
+      "id": "gh:/ayghri/i-have-adhd",
+      "name": "I Have Adhd",
+      "icon": "",
+      "iconLetter": "I",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "A skill to stop your coding agent from burying the answer.…",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "highlights": [
+        "🤖 AI 智能 · A skill to stop your coding agent from",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "📈 热度指标 · 2,245 stars this week"
+      ],
+      "downloadUrl": "https://github.com/ayghri/i-have-adhd",
       "source": {
         "platform": "GitHub Trending",
         "name": "Python · 每周榜",
@@ -4033,15 +4031,15 @@
       "region": "overseas",
       "period": "weekly",
       "rank": 10,
-      "metric": "3,262 stars this week",
+      "metric": "2,245 stars this week",
       "translated": true,
       "badges": [
         "🔥最爆",
         "📈最热"
       ],
-      "originalName": "Minimind",
-      "originalDescription": "",
-      "originalCore": ""
+      "originalName": "I Have Adhd",
+      "originalDescription": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this helps!\"",
+      "originalCore": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this hel"
     },
     {
       "id": "gh:/google-labs-code/stitch-skills",
@@ -4056,7 +4054,7 @@
       "highlights": [
         "🤖 AI 智能 · for compatibility with coding agents",
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 2,930 stars this week"
+        "📈 热度指标 · 2,222 stars this week"
       ],
       "downloadUrl": "https://github.com/google-labs-code/stitch-skills",
       "source": {
@@ -4067,7 +4065,7 @@
       "region": "overseas",
       "period": "weekly",
       "rank": 11,
-      "metric": "2,930 stars this week",
+      "metric": "2,222 stars this week",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4076,6 +4074,242 @@
       "originalName": "Stitch Skills",
       "originalDescription": "A collection of agent skills and plugins for Google Stitch , following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode.",
       "originalCore": "A collection of agent skills and plugins for Google Stitch , following the Agent Skills open standard. Compatible with c"
+    },
+    {
+      "id": "gh:/ChromeDevTools/chrome-devtools-mcp",
+      "name": "Chrome Devtools Mcp",
+      "icon": "",
+      "iconLetter": "C",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "Chrome DevTools for coding agents",
+      "description": "Chrome DevTools for coding agents",
+      "highlights": [
+        "🤖 AI 智能 · Chrome DevTools for coding agents",
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "📈 热度指标 · 2,125 stars this week"
+      ],
+      "downloadUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每周榜",
+        "url": "https://github.com/trending/typescript?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 12,
+      "metric": "2,125 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Chrome Devtools Mcp",
+      "originalDescription": "Chrome and automatically wait for action results.",
+      "originalCore": "Chrome and automatically wait for action results."
+    },
+    {
+      "id": "gh:/BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "icon": "",
+      "iconLetter": "D",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "Autonomous Hacking Agent for Red Team",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "highlights": [
+        "🤖 AI 智能 · Autonomous Hacking Agent for Red Team",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "📈 热度指标 · 2,043 stars this week"
+      ],
+      "downloadUrl": "https://github.com/BitterSecurity/Decepticon",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Python · 每周榜",
+        "url": "https://github.com/trending/python?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 13,
+      "metric": "2,043 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Decepticon",
+      "originalDescription": "Supported on macOS Apple Silicon + Intel , Linux amd64 + arm64 , and Windows amd64 + arm64 — native via PowerShell or via WSL2 Ubuntu / Kali .",
+      "originalCore": "Supported on macOS Apple Silicon + Intel , Linux amd64 + arm64 , and Windows amd64 + arm64 — native via PowerShell or vi"
+    },
+    {
+      "id": "gh:/p-e-w/heretic",
+      "name": "Heretic",
+      "icon": "",
+      "iconLetter": "H",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "Training-free language model modification: Remove censorship, suppress…",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "highlights": [
+        "🤖 AI 智能 · Training-free language model",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "📈 热度指标 · 1,942 stars this week"
+      ],
+      "downloadUrl": "https://github.com/p-e-w/heretic",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Python · 每周榜",
+        "url": "https://github.com/trending/python?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 14,
+      "metric": "1,942 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Heretic",
+      "originalDescription": "Heretic is a unique tool that lets you do what only corporations with access",
+      "originalCore": "Heretic is a unique tool that lets you do what only corporations with access"
+    },
+    {
+      "id": "gh:/unslothai/unsloth",
+      "name": "Unsloth",
+      "icon": "",
+      "iconLetter": "U",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "Local UI to run and train LLMs and diffusion models. Supports GGUF,…",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "highlights": [
+        "🤖 AI 智能 · DeepSeek-V4.1",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "📈 热度指标 · 1,907 stars this week"
+      ],
+      "downloadUrl": "https://github.com/unslothai/unsloth",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Python · 每周榜",
+        "url": "https://github.com/trending/python?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 15,
+      "metric": "1,907 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Unsloth",
+      "originalDescription": "Download the native Unsloth Desktop app for your operating system:",
+      "originalCore": "Download the native Unsloth Desktop app for your operating system:"
+    },
+    {
+      "id": "gh:/WhiteTowerAI/ohmygame",
+      "name": "Ohmygame",
+      "icon": "",
+      "iconLetter": "O",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "The open-source studio for making games with AI. Your own one-person…",
+      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
+      "highlights": [
+        "🤖 AI 智能 · The open-source studio for making games",
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "📈 热度指标 · 1,874 stars this week"
+      ],
+      "downloadUrl": "https://github.com/WhiteTowerAI/ohmygame",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每周榜",
+        "url": "https://github.com/trending/typescript?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 16,
+      "metric": "1,874 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Ohmygame",
+      "originalDescription": "code, runs the game in a live preview, then plays it and tries a fix when something breaks.",
+      "originalCore": "code, runs the game in a live preview, then plays it and tries a fix when something breaks."
+    },
+    {
+      "id": "gh:/cursor/plugins",
+      "name": "Plugins",
+      "icon": "",
+      "iconLetter": "P",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "实用工具",
+      "core": "Cursor plugin specification and official plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "highlights": [
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "📈 热度指标 · 1,782 stars this week"
+      ],
+      "downloadUrl": "https://github.com/cursor/plugins",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每周榜",
+        "url": "https://github.com/trending/typescript?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 17,
+      "metric": "1,782 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Plugins",
+      "originalDescription": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.",
+      "originalCore": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone director"
+    },
+    {
+      "id": "gh:/realidkroo/Mochy-Music",
+      "name": "Mochy Music",
+      "icon": "",
+      "iconLetter": "M",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "影音娱乐",
+      "core": "A modern, cool, sleek music player. made with <3",
+      "description": "A modern, cool, sleek music player. made with <3",
+      "highlights": [
+        "🔧 技术栈 · 基于 Kotlin 构建，源码开放可查阅",
+        "📈 热度指标 · 1,596 stars this week"
+      ],
+      "downloadUrl": "https://github.com/realidkroo/Mochy-Music",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Kotlin · 每周榜",
+        "url": "https://github.com/trending/kotlin?since=weekly"
+      },
+      "region": "overseas",
+      "period": "weekly",
+      "rank": 18,
+      "metric": "1,596 stars this week",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Mochy Music",
+      "originalDescription": "Updating works the same way: install the new apk over the old one and your library stays. Mochy also tells you inside the app when there is a new one.",
+      "originalCore": "Updating works the same way: install the new apk over the old one and your library stays. Mochy also tells you inside th"
     },
     {
       "id": "gh:/toeverything/AFFiNE",
@@ -4100,8 +4334,8 @@
       },
       "region": "overseas",
       "period": "weekly",
-      "rank": 12,
-      "metric": "2,797 stars this week",
+      "rank": 19,
+      "metric": "1,525 stars this week",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4112,307 +4346,38 @@
       "originalCore": "- We love the idea of local-first -- you always own your data on your disk, independent of the cloud. Furthermore, AFFiN"
     },
     {
-      "id": "gh:/CloakHQ/CloakBrowser",
-      "name": "Cloakbrowser",
-      "icon": "",
-      "iconLetter": "C",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "Stealth Chromium that passes every bot detection test. Drop-in…",
-      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
-      "highlights": [
-        "📊 硬核数据 · Stealth Chromium that passes every bot",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 2,409 stars this week"
-      ],
-      "downloadUrl": "https://github.com/CloakHQ/CloakBrowser",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每周榜",
-        "url": "https://github.com/trending/python?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 13,
-      "metric": "2,409 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Cloakbrowser",
-      "originalDescription": "- Latest binary, free to try — get a free key with your email or just launch: the first run asks , point the newest build at your hardest target, scale to thousands of sessions on Pro",
-      "originalCore": "- Latest binary, free to try — get a free key with your email or just launch: the first run asks , point the newest buil"
-    },
-    {
-      "id": "gh:/n8n-io/nod",
-      "name": "Nod",
-      "icon": "",
-      "iconLetter": "N",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "Open source personal agent with its own computer. It chases invoices,…",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "highlights": [
-        "🌐 跨平台 · and asks before it acts. Runs on your",
-        "🤖 AI 智能 · Open source personal agent with its own",
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
-      ],
-      "downloadUrl": "https://github.com/n8n-io/nod",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Typescript · 每周榜",
-        "url": "https://github.com/trending/typescript?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 14,
-      "metric": "2,161 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Nod",
-      "originalDescription": "- Follows your rules. The server checks each app action, and each website step that can change something, against your request and rules. Anything they don't cover waits for your yes.",
-      "originalCore": "- Follows your rules. The server checks each app action, and each website step that can change something, against your r"
-    },
-    {
-      "id": "gh:/p-e-w/heretic",
-      "name": "Heretic",
-      "icon": "",
-      "iconLetter": "H",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "Training-free language model modification: Remove censorship, suppress…",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "highlights": [
-        "🤖 AI 智能 · Training-free language model",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 2,158 stars this week"
-      ],
-      "downloadUrl": "https://github.com/p-e-w/heretic",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每周榜",
-        "url": "https://github.com/trending/python?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 15,
-      "metric": "2,158 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Heretic",
-      "originalDescription": "Heretic is a unique tool that lets you do what only corporations with access",
-      "originalCore": "Heretic is a unique tool that lets you do what only corporations with access"
-    },
-    {
-      "id": "gh:/thesysdev/openui",
-      "name": "Openui",
-      "icon": "",
-      "iconLetter": "O",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "设计创意",
-      "core": "The Open Standard for Generative UI",
-      "description": "The Open Standard for Generative UI",
-      "highlights": [
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 2,111 stars this week"
-      ],
-      "downloadUrl": "https://github.com/thesysdev/openui",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Typescript · 每周榜",
-        "url": "https://github.com/trending/typescript?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 16,
-      "metric": "2,111 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Openui",
-      "originalDescription": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces.…",
-      "originalCore": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A f"
-    },
-    {
-      "id": "gh:/ayghri/i-have-adhd",
-      "name": "I Have Adhd",
+      "id": "gh:/iptv-org/iptv",
+      "name": "Iptv",
       "icon": "",
       "iconLetter": "I",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "A skill to stop your coding agent from burying the answer.…",
-      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "core": "Collection of publicly available IPTV channels from all over the world",
+      "description": "Collection of publicly available IPTV channels from all over the world",
       "highlights": [
-        "🤖 AI 智能 · A skill to stop your coding agent from",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 1,788 stars this week"
-      ],
-      "downloadUrl": "https://github.com/ayghri/i-have-adhd",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每周榜",
-        "url": "https://github.com/trending/python?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 17,
-      "metric": "1,788 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "I Have Adhd",
-      "originalDescription": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this helps!\"",
-      "originalCore": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this hel"
-    },
-    {
-      "id": "gh:/cursor/plugins",
-      "name": "Plugins",
-      "icon": "",
-      "iconLetter": "P",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "Cursor plugin specification and official plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "highlights": [
+        "🤖 AI 智能 · Collection of publicly available IPTV",
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 1,728 stars this week"
+        "📈 热度指标 · 1,200 stars this week"
       ],
-      "downloadUrl": "https://github.com/cursor/plugins",
+      "downloadUrl": "https://github.com/iptv-org/iptv",
       "source": {
         "platform": "GitHub Trending",
         "name": "Typescript · 每周榜",
         "url": "https://github.com/trending/typescript?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 18,
-      "metric": "1,728 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Plugins",
-      "originalDescription": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.",
-      "originalCore": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone director"
-    },
-    {
-      "id": "gh:/WhiteTowerAI/ohmygame",
-      "name": "Ohmygame",
-      "icon": "",
-      "iconLetter": "O",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "The open-source studio for making games with AI. Your own one-person…",
-      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
-      "highlights": [
-        "🤖 AI 智能 · The open-source studio for making games",
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 1,590 stars this week"
-      ],
-      "downloadUrl": "https://github.com/WhiteTowerAI/ohmygame",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Typescript · 每周榜",
-        "url": "https://github.com/trending/typescript?since=weekly"
-      },
-      "region": "overseas",
-      "period": "weekly",
-      "rank": 19,
-      "metric": "1,590 stars this week",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Ohmygame",
-      "originalDescription": "code, runs the game in a live preview, then plays it and tries a fix when something breaks.",
-      "originalCore": "code, runs the game in a live preview, then plays it and tries a fix when something breaks."
-    },
-    {
-      "id": "gh:/andrewyng/openworker",
-      "name": "Openworker",
-      "icon": "",
-      "iconLetter": "O",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "Openworker — 值得体验的实用应用",
-      "description": "Openworker — 值得体验的实用应用",
-      "highlights": [
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 1,400 stars this week"
-      ],
-      "downloadUrl": "https://github.com/andrewyng/openworker",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每周榜",
-        "url": "https://github.com/trending/python?since=weekly"
       },
       "region": "overseas",
       "period": "weekly",
       "rank": 20,
-      "metric": "1,400 stars this week",
+      "metric": "1,200 stars this week",
       "translated": true,
       "badges": [
         "🔥最爆",
         "📈最热"
       ],
-      "originalName": "Openworker",
-      "originalDescription": "Use the TypeScript SDK from npm, or embed the Rust engine in your application. Start with one agent. Add sub-agents, teams, OpenShell sandboxing and observability as your application grows.",
-      "originalCore": "Use the TypeScript SDK from npm, or embed the Rust engine in your application. Start with one agent. Add sub-agents, tea"
-    },
-    {
-      "id": "gh:/pingdotgg/t3code",
-      "name": "T3Code",
-      "icon": "",
-      "iconLetter": "T",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "The best way to control Claude Code, Codex and more from any computer…",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "highlights": [
-        "🤖 AI 智能 · The best way to control Claude Code",
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 43,200 stars this month"
-      ],
-      "downloadUrl": "https://github.com/pingdotgg/t3code",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Typescript · 每月榜",
-        "url": "https://github.com/trending/typescript?since=monthly"
-      },
-      "region": "overseas",
-      "period": "monthly",
-      "rank": 1,
-      "metric": "43,200 stars this month",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "T3Code",
-      "originalDescription": "- Fast. Performance is a feature here. We measure it, and we treat a dropped frame as a bug.",
-      "originalCore": "- Fast. Performance is a feature here. We measure it, and we treat a dropped frame as a bug."
+      "originalName": "Iptv",
+      "originalDescription": "Simply paste the link to one of the playlists into any video player apps that supports live streaming and press Open .",
+      "originalCore": "Simply paste the link to one of the playlists into any video player apps that supports live streaming and press Open ."
     },
     {
       "id": "gh:/stablyai/orca",
@@ -4427,7 +4392,7 @@
       "highlights": [
         "🤖 AI 智能 · Codex). Available on desktop",
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 42,246 stars this month"
+        "📈 热度指标 · 47,895 stars this month"
       ],
       "downloadUrl": "https://github.com/stablyai/orca",
       "source": {
@@ -4437,8 +4402,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 2,
-      "metric": "42,246 stars this month",
+      "rank": 1,
+      "metric": "47,895 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4447,6 +4412,40 @@
       "originalName": "Orca",
       "originalDescription": "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.",
       "originalCore": "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from S"
+    },
+    {
+      "id": "gh:/pingdotgg/t3code",
+      "name": "T3Code",
+      "icon": "",
+      "iconLetter": "T",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "开发工具",
+      "core": "The best way to control Claude Code, Codex and more from any computer…",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "highlights": [
+        "🤖 AI 智能 · The best way to control Claude Code",
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "📈 热度指标 · 41,921 stars this month"
+      ],
+      "downloadUrl": "https://github.com/pingdotgg/t3code",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每月榜",
+        "url": "https://github.com/trending/typescript?since=monthly"
+      },
+      "region": "overseas",
+      "period": "monthly",
+      "rank": 2,
+      "metric": "41,921 stars this month",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "T3Code",
+      "originalDescription": "- Fast. Performance is a feature here. We measure it, and we treat a dropped frame as a bug.",
+      "originalCore": "- Fast. Performance is a feature here. We measure it, and we treat a dropped frame as a bug."
     },
     {
       "id": "gh:/elementalsouls/Claude-BugHunter",
@@ -4472,7 +4471,7 @@
       "region": "overseas",
       "period": "monthly",
       "rank": 3,
-      "metric": "30,565 stars this month",
+      "metric": "31,462 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4483,37 +4482,38 @@
       "originalCore": "- Think — bb-methodology + redteam-mindset : the 5-phase non-linear workflow, critical-thinking framework, and red-team "
     },
     {
-      "id": "gh:/sherlock-project/sherlock",
-      "name": "Sherlock",
+      "id": "gh:/meta/astryx",
+      "name": "Astryx",
       "icon": "",
-      "iconLetter": "S",
+      "iconLetter": "A",
       "categoryId": "overseas",
       "category": "海外精选",
-      "subCategory": "影音娱乐",
-      "core": "Hunt down social media accounts by username across social networks",
-      "description": "Hunt down social media accounts by username across social networks",
+      "subCategory": "AI工具",
+      "core": "An open source design system that's fully customizable and agent ready",
+      "description": "An open source design system that's fully customizable and agent ready",
       "highlights": [
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 25,862 stars this month"
+        "🤖 AI 智能 · An open source design system that's",
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "📈 热度指标 · 20,739 stars this month"
       ],
-      "downloadUrl": "https://github.com/sherlock-project/sherlock",
+      "downloadUrl": "https://github.com/meta/astryx",
       "source": {
         "platform": "GitHub Trending",
-        "name": "Python · 每月榜",
-        "url": "https://github.com/trending/python?since=monthly"
+        "name": "Typescript · 每月榜",
+        "url": "https://github.com/trending/typescript?since=monthly"
       },
       "region": "overseas",
       "period": "monthly",
       "rank": 4,
-      "metric": "25,862 stars this month",
+      "metric": "20,739 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
         "📈最热"
       ],
-      "originalName": "Sherlock",
-      "originalDescription": "",
-      "originalCore": ""
+      "originalName": "Astryx",
+      "originalDescription": "Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day.",
+      "originalCore": "Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used an"
     },
     {
       "id": "gh:/firecrawl/firecrawl",
@@ -4528,7 +4528,7 @@
       "highlights": [
         "🤖 AI 智能 · is the knowledge infrastructure to make",
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 19,055 stars this month"
+        "📈 热度指标 · 19,432 stars this month"
       ],
       "downloadUrl": "https://github.com/firecrawl/firecrawl",
       "source": {
@@ -4539,7 +4539,7 @@
       "region": "overseas",
       "period": "monthly",
       "rank": 5,
-      "metric": "19,055 stars this month",
+      "metric": "19,432 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4548,40 +4548,6 @@
       "originalName": "Firecrawl",
       "originalDescription": "Firecrawl connects your agents to the web, and to Alexandria alexandria , our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the…",
       "originalCore": "Firecrawl connects your agents to the web, and to Alexandria alexandria , our library of everything else. On the web, yo"
-    },
-    {
-      "id": "gh:/milind-soni/OpenMausBot",
-      "name": "Openmausbot",
-      "icon": "",
-      "iconLetter": "O",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "Open-source Grok Bot alternative with a virtual machine that bots can…",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "highlights": [
-        "🔓 开源项目 · Open-source Grok Bot alternative with a",
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 18,546 stars this month"
-      ],
-      "downloadUrl": "https://github.com/milind-soni/OpenMausBot",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Typescript · 每月榜",
-        "url": "https://github.com/trending/typescript?since=monthly"
-      },
-      "region": "overseas",
-      "period": "monthly",
-      "rank": 6,
-      "metric": "18,546 stars this month",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Openmausbot",
-      "originalDescription": "One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by Grok Bot —",
-      "originalCore": "One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by G"
     },
     {
       "id": "gh:/anthropics/skills",
@@ -4596,7 +4562,7 @@
       "highlights": [
         "🤖 AI 智能 · Public repository for Agent",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 17,641 stars this month"
+        "📈 热度指标 · 17,301 stars this month"
       ],
       "downloadUrl": "https://github.com/anthropics/skills",
       "source": {
@@ -4606,8 +4572,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 7,
-      "metric": "17,641 stars this month",
+      "rank": 6,
+      "metric": "17,301 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4616,40 +4582,6 @@
       "originalName": "Skills",
       "originalDescription": "Many skills in this repo are open source Apache 2.0 . We've also included the document creation & editing skills that power Claude's document capabilities under the hood in the skills/docx ./skills/docx , skills/pdf ./skills/pdf , skills/pptx ./skills/pptx , and skills/xlsx ./skills/xlsx…",
       "originalCore": "Many skills in this repo are open source Apache 2.0 . We've also included the document creation & editing skills that po"
-    },
-    {
-      "id": "gh:/tashfeenahmed/freellmapi",
-      "name": "Freellmapi",
-      "icon": "",
-      "iconLetter": "F",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model…",
-      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "highlights": [
-        "🤖 AI 智能 · 10.1 billion tokens per month. 87 free",
-        "📊 硬核数据 · 313 free model endpoints. All behind",
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
-      ],
-      "downloadUrl": "https://github.com/tashfeenahmed/freellmapi",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Typescript · 每月榜",
-        "url": "https://github.com/trending/typescript?since=monthly"
-      },
-      "region": "overseas",
-      "period": "monthly",
-      "rank": 8,
-      "metric": "15,047 stars this month",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Freellmapi",
-      "originalDescription": "Every serious AI lab now offers a free tier, a few million tokens a month, a few thousand requests a day. On its own each tier is a toy. Stacked together, they add up to roughly 10.1 billion tokens per month of working inference capacity, across 736 model families / 1,313 provider endpoints from…",
-      "originalCore": "Every serious AI lab now offers a free tier, a few million tokens a month, a few thousand requests a day. On its own eac"
     },
     {
       "id": "gh:/mvanhorn/last30days-skill",
@@ -4674,8 +4606,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 9,
-      "metric": "14,560 stars this month",
+      "rank": 7,
+      "metric": "15,596 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4698,7 +4630,7 @@
       "highlights": [
         "🤖 AI 智能 · An AI skill that provides design",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 14,215 stars this month"
+        "📈 热度指标 · 14,855 stars this month"
       ],
       "downloadUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "source": {
@@ -4708,8 +4640,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 10,
-      "metric": "14,215 stars this month",
+      "rank": 8,
+      "metric": "14,855 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4720,38 +4652,72 @@
       "originalCore": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks."
     },
     {
-      "id": "gh:/google/elephant-goldfish-model",
-      "name": "Elephant Goldfish Model",
+      "id": "gh:/tashfeenahmed/freellmapi",
+      "name": "Freellmapi",
       "icon": "",
-      "iconLetter": "E",
+      "iconLetter": "F",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "Open-source plugin for designing and reviewing software with agents",
-      "description": "Open-source plugin for designing and reviewing software with agents",
+      "core": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model…",
+      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "highlights": [
-        "🤖 AI 智能 · Open-source plugin for designing and",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 13,183 stars this month"
+        "🤖 AI 智能 · 10.1 billion tokens per month. 87 free",
+        "📊 硬核数据 · 313 free model endpoints. All behind",
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
       ],
-      "downloadUrl": "https://github.com/google/elephant-goldfish-model",
+      "downloadUrl": "https://github.com/tashfeenahmed/freellmapi",
       "source": {
         "platform": "GitHub Trending",
-        "name": "Python · 每月榜",
-        "url": "https://github.com/trending/python?since=monthly"
+        "name": "Typescript · 每月榜",
+        "url": "https://github.com/trending/typescript?since=monthly"
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 11,
-      "metric": "13,183 stars this month",
+      "rank": 9,
+      "metric": "14,790 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
         "📈最热"
       ],
-      "originalName": "Elephant Goldfish Model",
-      "originalDescription": "Develop ideas with context and review documents with fresh eyes. EGM is an open-source plugin for AI assistants.",
-      "originalCore": "Develop ideas with context and review documents with fresh eyes. EGM is an open-source plugin for AI assistants."
+      "originalName": "Freellmapi",
+      "originalDescription": "Every serious AI lab now offers a free tier, a few million tokens a month, a few thousand requests a day. On its own each tier is a toy. Stacked together, they add up to roughly 10.1 billion tokens per month of working inference capacity, across 736 model families / 1,313 provider endpoints from…",
+      "originalCore": "Every serious AI lab now offers a free tier, a few million tokens a month, a few thousand requests a day. On its own eac"
+    },
+    {
+      "id": "gh:/milind-soni/OpenMausBot",
+      "name": "Openmausbot",
+      "icon": "",
+      "iconLetter": "O",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "实用工具",
+      "core": "Open-source Grok Bot alternative with a virtual machine that bots can…",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "highlights": [
+        "🔓 开源项目 · Open-source Grok Bot alternative with a",
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "📈 热度指标 · 13,768 stars this month"
+      ],
+      "downloadUrl": "https://github.com/milind-soni/OpenMausBot",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每月榜",
+        "url": "https://github.com/trending/typescript?since=monthly"
+      },
+      "region": "overseas",
+      "period": "monthly",
+      "rank": 10,
+      "metric": "13,768 stars this month",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Openmausbot",
+      "originalDescription": "One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by Grok Bot —",
+      "originalCore": "One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by G"
     },
     {
       "id": "gh:/HKUDS/CLI-Anything",
@@ -4766,7 +4732,7 @@
       "highlights": [
         "🤖 AI 智能 · \"CLI-Anything: Making ALL Software",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 13,168 stars this month"
+        "📈 热度指标 · 13,760 stars this month"
       ],
       "downloadUrl": "https://github.com/HKUDS/CLI-Anything",
       "source": {
@@ -4776,8 +4742,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 12,
-      "metric": "13,168 stars this month",
+      "rank": 11,
+      "metric": "13,760 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4786,40 +4752,6 @@
       "originalName": "Cli Anything",
       "originalDescription": "",
       "originalCore": ""
-    },
-    {
-      "id": "gh:/NVIDIA/auto-ontology",
-      "name": "Auto Ontology",
-      "icon": "",
-      "iconLetter": "A",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "Auto Ontology is a Python framework for building semantic, graph-based…",
-      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "highlights": [
-        "🤖 AI 智能 · and more explainable AI for LLM and",
-        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 13,148 stars this month"
-      ],
-      "downloadUrl": "https://github.com/NVIDIA/auto-ontology",
-      "source": {
-        "platform": "GitHub Trending",
-        "name": "Python · 每月榜",
-        "url": "https://github.com/trending/python?since=monthly"
-      },
-      "region": "overseas",
-      "period": "monthly",
-      "rank": 13,
-      "metric": "13,148 stars this month",
-      "translated": true,
-      "badges": [
-        "🔥最爆",
-        "📈最热"
-      ],
-      "originalName": "Auto Ontology",
-      "originalDescription": "NVIDIA Auto Ontology is an open library that drafts an ontology from existing context schemas, metadata, query history , reconciles definitions across systems, and serves it to any agent harness through MCP, CLI, and API. It complements the semantic models you already own, and Apache Ossie keeps it…",
-      "originalCore": "NVIDIA Auto Ontology is an open library that drafts an ontology from existing context schemas, metadata, query history ,"
     },
     {
       "id": "gh:/blader/humanizer",
@@ -4834,7 +4766,7 @@
       "highlights": [
         "🤖 AI 智能 · Agent skill that removes signs of",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 12,419 stars this month"
+        "📈 热度指标 · 12,331 stars this month"
       ],
       "downloadUrl": "https://github.com/blader/humanizer",
       "source": {
@@ -4844,8 +4776,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 14,
-      "metric": "12,419 stars this month",
+      "rank": 12,
+      "metric": "12,331 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4868,7 +4800,7 @@
       "highlights": [
         "🤖 AI 智能 · Train your own 64M LLM from scratch in",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 11,039 stars this month"
+        "📈 热度指标 · 11,339 stars this month"
       ],
       "downloadUrl": "https://github.com/jingyaogong/minimind",
       "source": {
@@ -4878,8 +4810,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 15,
-      "metric": "11,039 stars this month",
+      "rank": 13,
+      "metric": "11,339 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4912,8 +4844,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 16,
-      "metric": "9,887 stars this month",
+      "rank": 14,
+      "metric": "10,400 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4924,38 +4856,38 @@
       "originalCore": "ffmpeg-skill is an Agent Skill for Claude Code, Cursor, Codex and any agent that reads SKILL.md . It teaches the agent a"
     },
     {
-      "id": "gh:/nightly-labs/openbot",
-      "name": "Openbot",
+      "id": "gh:/NVIDIA/auto-ontology",
+      "name": "Auto Ontology",
       "icon": "",
-      "iconLetter": "O",
+      "iconLetter": "A",
       "categoryId": "overseas",
       "category": "海外精选",
       "subCategory": "AI工具",
-      "core": "A local-first desktop workspace for persistent AI teammates. Run Codex,…",
-      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+      "core": "Auto Ontology is a Python framework for building semantic, graph-based…",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "highlights": [
-        "🤖 AI 智能 · A local-first desktop workspace for",
-        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 8,860 stars this month"
+        "🤖 AI 智能 · and more explainable AI for LLM and",
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "📈 热度指标 · 9,654 stars this month"
       ],
-      "downloadUrl": "https://github.com/nightly-labs/openbot",
+      "downloadUrl": "https://github.com/NVIDIA/auto-ontology",
       "source": {
         "platform": "GitHub Trending",
-        "name": "Typescript · 每月榜",
-        "url": "https://github.com/trending/typescript?since=monthly"
+        "name": "Python · 每月榜",
+        "url": "https://github.com/trending/python?since=monthly"
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 17,
-      "metric": "8,860 stars this month",
+      "rank": 15,
+      "metric": "9,654 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
         "📈最热"
       ],
-      "originalName": "Openbot",
-      "originalDescription": "OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local",
-      "originalCore": "OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local"
+      "originalName": "Auto Ontology",
+      "originalDescription": "NVIDIA Auto Ontology is an open library that drafts an ontology from existing context schemas, metadata, query history , reconciles definitions across systems, and serves it to any agent harness through MCP, CLI, and API. It complements the semantic models you already own, and Apache Ossie keeps it…",
+      "originalCore": "NVIDIA Auto Ontology is an open library that drafts an ontology from existing context schemas, metadata, query history ,"
     },
     {
       "id": "gh:/ZhuLinsen/daily_stock_analysis",
@@ -4970,7 +4902,7 @@
       "highlights": [
         "🤖 AI 智能 · LLM-powered multi-market stock analysis",
         "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-        "📈 热度指标 · 8,847 stars this month"
+        "📈 热度指标 · 9,209 stars this month"
       ],
       "downloadUrl": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "source": {
@@ -4980,8 +4912,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 18,
-      "metric": "8,847 stars this month",
+      "rank": 16,
+      "metric": "9,209 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -4990,6 +4922,40 @@
       "originalName": "Daily Stock Analysis",
       "originalDescription": "",
       "originalCore": ""
+    },
+    {
+      "id": "gh:/nightly-labs/openbot",
+      "name": "Openbot",
+      "icon": "",
+      "iconLetter": "O",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "A local-first desktop workspace for persistent AI teammates. Run Codex,…",
+      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+      "highlights": [
+        "🤖 AI 智能 · A local-first desktop workspace for",
+        "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+        "📈 热度指标 · 9,048 stars this month"
+      ],
+      "downloadUrl": "https://github.com/nightly-labs/openbot",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Typescript · 每月榜",
+        "url": "https://github.com/trending/typescript?since=monthly"
+      },
+      "region": "overseas",
+      "period": "monthly",
+      "rank": 17,
+      "metric": "9,048 stars this month",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Openbot",
+      "originalDescription": "OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local",
+      "originalCore": "OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local"
     },
     {
       "id": "gh:/google-labs-code/stitch-skills",
@@ -5004,7 +4970,7 @@
       "highlights": [
         "🤖 AI 智能 · for compatibility with coding agents",
         "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
-        "📈 热度指标 · 8,026 stars this month"
+        "📈 热度指标 · 8,707 stars this month"
       ],
       "downloadUrl": "https://github.com/google-labs-code/stitch-skills",
       "source": {
@@ -5014,8 +4980,8 @@
       },
       "region": "overseas",
       "period": "monthly",
-      "rank": 19,
-      "metric": "8,026 stars this month",
+      "rank": 18,
+      "metric": "8,707 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -5024,6 +4990,39 @@
       "originalName": "Stitch Skills",
       "originalDescription": "A collection of agent skills and plugins for Google Stitch , following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode.",
       "originalCore": "A collection of agent skills and plugins for Google Stitch , following the Agent Skills open standard. Compatible with c"
+    },
+    {
+      "id": "gh:/yt-dlp/yt-dlp",
+      "name": "Yt Dlp",
+      "icon": "",
+      "iconLetter": "Y",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "影音娱乐",
+      "core": "A feature-rich command-line audio/video downloader",
+      "description": "A feature-rich command-line audio/video downloader",
+      "highlights": [
+        "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
+        "📈 热度指标 · 8,358 stars this month"
+      ],
+      "downloadUrl": "https://github.com/yt-dlp/yt-dlp",
+      "source": {
+        "platform": "GitHub Trending",
+        "name": "Python · 每月榜",
+        "url": "https://github.com/trending/python?since=monthly"
+      },
+      "region": "overseas",
+      "period": "monthly",
+      "rank": 19,
+      "metric": "8,358 stars this month",
+      "translated": true,
+      "badges": [
+        "🔥最爆",
+        "📈最热"
+      ],
+      "originalName": "Yt Dlp",
+      "originalDescription": "yt-dlp is a feature-rich command-line audio/video downloader with support for thousands of sites supportedsites.md . The project is a fork of youtube-dl based on the now inactive youtube-dlc .",
+      "originalCore": "yt-dlp is a feature-rich command-line audio/video downloader with support for thousands of sites supportedsites.md . The"
     },
     {
       "id": "gh:/Vincentwei1021/video-shotcraft",
@@ -5049,7 +5048,7 @@
       "region": "overseas",
       "period": "monthly",
       "rank": 20,
-      "metric": "7,955 stars this month",
+      "metric": "8,133 stars this month",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -5071,7 +5070,7 @@
       "description": ":fire: Android developers should collect the following utils(updating).",
       "highlights": [
         "🌐 跨平台 · fire: Android developers should collect",
-        "🏆 社区认可 · 累计 33,588 stars，经开发者长期检验"
+        "🏆 社区认可 · 累计 33,586 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/Blankj/AndroidUtilCode",
       "source": {
@@ -5082,7 +5081,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 1,
-      "metric": "⭐ 33,588",
+      "metric": "⭐ 33,586",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -5116,7 +5115,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 2,
-      "metric": "⭐ 30,424",
+      "metric": "⭐ 30,667",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -5150,7 +5149,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 3,
-      "metric": "⭐ 29,302",
+      "metric": "⭐ 29,401",
       "translated": true,
       "badges": [
         "🔥最爆",
@@ -5173,7 +5172,7 @@
       "highlights": [
         "🔓 开源项目 · Open source UI framework written in",
         "🌐 跨平台 · running on Windows",
-        "🏆 社区认可 · 累计 19,035 stars，经开发者长期检验"
+        "🏆 社区认可 · 累计 19,034 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/kivy/kivy",
       "source": {
@@ -5184,7 +5183,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 4,
-      "metric": "⭐ 19,035",
+      "metric": "⭐ 19,034",
       "translated": true,
       "badges": [
         "🏆经典"
@@ -5205,7 +5204,7 @@
       "description": "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!",
       "highlights": [
         "🌐 跨平台 · 🍃 Organic Maps is a free Android & iOS",
-        "🏆 社区认可 · 累计 16,256 stars，经开发者长期检验"
+        "🏆 社区认可 · 累计 16,272 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/organicmaps/organicmaps",
       "source": {
@@ -5216,7 +5215,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 5,
-      "metric": "⭐ 16,256",
+      "metric": "⭐ 16,272",
       "translated": true,
       "badges": [
         "🏆经典"
@@ -5236,7 +5235,7 @@
       "core": "No clever tagline needed.",
       "description": "No clever tagline needed.",
       "highlights": [
-        "🏆 社区认可 · 累计 14,099 stars，经开发者长期检验",
+        "🏆 社区认可 · 累计 14,123 stars，经开发者长期检验",
         "🎯 精准定位 · 专注实用工具赛道，需求明确"
       ],
       "downloadUrl": "https://github.com/LawnchairLauncher/lawnchair",
@@ -5248,42 +5247,12 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 6,
-      "metric": "⭐ 14,099",
+      "metric": "⭐ 14,123",
       "translated": true,
       "badges": [],
       "originalName": "Lawnchair",
       "originalDescription": "Lawnchair is a free, open-source home app for Android. Taking Launcher3—Android’s default home app—as a starting point, it ports Pixel Launcher features and introduces rich customization options.",
       "originalCore": "Lawnchair is a free, open-source home app for Android. Taking Launcher3—Android’s default home app—as a starting point, "
-    },
-    {
-      "id": "gh:Shabinder/SpotiFlyer",
-      "name": "Spotiflyer",
-      "icon": "",
-      "iconLetter": "S",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "效率工具",
-      "core": "Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana /…",
-      "description": "Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana / Youtube Music / Jio Saavn / SoundCloud.",
-      "highlights": [
-        "🏆 社区认可 · 累计 11,339 stars，经开发者长期检验",
-        "🎯 精准定位 · 专注效率工具赛道，需求明确"
-      ],
-      "downloadUrl": "https://github.com/Shabinder/SpotiFlyer",
-      "source": {
-        "platform": "GitHub Search",
-        "name": "年度热门开源应用",
-        "url": "https://api.github.com/search/repositories?q=topic:android+topic:app+stars:%3E500&sort=stars&order=desc&per_page=20"
-      },
-      "region": "overseas",
-      "period": "yearly",
-      "rank": 7,
-      "metric": "⭐ 11,339",
-      "translated": true,
-      "badges": [],
-      "originalName": "Spotiflyer",
-      "originalDescription": "Supports- Playlist, Albums, Tracks. If You know Any Source for Episodes/Podcasts create an Issue sharing It.",
-      "originalCore": "Supports- Playlist, Albums, Tracks. If You know Any Source for Episodes/Podcasts create an Issue sharing It."
     },
     {
       "id": "gh:MorpheApp/morphe-manager",
@@ -5297,7 +5266,7 @@
       "description": "Morphe app patcher for Android",
       "highlights": [
         "🌐 跨平台 · Morphe app patcher for Android",
-        "🏆 社区认可 · 累计 11,267 stars，经开发者长期检验"
+        "🏆 社区认可 · 累计 11,370 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/MorpheApp/morphe-manager",
       "source": {
@@ -5307,13 +5276,43 @@
       },
       "region": "overseas",
       "period": "yearly",
-      "rank": 8,
-      "metric": "⭐ 11,267",
+      "rank": 7,
+      "metric": "⭐ 11,370",
       "translated": true,
       "badges": [],
       "originalName": "Morphe Manager",
       "originalDescription": "Modern apps are full of ads and dark patterns designed to grab your attention. Morphe patches them at the bytecode level - modifying the app directly on your device, without any of your data leaving it. The result is a cleaner version of the app you already know, exactly the way you want it.",
       "originalCore": "Modern apps are full of ads and dark patterns designed to grab your attention. Morphe patches them at the bytecode level"
+    },
+    {
+      "id": "gh:Shabinder/SpotiFlyer",
+      "name": "Spotiflyer",
+      "icon": "",
+      "iconLetter": "S",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "效率工具",
+      "core": "Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana /…",
+      "description": "Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana / Youtube Music / Jio Saavn / SoundCloud.",
+      "highlights": [
+        "🏆 社区认可 · 累计 11,340 stars，经开发者长期检验",
+        "🎯 精准定位 · 专注效率工具赛道，需求明确"
+      ],
+      "downloadUrl": "https://github.com/Shabinder/SpotiFlyer",
+      "source": {
+        "platform": "GitHub Search",
+        "name": "年度热门开源应用",
+        "url": "https://api.github.com/search/repositories?q=topic:android+topic:app+stars:%3E500&sort=stars&order=desc&per_page=20"
+      },
+      "region": "overseas",
+      "period": "yearly",
+      "rank": 8,
+      "metric": "⭐ 11,340",
+      "translated": true,
+      "badges": [],
+      "originalName": "Spotiflyer",
+      "originalDescription": "Supports- Playlist, Albums, Tracks. If You know Any Source for Episodes/Podcasts create an Issue sharing It.",
+      "originalCore": "Supports- Playlist, Albums, Tracks. If You know Any Source for Episodes/Podcasts create an Issue sharing It."
     },
     {
       "id": "gh:H-M-H/Weylus",
@@ -5326,7 +5325,7 @@
       "core": "Use your tablet as graphic tablet/touch screen on your computer.",
       "description": "Use your tablet as graphic tablet/touch screen on your computer.",
       "highlights": [
-        "🏆 社区认可 · 累计 9,833 stars，经开发者长期检验",
+        "🏆 社区认可 · 累计 9,844 stars，经开发者长期检验",
         "🎯 精准定位 · 专注实用工具赛道，需求明确"
       ],
       "downloadUrl": "https://github.com/H-M-H/Weylus",
@@ -5338,42 +5337,12 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 9,
-      "metric": "⭐ 9,833",
+      "metric": "⭐ 9,844",
       "translated": true,
       "badges": [],
       "originalName": "Weylus",
       "originalDescription": "",
       "originalCore": ""
-    },
-    {
-      "id": "gh:X-PLUG/MobileAgent",
-      "name": "Mobileagent",
-      "icon": "",
-      "iconLetter": "M",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "Mobile-Agent: The Powerful GUI Agent Family",
-      "description": " Mobile-Agent: The Powerful GUI Agent Family",
-      "highlights": [
-        "🤖 AI 智能 · Mobile-Agent: The Powerful GUI Agent",
-        "🏆 社区认可 · 累计 9,428 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/X-PLUG/MobileAgent",
-      "source": {
-        "platform": "GitHub Search",
-        "name": "年度热门开源应用",
-        "url": "https://api.github.com/search/repositories?q=topic:android+topic:app+stars:%3E500&sort=stars&order=desc&per_page=20"
-      },
-      "region": "overseas",
-      "period": "yearly",
-      "rank": 10,
-      "metric": "⭐ 9,428",
-      "translated": true,
-      "badges": [],
-      "originalName": "Mobileagent",
-      "originalDescription": "- Mobile-Agent-v3 is a cross-platform multi-agent framework based on GUI-Owl. It provides capabilities such as planning, progress management, reflection, and memory.",
-      "originalCore": "- Mobile-Agent-v3 is a cross-platform multi-agent framework based on GUI-Owl. It provides capabilities such as planning,"
     },
     {
       "id": "gh:rikkahub/rikkahub",
@@ -5387,7 +5356,7 @@
       "description": "RikkaHub is an Android APP that supports for multiple LLM providers.",
       "highlights": [
         "🤖 AI 智能 · RikkaHub is an Android APP that",
-        "🏆 社区认可 · 累计 9,421 stars，经开发者长期检验"
+        "🏆 社区认可 · 累计 9,472 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/rikkahub/rikkahub",
       "source": {
@@ -5397,13 +5366,43 @@
       },
       "region": "overseas",
       "period": "yearly",
-      "rank": 11,
-      "metric": "⭐ 9,421",
+      "rank": 10,
+      "metric": "⭐ 9,472",
       "translated": true,
       "badges": [],
       "originalName": "Rikkahub",
       "originalDescription": "A native Android LLM chat client that supports switching between different providers for",
       "originalCore": "A native Android LLM chat client that supports switching between different providers for"
+    },
+    {
+      "id": "gh:X-PLUG/MobileAgent",
+      "name": "Mobileagent",
+      "icon": "",
+      "iconLetter": "M",
+      "categoryId": "overseas",
+      "category": "海外精选",
+      "subCategory": "AI工具",
+      "core": "Mobile-Agent: The Powerful GUI Agent Family",
+      "description": " Mobile-Agent: The Powerful GUI Agent Family",
+      "highlights": [
+        "🤖 AI 智能 · Mobile-Agent: The Powerful GUI Agent",
+        "🏆 社区认可 · 累计 9,438 stars，经开发者长期检验"
+      ],
+      "downloadUrl": "https://github.com/X-PLUG/MobileAgent",
+      "source": {
+        "platform": "GitHub Search",
+        "name": "年度热门开源应用",
+        "url": "https://api.github.com/search/repositories?q=topic:android+topic:app+stars:%3E500&sort=stars&order=desc&per_page=20"
+      },
+      "region": "overseas",
+      "period": "yearly",
+      "rank": 11,
+      "metric": "⭐ 9,438",
+      "translated": true,
+      "badges": [],
+      "originalName": "Mobileagent",
+      "originalDescription": "- Mobile-Agent-v3 is a cross-platform multi-agent framework based on GUI-Owl. It provides capabilities such as planning, progress management, reflection, and memory.",
+      "originalCore": "- Mobile-Agent-v3 is a cross-platform multi-agent framework based on GUI-Owl. It provides capabilities such as planning,"
     },
     {
       "id": "gh:ColorfulCat/AndroidLibs",
@@ -5447,7 +5446,7 @@
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "highlights": [
         "🌐 跨平台 · The most full featured web-to-app",
-        "🏆 社区认可 · 累计 7,457 stars，经开发者长期检验"
+        "🏆 社区认可 · 累计 7,483 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/shiaho777/web-to-app",
       "source": {
@@ -5458,7 +5457,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 13,
-      "metric": "⭐ 7,457",
+      "metric": "⭐ 7,483",
       "translated": true,
       "badges": [],
       "originalName": "Web To App",
@@ -5506,7 +5505,7 @@
       "core": "Generate a customized Privacy Policy and Terms of Use document for your…",
       "description": "Generate a customized Privacy Policy and Terms of Use document for your mobile apps",
       "highlights": [
-        "🏆 社区认可 · 累计 5,021 stars，经开发者长期检验",
+        "🏆 社区认可 · 累计 5,026 stars，经开发者长期检验",
         "🎯 精准定位 · 专注安全隐私赛道，需求明确"
       ],
       "downloadUrl": "https://github.com/nisrulz/app-privacy-policy-generator",
@@ -5518,7 +5517,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 15,
-      "metric": "⭐ 5,021",
+      "metric": "⭐ 5,026",
       "translated": true,
       "badges": [],
       "originalName": "App Privacy Policy Generator",
@@ -5537,7 +5536,7 @@
       "description": "🗡️  云阅：一款基于网易云音乐UI，使用玩Android Api，Retrofit2 + RxJava2 + Room + MVVM-databinding架构开发的Android客户端",
       "highlights": [
         "🌐 跨平台 · Retrofit2 + RxJava2 + Room +",
-        "🏆 社区认可 · 累计 5,012 stars，经开发者长期检验"
+        "🏆 社区认可 · 累计 5,011 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/youlookwhat/CloudReader",
       "source": {
@@ -5548,7 +5547,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 16,
-      "metric": "⭐ 5,012",
+      "metric": "⭐ 5,011",
       "translated": true,
       "badges": [],
       "originalName": "Cloudreader",
@@ -5568,7 +5567,7 @@
       "highlights": [
         "🔓 开源项目 · open source",
         "🤖 AI 智能 · privacy friendly email app for Android",
-        "🏆 社区认可 · 累计 4,869 stars，经开发者长期检验"
+        "🏆 社区认可 · 累计 4,874 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/M66B/FairEmail",
       "source": {
@@ -5579,7 +5578,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 17,
-      "metric": "⭐ 4,869",
+      "metric": "⭐ 4,874",
       "translated": true,
       "badges": [],
       "originalName": "Fairemail",
@@ -5597,7 +5596,7 @@
       "core": "🥥 A fork of EhViewer, feature requests are not accepted. Forked from…",
       "description": "🥥 A fork of EhViewer, feature requests are not accepted. Forked from https://gitlab.com/NekoInverter/EhViewer",
       "highlights": [
-        "🏆 社区认可 · 累计 3,860 stars，经开发者长期检验",
+        "🏆 社区认可 · 累计 3,863 stars，经开发者长期检验",
         "🎯 精准定位 · 专注网络工具赛道，需求明确"
       ],
       "downloadUrl": "https://github.com/EhViewer-NekoInverter/EhViewer",
@@ -5609,7 +5608,7 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 18,
-      "metric": "⭐ 3,860",
+      "metric": "⭐ 3,863",
       "translated": true,
       "badges": [],
       "originalName": "Ehviewer",
@@ -5658,7 +5657,7 @@
       "description": "Material 3 Expressive 风格的Android/Android TV IPTV播放器，内建Media3,IJKplayer和 VLC。A Material 3 Expressive style Android/Android TV IPTV player with built-in Media3, IJKplayer and VLC.",
       "highlights": [
         "🌐 跨平台 · Material 3 Expressive",
-        "🏆 社区认可 · 累计 3,300 stars，经开发者长期检验"
+        "🏆 社区认可 · 累计 3,350 stars，经开发者长期检验"
       ],
       "downloadUrl": "https://github.com/mytv-android/mytv-android",
       "source": {
@@ -5669,811 +5668,28 @@
       "region": "overseas",
       "period": "yearly",
       "rank": 20,
-      "metric": "⭐ 3,300",
+      "metric": "⭐ 3,350",
       "translated": true,
       "badges": [],
       "originalName": "Mytv Android",
       "originalDescription": "",
       "originalCore": ""
-    },
-    {
-      "id": "gh:ccch1mneyyy/dsh-Go",
-      "name": "dsh-Go",
-      "icon": "",
-      "iconLetter": "D",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "highlights": [
-        "🤖 AI 智能 · dsh-go — DeepSeek Harness 装进口袋：手机本机运行",
-        "☁️ 远程协同 · 也能遥控你的电脑",
-        "🏆 社区认可 · 累计 39,551 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/ccch1mneyyy/dsh-Go",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 1,
-      "metric": "⭐ 39,551",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Dsh Go",
-      "originalDescription": "",
-      "originalCore": ""
-    },
-    {
-      "id": "gh:BeyondDimension/SteamTools",
-      "name": "Steamtools",
-      "icon": "",
-      "iconLetter": "S",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱",
-      "description": "🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。",
-      "highlights": [
-        "🔓 开源项目 · 「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱",
-        "🏆 社区认可 · 累计 28,068 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/BeyondDimension/SteamTools",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 2,
-      "metric": "⭐ 28,068",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Steamtools",
-      "originalDescription": "Open Source Components for Xamarin",
-      "originalCore": "Open Source Components for Xamarin"
-    },
-    {
-      "id": "gh:maxrave-dev/SimpMusic",
-      "name": "Simpmusic",
-      "icon": "",
-      "iconLetter": "S",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "影音娱乐",
-      "core": "A cross-platform music app using YouTube Music for backend",
-      "description": "A cross-platform music app using YouTube Music for backend",
-      "highlights": [
-        "🏆 社区认可 · 累计 14,350 stars，经开发者长期检验",
-        "🎯 精准定位 · 专注影音娱乐赛道，需求明确"
-      ],
-      "downloadUrl": "https://github.com/maxrave-dev/SimpMusic",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 3,
-      "metric": "⭐ 14,350",
-      "translated": true,
-      "badges": [],
-      "originalName": "Simpmusic",
-      "originalDescription": "- Library sync between your phone and your computer: likes, followed artists, saved albums and podcasts, playlists and listening history NEW",
-      "originalCore": "- Library sync between your phone and your computer: likes, followed artists, saved albums and podcasts, playlists and l"
-    },
-    {
-      "id": "gh:venera-app/venera",
-      "name": "Venera",
-      "icon": "",
-      "iconLetter": "V",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "开源漫画阅读器，支持本地与网络多源阅读、收藏管理与离线下载",
-      "description": "A comic app",
-      "highlights": [
-        "🏆 社区认可 · 累计 11,591 stars，经开发者长期检验",
-        "🎯 精准定位 · 专注实用工具赛道，需求明确"
-      ],
-      "downloadUrl": "https://github.com/venera-app/venera",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 4,
-      "metric": "⭐ 11,591",
-      "translated": true,
-      "badges": [],
-      "originalName": "Venera",
-      "originalDescription": "- View comments, tags, and other information of comics if the source supports",
-      "originalCore": "- View comments, tags, and other information of comics if the source supports"
-    },
-    {
-      "id": "gh:niedev/RTranslator",
-      "name": "Rtranslator",
-      "icon": "",
-      "iconLetter": "R",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "Open source real-time translation app for Android that runs locally",
-      "description": "Open source real-time translation app for Android that runs locally",
-      "highlights": [
-        "🔓 开源项目 · Open source real-time translation app",
-        "🏆 社区认可 · 累计 10,763 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/niedev/RTranslator",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 5,
-      "metric": "⭐ 10,763",
-      "translated": true,
-      "badges": [],
-      "originalName": "Rtranslator",
-      "originalDescription": "RTranslator is the world's first open source real-time translation app.",
-      "originalCore": "RTranslator is the world's first open source real-time translation app."
-    },
-    {
-      "id": "gh:CeuiLiSA/Pixiv-Shaft",
-      "name": "Pixiv Shaft",
-      "icon": "",
-      "iconLetter": "P",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "Pixiv第三方Android客户端",
-      "description": "Pixiv第三方Android客户端",
-      "highlights": [
-        "🌐 跨平台 · Pixiv第三方Android客户端",
-        "🏆 社区认可 · 累计 8,538 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 6,
-      "metric": "⭐ 8,538",
-      "translated": true,
-      "badges": [],
-      "originalName": "Pixiv Shaft",
-      "originalDescription": "This project is under the MIT License. See the LICENSE LICENSE file for the full license text.",
-      "originalCore": "This project is under the MIT License. See the LICENSE LICENSE file for the full license text."
-    },
-    {
-      "id": "gh:moonlight-stream/moonlight-android",
-      "name": "Moonlight Android",
-      "icon": "",
-      "iconLetter": "M",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "GameStream client for Android",
-      "description": "GameStream client for Android",
-      "highlights": [
-        "🌐 跨平台 · GameStream client for Android",
-        "🏆 社区认可 · 累计 7,739 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/moonlight-stream/moonlight-android",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 7,
-      "metric": "⭐ 7,739",
-      "translated": true,
-      "badges": [],
-      "originalName": "Moonlight Android",
-      "originalDescription": "In moonlight-android/, create a file called ‘local.properties’. Add an ‘ndk.dir=’ property to the local.properties file and set it equal to your NDK directory.",
-      "originalCore": "In moonlight-android/, create a file called ‘local.properties’. Add an ‘ndk.dir=’ property to the local.properties file "
-    },
-    {
-      "id": "gh:plainhub/plain-app",
-      "name": "Plain App",
-      "icon": "",
-      "iconLetter": "P",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "网络工具",
-      "core": "🔥 PlainApp is an open-source app that lets you securely manage your…",
-      "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
-      "highlights": [
-        "🤖 AI 智能 · 🔥 PlainApp is an open-source app that",
-        "🏆 社区认可 · 累计 7,357 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/plainhub/plain-app",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 8,
-      "metric": "⭐ 7,357",
-      "translated": true,
-      "badges": [],
-      "originalName": "Plain App",
-      "originalDescription": "PlainApp is a free, open-source Android app that turns your phone into a self-hosted management hub you can access from any web browser on the same network — no accounts, no cloud, no subscriptions. Whether you need to transfer files, read SMS, browse photos, or mirror your screen, PlainApp puts…",
-      "originalCore": "PlainApp is a free, open-source Android app that turns your phone into a self-hosted management hub you can access from "
-    },
-    {
-      "id": "gh:reqable/reqable-app",
-      "name": "Reqable App",
-      "icon": "",
-      "iconLetter": "R",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "Reqable issue track repo",
-      "description": "Reqable issue track repo",
-      "highlights": [
-        "🏆 社区认可 · 累计 7,028 stars，经开发者长期检验",
-        "🎯 精准定位 · 专注实用工具赛道，需求明确"
-      ],
-      "downloadUrl": "https://github.com/reqable/reqable-app",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 9,
-      "metric": "⭐ 7,028",
-      "translated": true,
-      "badges": [],
-      "originalName": "Reqable App",
-      "originalDescription": "⚠️ Note: Reqable is not an open-source project. This repository is used solely for issue tracking, feature requests, and user feedback.",
-      "originalCore": "⚠️ Note: Reqable is not an open-source project. This repository is used solely for issue tracking, feature requests, and"
-    },
-    {
-      "id": "gh:awesome-android-root/awesome-android-root",
-      "name": "Awesome Android Root",
-      "icon": "",
-      "iconLetter": "A",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules &…",
-      "description": "Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules & rooting guides",
-      "highlights": [
-        "🏆 社区认可 · 累计 6,537 stars，经开发者长期检验",
-        "🎯 精准定位 · 专注开发工具赛道，需求明确"
-      ],
-      "downloadUrl": "https://github.com/awesome-android-root/awesome-android-root",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 10,
-      "metric": "⭐ 6,537",
-      "translated": true,
-      "badges": [],
-      "originalName": "Awesome Android Root",
-      "originalDescription": "2. Check whether your phone supports Bootloader Unlocking docs/rooting-guides/how-to-unlock-bootloader.md , then compare Magisk, KernelSU, and APatch in the Root Framework Comparison docs/rooting-guides/root-framework-comparison.md .",
-      "originalCore": "2. Check whether your phone supports Bootloader Unlocking docs/rooting-guides/how-to-unlock-bootloader.md , then compare"
-    },
-    {
-      "id": "gh:gsantner/markor",
-      "name": "Markor",
-      "icon": "",
-      "iconLetter": "M",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "效率工具",
-      "core": "Text editor - Notes, ToDo & Filemanager (for Android) - Markdown,…",
-      "description": "Text editor - Notes, ToDo & Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..",
-      "highlights": [
-        "🌐 跨平台 · ToDo & Filemanager (for Android) -",
-        "🤖 AI 智能 · plaintext",
-        "🏆 社区认可 · 累计 6,534 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/gsantner/markor",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 11,
-      "metric": "⭐ 6,534",
-      "translated": true,
-      "badges": [],
-      "originalName": "Markor",
-      "originalDescription": "The Mermaid diagram library was updated from 11.6.0 to 11.17.2, bringing improved rendering and new diagram types.",
-      "originalCore": "The Mermaid diagram library was updated from 11.6.0 to 11.17.2, bringing improved rendering and new diagram types."
-    },
-    {
-      "id": "gh:czy0729/Bangumi",
-      "name": "Bangumi",
-      "icon": "",
-      "iconLetter": "B",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "为移动端重新设计，内置大量加强的网页端难以实现的功能，且提供了相当的自定义选项。",
-      "description": ":electron: An unofficial https://bgm.tv ui first app client for Android and iOS, built with React Native. 一个无广告、以爱好为驱动、不以盈利为目的、专门做 ACG 的类似豆瓣的追番记录，bgm.tv 第三方客户端。为移动端重新设计，内置大量加强的网页端难以实现的功能，且提供了相当的自定义选项。 目前已适配 iOS / Android。",
-      "highlights": [
-        "🌐 跨平台 · 目前已适配 iOS / Android",
-        "💰 免费无广告 · built with React Native. 一个无广告、以爱好为驱动",
-        "🏆 社区认可 · 累计 6,313 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/czy0729/Bangumi",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 12,
-      "metric": "⭐ 6,313",
-      "translated": true,
-      "badges": [],
-      "originalName": "Bangumi",
-      "originalDescription": "",
-      "originalCore": ""
-    },
-    {
-      "id": "gh:celzero/rethink-app",
-      "name": "Rethink App",
-      "icon": "",
-      "iconLetter": "R",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "网络工具",
-      "core": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier,…",
-      "description": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.",
-      "highlights": [
-        "🌐 跨平台 · and connection tracker for Android.",
-        "🏆 社区认可 · 累计 6,064 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/celzero/rethink-app",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 13,
-      "metric": "⭐ 6,064",
-      "translated": true,
-      "badges": [],
-      "originalName": "Rethink App",
-      "originalDescription": "Rethink supports forwarding TCP & UDP over SOCKS5, HTTP CONNECT, and WireGuard tunnels. Split-tunneling further helps run multiple such tunnels at the same time and lets users route different apps over different tunnels. For example, one could route Firefox over SOCKS5 connecting to Tor, Netflix…",
-      "originalCore": "Rethink supports forwarding TCP & UDP over SOCKS5, HTTP CONNECT, and WireGuard tunnels. Split-tunneling further helps ru"
-    },
-    {
-      "id": "gh:k0shk0sh/FastHub",
-      "name": "Fasthub",
-      "icon": "",
-      "iconLetter": "F",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "FastHub the ultimate GitHub client for Android.",
-      "description": "FastHub the ultimate GitHub client for Android.",
-      "highlights": [
-        "🔓 开源项目 · FastHub the ultimate GitHub client for",
-        "🏆 社区认可 · 累计 5,744 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/k0shk0sh/FastHub",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 14,
-      "metric": "⭐ 5,744",
-      "translated": true,
-      "badges": [],
-      "originalName": "Fasthub",
-      "originalDescription": "Yet another open-source GitHub client app but unlike any other app, FastHub was built from scratch.",
-      "originalCore": "Yet another open-source GitHub client app but unlike any other app, FastHub was built from scratch."
-    },
-    {
-      "id": "gh:Tapadoo/Alerter",
-      "name": "Alerter",
-      "icon": "",
-      "iconLetter": "A",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "An Android Alerting Library",
-      "description": "An Android Alerting Library",
-      "highlights": [
-        "🌐 跨平台 · An Android Alerting Library",
-        "🏆 社区认可 · 累计 5,503 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/Tapadoo/Alerter",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "android-app·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:android-app+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 15,
-      "metric": "⭐ 5,503",
-      "translated": true,
-      "badges": [],
-      "originalName": "Alerter",
-      "originalDescription": "This library aims to overcome the limitations of Toasts and Snackbars, while reducing the",
-      "originalCore": "This library aims to overcome the limitations of Toasts and Snackbars, while reducing the"
-    },
-    {
-      "id": "gh:affaan-m/ECC",
-      "name": "Ecc",
-      "icon": "",
-      "iconLetter": "E",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "The agent harness performance optimization system. Skills, instincts,…",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "highlights": [
-        "🤖 AI 智能 · and research-first development for",
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
-        "🏆 社区认可 · 累计 317,581 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/affaan-m/ECC",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 16,
-      "metric": "⭐ 317,581",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Ecc",
-      "originalDescription": "ECC is MIT-licensed open source. It works best with Claude Code today, has native Codex and Qoder plugin paths, and provides capability-limited adapters for Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen, and other harnesses. See the support status matrix platform-support before…",
-      "originalCore": "ECC is MIT-licensed open source. It works best with Claude Code today, has native Codex and Qoder plugin paths, and prov"
-    },
-    {
-      "id": "gh:ohmyzsh/ohmyzsh",
-      "name": "Ohmyzsh",
-      "icon": "",
-      "iconLetter": "O",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "🙃 A delightful, community-driven framework for managing your zsh…",
-      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-      "highlights": [
-        "📊 硬核数据 · 600+ contributors",
-        "🤖 AI 智能 · rails",
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅"
-      ],
-      "downloadUrl": "https://github.com/ohmyzsh/ohmyzsh",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 17,
-      "metric": "⭐ 191,195",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Ohmyzsh",
-      "originalDescription": "Oh My Zsh is an open source, community-driven framework for managing your zsh",
-      "originalCore": "Oh My Zsh is an open source, community-driven framework for managing your zsh"
-    },
-    {
-      "id": "gh:excalidraw/excalidraw",
-      "name": "Excalidraw",
-      "icon": "",
-      "iconLetter": "E",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "设计创意",
-      "core": "Virtual whiteboard for sketching hand-drawn like diagrams",
-      "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-      "highlights": [
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
-        "🏆 社区认可 · 累计 137,002 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/excalidraw/excalidraw",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 18,
-      "metric": "⭐ 137,002",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Excalidraw",
-      "originalDescription": "The Excalidraw editor npm package supports:",
-      "originalCore": "The Excalidraw editor npm package supports:"
-    },
-    {
-      "id": "gh:rtk-ai/rtk",
-      "name": "Rtk",
-      "icon": "",
-      "iconLetter": "R",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "CLI proxy that reduces LLM token consumption by 60-90% on common dev…",
-      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "highlights": [
-        "🤖 AI 智能 · CLI proxy that reduces LLM token",
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
-        "🏆 社区认可 · 累计 88,956 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/rtk-ai/rtk",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 19,
-      "metric": "⭐ 88,956",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Rtk",
-      "originalDescription": "Hand heavy reads to a cheaper model, compress more than bash, clean the API traffic without breaking the prompt cache. One agent-agnostic file: start from a built-in, install one someone shared, or write and share your own.",
-      "originalCore": "Hand heavy reads to a cheaper model, compress more than bash, clean the API traffic without breaking the prompt cache. O"
-    },
-    {
-      "id": "gh:ayghri/i-have-adhd",
-      "name": "I Have Adhd",
-      "icon": "",
-      "iconLetter": "I",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "A skill to stop your coding agent from burying the answer.…",
-      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "highlights": [
-        "🤖 AI 智能 · A skill to stop your coding agent from",
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
-        "🏆 社区认可 · 累计 64,896 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/ayghri/i-have-adhd",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 20,
-      "metric": "⭐ 64,896",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "I Have Adhd",
-      "originalDescription": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this helps!\"",
-      "originalCore": "A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this hel"
-    },
-    {
-      "id": "gh:files-community/Files",
-      "name": "Files",
-      "icon": "",
-      "iconLetter": "F",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "A modern file manager that helps users organize their files and folders.",
-      "description": "A modern file manager that helps users organize their files and folders.",
-      "highlights": [
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
-        "🏆 社区认可 · 累计 46,988 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/files-community/Files",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 21,
-      "metric": "⭐ 46,988",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Files",
-      "originalDescription": "",
-      "originalCore": ""
-    },
-    {
-      "id": "gh:sxyazi/yazi",
-      "name": "Yazi",
-      "icon": "",
-      "iconLetter": "Y",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "实用工具",
-      "core": "💥 Blazing fast terminal file manager written in Rust, based on async…",
-      "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
-      "highlights": [
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
-        "🏆 社区认可 · 累计 43,924 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/sxyazi/yazi",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 22,
-      "metric": "⭐ 43,924",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Yazi",
-      "originalDescription": "Yazi means \"duck\" is a terminal file manager written in Rust, based on non-blocking async I/O. It aims to provide an efficient, user-friendly, and customizable file management experience.",
-      "originalCore": "Yazi means \"duck\" is a terminal file manager written in Rust, based on non-blocking async I/O. It aims to provide an eff"
-    },
-    {
-      "id": "gh:ShareX/ShareX",
-      "name": "Sharex",
-      "icon": "",
-      "iconLetter": "S",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "ShareX is a free and open-source application that enables users to…",
-      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
-      "highlights": [
-        "🔓 开源项目 · ShareX is a free and open-source",
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
-        "🏆 社区认可 · 累计 41,782 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/ShareX/ShareX",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 23,
-      "metric": "⭐ 41,782",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Sharex",
-      "originalDescription": "ShareX is a free and open source screenshot tool, screen recorder, file sharing tool and productivity application for Windows. It is designed for users who need fast screen capture, powerful screenshot editing, automated sharing, custom upload destinations and practical utilities in one lightweight…",
-      "originalCore": "ShareX is a free and open source screenshot tool, screen recorder, file sharing tool and productivity application for Wi"
-    },
-    {
-      "id": "gh:CorentinTh/it-tools",
-      "name": "It Tools",
-      "icon": "",
-      "iconLetter": "I",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "开发工具",
-      "core": "Collection of handy online tools for developers, with great UX.",
-      "description": "Collection of handy online tools for developers, with great UX. ",
-      "highlights": [
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
-        "🏆 社区认可 · 累计 41,443 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/CorentinTh/it-tools",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 24,
-      "metric": "⭐ 41,443",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "It Tools",
-      "originalDescription": "To create a new tool, there is a script that generate the boilerplate of the new tool, simply run:",
-      "originalCore": "To create a new tool, there is a script that generate the boilerplate of the new tool, simply run:"
-    },
-    {
-      "id": "gh:khoj-ai/khoj",
-      "name": "Khoj",
-      "icon": "",
-      "iconLetter": "K",
-      "categoryId": "overseas",
-      "category": "海外精选",
-      "subCategory": "AI工具",
-      "core": "Your AI second brain. Self-hostable. Get answers from the web or your…",
-      "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
-      "highlights": [
-        "🤖 AI 智能 · autonomous AI (gpt",
-        "🔧 技术栈 · 基于 productivity 构建，源码开放可查阅",
-        "🏆 社区认可 · 累计 38,373 stars，经开发者长期检验"
-      ],
-      "downloadUrl": "https://github.com/khoj-ai/khoj",
-      "source": {
-        "platform": "GitHub Topics",
-        "name": "productivity·精选",
-        "url": "https://api.github.com/search/repositories?q=topic:productivity+stars:%3E200&sort=stars&per_page=15"
-      },
-      "region": "overseas",
-      "period": "daily",
-      "rank": 25,
-      "metric": "⭐ 38,373",
-      "translated": true,
-      "badges": [
-        "🔥最爆"
-      ],
-      "originalName": "Khoj",
-      "originalDescription": "Meet 🌶️ Pipali - our open-source AI coworker that runs on your computer.",
-      "originalCore": "Meet 🌶️ Pipali - our open-source AI coworker that runs on your computer."
     }
   ],
   "reports": {
-    "generatedAt": "2026-12-07 02:46",
+    "generatedAt": "2026-12-09 17:40",
     "summary": {
-      "total": 216,
+      "total": 191,
       "domestic": 111,
-      "overseas": 105,
-      "translated": 105,
-      "sources": 5,
+      "overseas": 80,
+      "translated": 80,
+      "sources": 4,
       "categories": 10
     },
     "topCategories": [
       {
         "name": "海外精选",
-        "count": 105
+        "count": 80
       },
       {
         "name": "应用宝精选",
@@ -6502,10 +5718,6 @@
         "count": 60
       },
       {
-        "name": "GitHub Topics",
-        "count": 25
-      },
-      {
         "name": "GitHub Search",
         "count": 20
       },
@@ -6515,10 +5727,10 @@
       }
     ],
     "globalInsights": [
-      "本期共收录 216 款应用，覆盖 5 个数据源、10 个分类，其中国内 111 款、海外 105 款，地域分布趋于均衡。",
-      "分类格局上，海外精选类以 105 款居首，前三大分类合计占比 61%，头部集中度较高，效率与智能化是主线。",
-      "海外应用中 AI工具类最活跃（40 款），AI 与开发工具的开源项目占据海外榜单主力。",
-      "评价体系共产出 126 个标签，其中 🔥最爆最多（61 款），高频关键词：技术、构建、源码、开放、查阅、社区。"
+      "本期共收录 191 款应用，覆盖 4 个数据源、10 个分类，其中国内 111 款、海外 80 款，地域分布趋于均衡。",
+      "分类格局上，海外精选类以 80 款居首，前三大分类合计占比 56%，头部集中度较高，效率与智能化是主线。",
+      "海外应用中 AI工具类最活跃（41 款），AI 与开发工具的开源项目占据海外榜单主力。",
+      "评价体系共产出 114 个标签，其中 🔥最爆最多（47 款），高频关键词：技术、构建、源码、开放、查阅、游戏。"
     ],
     "keywords": [
       "技术",
@@ -6526,18 +5738,18 @@
       "源码",
       "开放",
       "查阅",
-      "社区",
-      "数据",
       "游戏",
+      "社区",
       "热度",
-      "长期",
-      "认可",
-      "开发者"
+      "数据",
+      "硬核",
+      "核心",
+      "能力"
     ],
     "daily": {
-      "title": "12月07日 应用日报",
+      "title": "12月09日 应用日报",
       "subtitle": "24 小时热度速览",
-      "insight": "今日榜单共收录 156 款应用，其中国内 111 款、海外 45 款。今日增长冠军 Ecc 单日新增 317,581 star。从分类看，海外精选最为集中（29%），反映当下用户对效率与智能化的持续偏好。日榜的价值在于「快」——它捕捉的是 24 小时内的爆发式关注，适合发现刚冒头的新工具。但热度不等于 longevity，建议结合周榜与月榜交叉判断。",
+      "insight": "今日榜单共收录 131 款应用，其中国内 111 款、海外 20 款。今日增长冠军 Icm Architect 单日新增 1,709 star。从分类看，海外精选最为集中（15%），反映当下用户对效率与智能化的持续偏好。日榜的价值在于「快」——它捕捉的是 24 小时内的爆发式关注，适合发现刚冒头的新工具。但热度不等于 longevity，建议结合周榜与月榜交叉判断。",
       "picks": [
         {
           "name": "极简桌面",
@@ -6582,20 +5794,6 @@
           ]
         },
         {
-          "name": "Dsh Go",
-          "core": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑",
-          "badges": [
-            "🔥最爆"
-          ],
-          "source": "GitHub Topics",
-          "rank": 1,
-          "subCategory": "实用工具",
-          "highlights": [
-            "🤖 AI 智能 · dsh-go — DeepSeek Harness 装进口袋：手机本机运行",
-            "☁️ 远程协同 · 也能遥控你的电脑"
-          ]
-        },
-        {
           "name": "文字转语音工具",
           "core": "文字转语音是一款集智能配音和真人配音为一体的专业配音软件，智能配音利用强大的语音合成技术，可以轻松配出高仿真声音，更有上百种声音和多种情绪可",
           "badges": [
@@ -6622,16 +5820,30 @@
             "📊 硬核数据 · 9月22日",
             "🎯 精准定位 · 专注精品推荐赛道，需求明确"
           ]
+        },
+        {
+          "name": "Openui",
+          "core": "The Open Standard for Generative UI",
+          "badges": [
+            "🔥最爆"
+          ],
+          "source": "GitHub Trending",
+          "rank": 2,
+          "subCategory": "设计创意",
+          "highlights": [
+            "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+            "🚀 增长势头 · 单日新增 1,187 stars，社区热度飙升"
+          ]
         }
       ],
       "stats": [
         {
           "label": "上榜应用",
-          "value": "156"
+          "value": "131"
         },
         {
           "label": "国内 / 海外",
-          "value": "111 / 45"
+          "value": "111 / 20"
         },
         {
           "label": "覆盖分类",
@@ -6646,17 +5858,17 @@
         {
           "emoji": "📊",
           "title": "海外精选领跑",
-          "desc": "占本期 29%，共 45 款应用上榜"
+          "desc": "占本期 15%，共 20 款应用上榜"
         },
         {
           "emoji": "🚀",
-          "title": "增长冠军：Ecc",
-          "desc": "累计 star 317,581，热度领先"
+          "title": "增长冠军：Icm Architect",
+          "desc": "今日新增 star 1,709，热度领先"
         },
         {
           "emoji": "🏷️",
           "title": "🔥最爆最密集",
-          "desc": "全库 61 款应用获此标签，占比 28%"
+          "desc": "全库 47 款应用获此标签，占比 25%"
         },
         {
           "emoji": "💡",
@@ -6667,81 +5879,81 @@
       "categoryTrend": [
         {
           "name": "海外精选",
-          "count": 45,
-          "pct": 29
+          "count": 20,
+          "pct": 15
         },
         {
           "name": "应用宝精选",
           "count": 15,
-          "pct": 10
+          "pct": 11
         },
         {
           "name": "实用工具",
           "count": 12,
-          "pct": 8
+          "pct": 9
         },
         {
           "name": "效率办公",
           "count": 12,
-          "pct": 8
+          "pct": 9
         },
         {
           "name": "聊天社交",
           "count": 12,
-          "pct": 8
+          "pct": 9
         }
       ],
       "rising": [
         {
-          "name": "Ecc",
-          "core": "The agent harness performance optimization system. Skills, instincts,…",
+          "name": "Icm Architect",
+          "core": "Agent skill: design any process, idea, or problem into an ICM workspace…",
           "badges": [
             "🔥最爆"
           ],
-          "source": "GitHub Topics",
-          "rank": 16,
+          "source": "GitHub Trending",
+          "rank": 1,
           "subCategory": "AI工具"
         },
         {
-          "name": "Ohmyzsh",
-          "core": "🙃 A delightful, community-driven framework for managing your zsh…",
+          "name": "Openui",
+          "core": "The Open Standard for Generative UI",
           "badges": [
             "🔥最爆"
           ],
-          "source": "GitHub Topics",
-          "rank": 17,
-          "subCategory": "AI工具"
-        },
-        {
-          "name": "Excalidraw",
-          "core": "Virtual whiteboard for sketching hand-drawn like diagrams",
-          "badges": [
-            "🔥最爆"
-          ],
-          "source": "GitHub Topics",
-          "rank": 18,
+          "source": "GitHub Trending",
+          "rank": 2,
           "subCategory": "设计创意"
         },
         {
-          "name": "Rtk",
-          "core": "CLI proxy that reduces LLM token consumption by 60-90% on common dev…",
+          "name": "Agent Reach",
+          "core": "Give your AI agent eyes to see the entire internet. Read & search…",
           "badges": [
             "🔥最爆"
           ],
-          "source": "GitHub Topics",
-          "rank": 19,
+          "source": "GitHub Trending",
+          "rank": 3,
+          "subCategory": "AI工具"
+        },
+        {
+          "name": "Decepticon",
+          "core": "Autonomous Hacking Agent for Red Team",
+          "badges": [
+            "🔥最爆"
+          ],
+          "source": "GitHub Trending",
+          "rank": 4,
           "subCategory": "AI工具"
         }
       ],
       "keywords": [
-        "社区",
         "游戏",
         "数据",
-        "技术",
-        "硬核",
         "核心",
-        "构建",
-        "源码"
+        "能力",
+        "硬核",
+        "社区",
+        "技术",
+        "平台"
       ]
     },
     "weekly": {
@@ -6765,6 +5977,36 @@
           ]
         },
         {
+          "name": "Icm Architect",
+          "core": "Agent skill: design any process, idea, or problem into an ICM workspace…",
+          "badges": [
+            "🔥最爆",
+            "📈最热"
+          ],
+          "source": "GitHub Trending",
+          "rank": 2,
+          "subCategory": "AI工具",
+          "highlights": [
+            "🤖 AI 智能 · Agent skill: design any process",
+            "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
+          ]
+        },
+        {
+          "name": "Openui",
+          "core": "The Open Standard for Generative UI",
+          "badges": [
+            "🔥最爆",
+            "📈最热"
+          ],
+          "source": "GitHub Trending",
+          "rank": 3,
+          "subCategory": "设计创意",
+          "highlights": [
+            "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅",
+            "📈 热度指标 · 5,688 stars this week"
+          ]
+        },
+        {
           "name": "Claude Bughunter",
           "core": "A Claude Code skill bundle for bug hunting and external red-team work -…",
           "badges": [
@@ -6772,56 +6014,11 @@
             "📈最热"
           ],
           "source": "GitHub Trending",
-          "rank": 2,
+          "rank": 4,
           "subCategory": "开发工具",
           "highlights": [
             "🤖 AI 智能 · A Claude Code skill bundle for bug",
             "📊 硬核数据 · 16 slash commands"
-          ]
-        },
-        {
-          "name": "Firecrawl",
-          "core": "Firecrawl is the knowledge infrastructure to make your agents smarter.…",
-          "badges": [
-            "🔥最爆",
-            "📈最热"
-          ],
-          "source": "GitHub Trending",
-          "rank": 3,
-          "subCategory": "AI工具",
-          "highlights": [
-            "🤖 AI 智能 · is the knowledge infrastructure to make",
-            "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
-          ]
-        },
-        {
-          "name": "Ghost Downloader 3",
-          "core": "The only downloader you need. 下载器的集大成者",
-          "badges": [
-            "🔥最爆",
-            "📈最热"
-          ],
-          "source": "GitHub Trending",
-          "rank": 4,
-          "subCategory": "效率工具",
-          "highlights": [
-            "⭐ 独一无二 · The only downloader you need. 下载器的集大成者",
-            "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
-          ]
-        },
-        {
-          "name": "Autoclip",
-          "core": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping…",
-          "badges": [
-            "🔥最爆",
-            "📈最热"
-          ],
-          "source": "GitHub Trending",
-          "rank": 5,
-          "subCategory": "AI工具",
-          "highlights": [
-            "🎬 音视频 · 将播客、访谈、课程等长视频自动剪成短视频",
-            "🤖 AI 智能 · 开源 AI 视频剪辑桌面工具"
           ]
         },
         {
@@ -6832,11 +6029,26 @@
             "📈最热"
           ],
           "source": "GitHub Trending",
-          "rank": 6,
+          "rank": 5,
           "subCategory": "AI工具",
           "highlights": [
             "🤖 AI 智能 · The #1 agentic social search engine. AI",
             "📊 硬核数据 · Polymarket & 15+ sources."
+          ]
+        },
+        {
+          "name": "Autoclip",
+          "core": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping…",
+          "badges": [
+            "🔥最爆",
+            "📈最热"
+          ],
+          "source": "GitHub Trending",
+          "rank": 6,
+          "subCategory": "AI工具",
+          "highlights": [
+            "🎬 音视频 · 将播客、访谈、课程等长视频自动剪成短视频",
+            "🤖 AI 智能 · 开源 AI 视频剪辑桌面工具"
           ]
         }
       ],
@@ -6867,7 +6079,7 @@
         {
           "emoji": "🏷️",
           "title": "🔥最爆最密集",
-          "desc": "全库 61 款应用获此标签，占比 28%"
+          "desc": "全库 47 款应用获此标签，占比 25%"
         },
         {
           "emoji": "💡",
@@ -6900,21 +6112,6 @@
       "insight": "本月长青榜 20 款应用，国内 0 / 海外 20。能在一个月维度保持热度的产品，已经过了市场初步验证。海外精选类占据 100%，用户黏性显著。月榜适合用来构建「常驻工具箱」——这些应用不是昙花一现的网红，而是能长期提升效率的生产力资产。",
       "picks": [
         {
-          "name": "T3Code",
-          "core": "The best way to control Claude Code, Codex and more from any computer…",
-          "badges": [
-            "🔥最爆",
-            "📈最热"
-          ],
-          "source": "GitHub Trending",
-          "rank": 1,
-          "subCategory": "开发工具",
-          "highlights": [
-            "🤖 AI 智能 · The best way to control Claude Code",
-            "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
-          ]
-        },
-        {
           "name": "Orca",
           "core": "Orca lets you run a fleet of bots with your own subscription (e.g.…",
           "badges": [
@@ -6922,10 +6119,25 @@
             "📈最热"
           ],
           "source": "GitHub Trending",
-          "rank": 2,
+          "rank": 1,
           "subCategory": "AI工具",
           "highlights": [
             "🤖 AI 智能 · Codex). Available on desktop",
+            "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
+          ]
+        },
+        {
+          "name": "T3Code",
+          "core": "The best way to control Claude Code, Codex and more from any computer…",
+          "badges": [
+            "🔥最爆",
+            "📈最热"
+          ],
+          "source": "GitHub Trending",
+          "rank": 2,
+          "subCategory": "开发工具",
+          "highlights": [
+            "🤖 AI 智能 · The best way to control Claude Code",
             "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
           ]
         },
@@ -6945,18 +6157,18 @@
           ]
         },
         {
-          "name": "Sherlock",
-          "core": "Hunt down social media accounts by username across social networks",
+          "name": "Astryx",
+          "core": "An open source design system that's fully customizable and agent ready",
           "badges": [
             "🔥最爆",
             "📈最热"
           ],
           "source": "GitHub Trending",
           "rank": 4,
-          "subCategory": "影音娱乐",
+          "subCategory": "AI工具",
           "highlights": [
-            "🔧 技术栈 · 基于 Python 构建，源码开放可查阅",
-            "📈 热度指标 · 25,862 stars this month"
+            "🤖 AI 智能 · An open source design system that's",
+            "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
           ]
         },
         {
@@ -6975,18 +6187,18 @@
           ]
         },
         {
-          "name": "Openmausbot",
-          "core": "Open-source Grok Bot alternative with a virtual machine that bots can…",
+          "name": "Skills",
+          "core": "Public repository for Agent Skills",
           "badges": [
             "🔥最爆",
             "📈最热"
           ],
           "source": "GitHub Trending",
           "rank": 6,
-          "subCategory": "实用工具",
+          "subCategory": "AI工具",
           "highlights": [
-            "🔓 开源项目 · Open-source Grok Bot alternative with a",
-            "🔧 技术栈 · 基于 Typescript 构建，源码开放可查阅"
+            "🤖 AI 智能 · Public repository for Agent",
+            "🔧 技术栈 · 基于 Python 构建，源码开放可查阅"
           ]
         }
       ],
@@ -7017,7 +6229,7 @@
         {
           "emoji": "🏷️",
           "title": "🔥最爆最密集",
-          "desc": "全库 61 款应用获此标签，占比 28%"
+          "desc": "全库 47 款应用获此标签，占比 25%"
         },
         {
           "emoji": "💡",
@@ -7047,7 +6259,7 @@
     "yearly": {
       "title": "2026 年度应用报告",
       "subtitle": "年度经典总榜",
-      "insight": "年度经典榜 20 款应用，国内 0 / 海外 20。其中 Androidutilcode 累计获 33,588 star，经年累月的口碑沉淀，让这批应用成为各自领域的标杆。海外精选类占比 100%，反映出开源生态在开发者工具领域的统治力。年榜的意义不在「追新」，而在「识经典」——它们代表了经过时间检验的最佳实践。",
+      "insight": "年度经典榜 20 款应用，国内 0 / 海外 20。其中 Androidutilcode 累计获 33,586 star，经年累月的口碑沉淀，让这批应用成为各自领域的标杆。海外精选类占比 100%，反映出开源生态在开发者工具领域的统治力。年榜的意义不在「追新」，而在「识经典」——它们代表了经过时间检验的最佳实践。",
       "picks": [
         {
           "name": "Androidutilcode",
@@ -7061,7 +6273,7 @@
           "subCategory": "开发工具",
           "highlights": [
             "🌐 跨平台 · fire: Android developers should collect",
-            "🏆 社区认可 · 累计 33,588 stars，经开发者长期检验"
+            "🏆 社区认可 · 累计 33,586 stars，经开发者长期检验"
           ]
         },
         {
@@ -7119,7 +6331,7 @@
           "subCategory": "开发工具",
           "highlights": [
             "🌐 跨平台 · 🍃 Organic Maps is a free Android & iOS",
-            "🏆 社区认可 · 累计 16,256 stars，经开发者长期检验"
+            "🏆 社区认可 · 累计 16,272 stars，经开发者长期检验"
           ]
         },
         {
@@ -7130,7 +6342,7 @@
           "rank": 6,
           "subCategory": "实用工具",
           "highlights": [
-            "🏆 社区认可 · 累计 14,099 stars，经开发者长期检验",
+            "🏆 社区认可 · 累计 14,123 stars，经开发者长期检验",
             "🎯 精准定位 · 专注实用工具赛道，需求明确"
           ]
         }
@@ -7162,12 +6374,12 @@
         {
           "emoji": "🚀",
           "title": "增长冠军：Androidutilcode",
-          "desc": "累计 star 33,588，热度领先"
+          "desc": "累计 star 33,586，热度领先"
         },
         {
           "emoji": "🏷️",
           "title": "🔥最爆最密集",
-          "desc": "全库 61 款应用获此标签，占比 28%"
+          "desc": "全库 47 款应用获此标签，占比 25%"
         },
         {
           "emoji": "💡",
